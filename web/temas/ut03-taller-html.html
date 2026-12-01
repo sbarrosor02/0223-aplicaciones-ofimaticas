@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de HTML · Tema 3 · 0223 Aplicaciones ofimáticas</title>
+<link rel="stylesheet" href="../assets/estilo.css">
+<style>
+  .paso { border: 1px solid var(--linea); border-radius: var(--radio); background: #fff; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
+  .paso > h3 { margin-top: 0; }
+  .paso > h3 .n { display: inline-block; min-width: 2rem; padding: 0.05rem 0.45rem; margin-right: 0.4rem; border-radius: 4px; background: var(--acento); color: #fff; text-align: center; }
+  .paso li { margin: 0.25rem 0; }
+  .sesion { margin: 2rem 0 0.4rem; padding: 0.55rem 0.9rem; border-radius: var(--radio); background: var(--acento); color: #fff; }
+  .sesion p { margin: 0.15rem 0 0; font-size: 0.92rem; opacity: 0.92; }
+  .sesion h2 { color: #fff; margin: 0; border: 0; padding: 0; }
+  pre.codigo { background: #0f1720; color: #e6edf5; border-radius: 6px; padding: 0.7rem 0.9rem; font: 0.84rem/1.5 Consolas, "Courier New", monospace; overflow-x: auto; white-space: pre; margin: 0.6rem 0; }
+  .comprueba { margin: 0.6rem 0 0; padding: 0.5rem 0.8rem; border-left: 4px solid #2e9d5b; background: #eef8f1; font-size: 0.95rem; }
+  .comprueba::before { content: "Comprueba: "; font-weight: 700; color: #1e7a43; }
+  .t-html { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 0.8rem 0; }
+  .t-html th, .t-html td { border: 1px solid var(--linea); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+  .t-html th { background: var(--acento-claro); color: var(--acento); }
+  .t-html code { white-space: nowrap; }
+  .editor { border: 1px solid #b9c7d6; border-radius: 8px; background: #f7f9fb; margin: 0.9rem 0 0.4rem; overflow: hidden; }
+  .ed-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; padding: 0.4rem 0.6rem; background: #e5edf5; border-bottom: 1px solid #b9c7d6; }
+  .ed-tit { font-weight: 700; font-size: 0.88rem; color: var(--acento); margin-right: auto; }
+  .ed-barra button { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.7rem; border-radius: 5px; border: 1px solid var(--acento); background: #fff; color: var(--acento); cursor: pointer; }
+  .ed-barra .ed-comprobar { background: var(--acento); color: #fff; }
+  .ed-cuerpo { display: grid; grid-template-columns: 1fr 1fr; min-height: 22rem; }
+  .ed-cuerpo textarea { width: 100%; min-height: 22rem; border: 0; border-right: 1px solid #b9c7d6; padding: 0.7rem; resize: vertical; background: #0f1720; color: #e6edf5; font: 0.8rem/1.5 Consolas, "Courier New", monospace; tab-size: 2; white-space: pre; overflow: auto; }
+  .ed-cuerpo textarea:focus { outline: 3px solid #f2b705; outline-offset: -3px; }
+  .ed-cuerpo iframe { width: 100%; height: 100%; min-height: 22rem; border: 0; background: #fff; }
+  .ed-resultado { list-style: none; margin: 0; padding: 0; }
+  .ed-resultado:not(:empty) { padding: 0.5rem 0.8rem; border-top: 1px solid #b9c7d6; background: #fff; }
+  .ed-resultado li { margin: 0.15rem 0; font-size: 0.9rem; }
+  .ed-resultado li.ok::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+  .ed-resultado li.ko::before { content: "✗ "; color: var(--mal); font-weight: 700; }
+  .ed-resultado li.fin { font-weight: 700; color: var(--ok); }
+  .resultados { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.8rem; align-items: start; margin: 0.8rem 0; }
+  .resultados figure { margin: 0; background: var(--fondo-suave); border: 1px solid var(--linea); border-radius: 6px; padding: 0.6rem; }
+  .resultados img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: cover; object-position: top; border: 1px solid var(--linea); }
+  .resultados figure.movil img { max-width: 12rem; margin: 0 auto; }
+  .resultados figcaption { font-size: 0.82rem; color: var(--tinta-suave); margin-top: 0.4rem; }
+  @media (max-width: 760px) {
+    .ed-cuerpo { grid-template-columns: 1fr; }
+    .ed-cuerpo textarea { border-right: 0; border-bottom: 1px solid #b9c7d6; min-height: 16rem; }
+    .ed-cuerpo iframe { min-height: 18rem; }
+  }
+  @media print { .editor { display: none; } .sesion { background: none; color: inherit; border: 2px solid var(--acento); } .sesion h2 { color: var(--acento); } }
+</style>
+<link rel="stylesheet" href="../assets/aula.css">
+<script defer src="../assets/aula.js"></script>
+<link rel="stylesheet" href="../assets/organizacion.css">
+</head>
+<body data-modulo="0223">
+<a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
+<div class="aula-layout"><aside class="aula-indice"><a class="indice-inicio" href="../index.html">Inicio del módulo</a><a class="indice-tema" href="ut03.html"><span>Tema 3</span>Imagen digital: captura, edición y publicación</a><a class="indice-material" href="../recursos.html?tema=3">Todo el material del tema 3</a><details open><summary>En esta página</summary><ul><li><a href="#apartado-material-y-preparacion">Material y preparación</a></li><li><a href="#apartado-sesion-1-tu-primera-pagina">Sesión 1 · Tu primera página</a></li><li><a href="#apartado-sesion-2-la-galeria-y-las-imagenes-para-la-web">Sesión 2 · La galería y las imágenes para la web</a></li><li><a href="#apartado-sesion-3-dos-paginas-y-un-poco-de-estilo">Sesión 3 · Dos páginas y un poco de estilo</a></li><li><a href="#apartado-chuleta-de-etiquetas">Chuleta de etiquetas</a></li></ul></details></aside><main class="envoltura" id="contenido" tabindex="-1"><nav class="aula-migas" aria-label="Estás en"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="ut03.html">Tema 3 · Imagen digital: captura, edición y publicación</a><span aria-hidden="true">›</span><span aria-current="page">En clase</span></nav>
+
+  <header class="cab">
+    <p class="modulo">0223 · Aplicaciones ofimáticas · Tema 3 · En clase</p>
+    <h1>Taller de HTML — La web de Cerezo Rock, desde cero</h1>
+    <p class="meta">1.º SMR · Curso 2026/2027 · 1.ª evaluación · Duración: 3 sesiones de 1 h · Formativo</p>
+  </header>
+<nav class="subnav" aria-label="Apartados del tema 3">
+    <a href="ut03.html" class="inicio-tema">Portada del tema</a>
+    <a href="ut03.html#seccion-teoria" class="sec-teoria">Teoría</a>
+    <a href="ut03-ejercicios.html" class="sec-ejercicios">Ejercicios</a>
+    <a href="ut03.html#seccion-practicas" class="sec-practicas">Prácticas</a>
+    <a href="ut03-examen.html" class="sec-examen">Preparar el examen</a>
+    <a href="ut03-taller-html.html" class="sec-enclase" aria-current="page">En clase</a>
+  </nav>
+<div class="aula-herramientas"><button type="button" data-imprimir hidden>Imprimir / guardar PDF</button></div>
+
+  <details class="ra-ce"><summary>Qué se evalúa · RA y criterios</summary>
+    <h2 id="apartado-resultado-de-aprendizaje">Resultado de aprendizaje</h2>
+    <p><strong>RA5.</strong> Manipula imágenes digitales analizando las
+    posibilidades de distintos programas y aplicando técnicas de captura y edición
+    básicas.</p>
+    <p>Criterio de evaluación que trabaja este taller (no cuenta para la nota):</p>
+    <ul>
+      <li><strong>f)</strong> Se ha publicado imágenes en diferentes medios.</li>
+    </ul>
+  </details>
+
+  <div class="aviso">
+    <p><strong>Formativo:</strong> no cuenta para la nota y no se entrega en Moodle. Al final de cada
+    sesión enseñas tu página al profesor en el navegador.</p>
+  </div>
+
+  <p>En el 3.6 rellenaste una plantilla ya hecha. Ahora vas a escribir una página web
+  <strong>desde cero</strong>, etiqueta a etiqueta, para un grupo inventado: <strong>Cerezo Rock</strong>.
+  Al terminar sabrás leer y arreglar el HTML de cualquier página sencilla y poner bien sus
+  imágenes: con su texto alternativo, su tamaño, su versión para el móvil y su licencia.</p>
+
+  <h2 id="apartado-material-y-preparacion">Material y preparación</h2>
+  <ul>
+    <li><a href="../descargas/taller-html-material.zip">Material del taller</a> (ZIP, 157 KB): el logotipo,
+    la foto del valle en dos tamaños, tres fotos para la galería, el icono de la pestaña y
+    <code>textos.txt</code> con los textos para copiar y pegar. Descomprímelo en
+    <code>Tema3_Proyecto/taller-html</code>.</li>
+    <li>Un editor de texto: el <strong>Bloc de notas</strong> vale. Si en tu ordenador está Visual Studio
+    Code o Notepad++, mejor: colorean el código.</li>
+    <li>Un navegador (Chrome, Edge o Firefox).</li>
+  </ul>
+
+  <h3>Cómo se usa el editor en vivo</h3>
+  <p>Cada paso tiene un editor: a la izquierda escribes el código y a la derecha ves el resultado
+  al momento, con las imágenes del taller. <strong>Comprobar</strong> te dice qué te falta, sin darte
+  la solución. Lo que escribes se queda guardado en este navegador; <strong>Empezar de nuevo</strong>
+  vuelve al código del principio. Cuando un paso esté bien, pásalo a tu archivo de verdad.</p>
+  <figure class="estrecha">
+    <pre class="codigo">&lt;etiqueta atributo=&quot;valor&quot;&gt;contenido&lt;/etiqueta&gt;</pre>
+    <figcaption>Casi todo en HTML tiene esta forma: una etiqueta que abre, el contenido y la
+    misma etiqueta con barra que cierra. Los atributos van en la de apertura y dan datos extra.</figcaption>
+  </figure>
+
+  <div class="sesion"><h2 id="apartado-sesion-1-tu-primera-pagina">Sesión 1 · Tu primera página</h2>
+  <p>Estructura, títulos, listas, imágenes y enlaces.</p></div>
+
+  <section class="paso">
+    <h3><span class="n">1</span> La estructura mínima</h3>
+    <p>Toda página tiene el mismo esqueleto. Lo de <code>&lt;head&gt;</code> no se ve: son datos
+    para el navegador. Lo que se ve va en <code>&lt;body&gt;</code>.</p>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t-html">
+      <thead><tr><th>Línea</th><th>Para qué sirve</th></tr></thead>
+      <tbody>
+        <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Avisa de que es una página HTML moderna. Siempre la primera línea.</td></tr>
+        <tr><td><code>&lt;html lang="es"&gt;</code></td><td>Toda la página, en español: el lector de pantalla la lee con voz española.</td></tr>
+        <tr><td><code>&lt;meta charset="utf-8"&gt;</code></td><td>Para que las tildes y la ñ se vean bien.</td></tr>
+        <tr><td><code>&lt;title&gt;</code></td><td>El texto de la pestaña del navegador y de los favoritos.</td></tr>
+        <tr><td><code>&lt;h1&gt;</code> · <code>&lt;p&gt;</code></td><td>El título principal (solo uno por página) y un párrafo.</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Haz:</strong> cambia el título de la pestaña por <em>Cerezo Rock</em>, escribe un
+    <code>&lt;h1&gt;</code> con el nombre del grupo y cambia el párrafo por la frase de presentación
+    de <code>textos.txt</code>.</p>
+    <div class="editor" data-editor="taller-html-1">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 1</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 1">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Mi primera página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;p&gt;Hola. Esta es mi primera página.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 1: la estructura mínima"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "re", "re": "^\\s*\u003c!DOCTYPE html>", "ok": "Empieza por \u003c!DOCTYPE html>.", "ko": "La primera línea tiene que ser \u003c!DOCTYPE html>."}, {"t": "sel", "s": "html[lang=\"es\"]", "ok": "La página dice que está en español (lang=\"es\").", "ko": "Falta lang=\"es\" en la etiqueta \u003chtml>."}, {"t": "sel", "s": "meta[charset]", "ok": "Tiene \u003cmeta charset=\"utf-8\">: las tildes y la ñ se verán bien.", "ko": "Falta \u003cmeta charset=\"utf-8\"> dentro del \u003chead>."}, {"t": "texto", "s": "title", "re": "Cerezo Rock", "ok": "El título de la pestaña es «Cerezo Rock».", "ko": "Cambia el texto de \u003ctitle> por «Cerezo Rock»."}, {"t": "texto", "s": "h1", "re": "Cerezo Rock", "ok": "Hay un título \u003ch1> con el nombre del grupo.", "ko": "Escribe un \u003ch1> con el nombre del grupo: Cerezo Rock."}, {"t": "texto", "s": "p", "re": "Valle del Jerte", "ok": "El párrafo tiene la frase de presentación.", "ko": "Cambia el párrafo por la frase de presentación (está en textos.txt)."}]</script>
+    </div>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">2</span> Títulos, negrita y listas</h3>
+    <pre class="codigo">&lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+  &lt;li&gt;…&lt;/li&gt;
+&lt;/ul&gt;</pre>
+    <p><code>&lt;h2&gt;</code> es un título de segundo nivel; <code>&lt;ul&gt;</code> abre una lista con
+    viñetas y cada <code>&lt;li&gt;</code> es un elemento. <code>&lt;strong&gt;</code> marca lo importante
+    (sale en negrita).</p>
+    <p><strong>Haz:</strong> pon <em>Valle del Jerte</em> en negrita y añade los tres conciertos de
+    <code>textos.txt</code> en una lista, con la fecha en negrita.</p>
+    <div class="editor" data-editor="taller-html-2">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 2</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 2">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el Valle del Jerte. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;!-- Escribe aquí los conciertos --&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 2: títulos y listas"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "p strong", "ok": "Hay algo en negrita dentro del párrafo.", "ko": "Pon «Valle del Jerte» en negrita con \u003cstrong>…\u003c/strong>."}, {"t": "texto", "s": "h2", "re": "[Cc]onciertos", "ok": "Hay un título \u003ch2> para los conciertos.", "ko": "Añade un \u003ch2>Próximos conciertos\u003c/h2>."}, {"t": "sel", "s": "ul > li", "min": 3, "ok": "La lista tiene los tres conciertos.", "ko": "Haz una lista \u003cul> con un \u003cli> por concierto (tres)."}, {"t": "sel", "s": "ul > li > strong", "min": 3, "ok": "Las tres fechas están en negrita.", "ko": "Pon la fecha de cada concierto en negrita con \u003cstrong>."}]</script>
+    </div>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">3</span> Imágenes: <code>src</code>, <code>alt</code>, <code>width</code> y <code>height</code></h3>
+    <pre class="codigo">&lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;</pre>
+    <p><code>&lt;img&gt;</code> no se cierra. Sus cuatro atributos ya los viste en el 3.6:</p>
+    <ul>
+      <li><code>src</code>: la ruta <strong>relativa</strong> desde la página: <code>img/logo.png</code> es «dentro
+      de la carpeta img, el archivo logo.png». En un servidor <code>IMG/Logo.PNG</code> es otro archivo:
+      escribe las rutas exactamente igual que los nombres, en minúsculas.</li>
+      <li><code>alt</code>: describe lo que se ve. Lo lee el lector de pantalla y aparece si la imagen no carga.</li>
+      <li><code>width</code> y <code>height</code>: los píxeles reales de la imagen (los tienes en <code>LEEME.txt</code>).</li>
+    </ul>
+    <p><strong>Haz:</strong> el logotipo de arriba sale <strong>roto</strong>. Arregla su ruta y ponle
+    <code>alt</code>, <code>width</code> y <code>height</code>. Después, donde dice el comentario, pon la foto
+    <code>img/valle-1200.webp</code> (1200 × 800).</p>
+    <div class="editor" data-editor="taller-html-3">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 3</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 3">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;img src=&quot;IMG/Logo.PNG&quot;&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el &lt;strong&gt;Valle del Jerte&lt;/strong&gt;. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;!-- Aquí va la foto del valle --&gt;
+
+  &lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 15 de mayo de 2027&lt;/strong&gt; · Navaconcejo · Fiesta de la primavera&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 12 de junio de 2027&lt;/strong&gt; · Jerte · Fiestas de verano&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 3: imágenes"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "img", "min": 2, "ok": "Hay dos imágenes: el logotipo y la foto.", "ko": "Tiene que haber dos \u003cimg>: el logotipo y la foto del valle."}, {"t": "rutas", "ok": "Todas las rutas existen y están en minúsculas.", "ko": "Esta ruta no existe:"}, {"t": "sel", "s": "img[src=\"img/valle-1200.webp\"]", "ok": "La foto del valle está puesta.", "ko": "Añade la foto img/valle-1200.webp después del párrafo."}, {"t": "alt", "ok": "Todas las imágenes tienen un alt que describe lo que se ve.", "ko": "Falta el alt (o es muy corto) en:"}, {"t": "cada", "s": "img", "c": "[width][height]", "ok": "Todas las imágenes tienen width y height.", "ko": "Pon width y height (sus píxeles) a cada imagen."}]</script>
+    </div>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">4</span> Enlaces y comentarios</h3>
+    <pre class="codigo">&lt;p&gt;Escríbenos a &lt;a href=&quot;mailto:cerezorock@example.com&quot;&gt;cerezorock@example.com&lt;/a&gt;.&lt;/p&gt;
+&lt;!-- Esto es un comentario: el navegador no lo enseña --&gt;</pre>
+    <p><code>&lt;a href="…"&gt;</code> es un enlace. El <code>href</code> puede ser otra página
+    (<code>galeria.html</code>), una web (<code>https://…</code>) o un correo (<code>mailto:…</code>).
+    Los comentarios sirven para dejarte notas en el código.</p>
+    <p><strong>Haz:</strong> añade al final un apartado <em>Contacto</em> con el enlace de correo y escribe
+    un comentario encima del logotipo que diga qué es esa parte.</p>
+    <div class="editor" data-editor="taller-html-4">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 4</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 4">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre del grupo debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el &lt;strong&gt;Valle del Jerte&lt;/strong&gt;. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;img src=&quot;img/valle-1200.webp&quot; alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;
+
+  &lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 15 de mayo de 2027&lt;/strong&gt; · Navaconcejo · Fiesta de la primavera&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 12 de junio de 2027&lt;/strong&gt; · Jerte · Fiestas de verano&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 4: enlaces y comentarios"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "texto", "s": "h2", "re": "[Cc]ontacto", "ok": "Hay un apartado de contacto.", "ko": "Añade un \u003ch2>Contacto\u003c/h2> al final."}, {"t": "sel", "s": "a[href^=\"mailto:\"]", "ok": "Hay un enlace de correo (mailto:).", "ko": "Pon un enlace \u003ca href=\"mailto:…\"> con la dirección de correo."}, {"t": "re", "re": "\u003c!--[\\s\\S]*?-->", "ok": "Hay al menos un comentario.", "ko": "Escribe un comentario \u003c!-- … --> que explique una parte de la página."}]</script>
+    </div>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">✓</span> Guárdalo de verdad</h3>
+    <ol>
+      <li>Copia el código del paso 4 y abre el Bloc de notas. Pégalo.</li>
+      <li><em>Archivo &gt; Guardar como…</em>, ve a <code>Tema3_Proyecto/taller-html</code>. En <em>Tipo</em> elige
+      <em>Todos los archivos</em>, en <em>Codificación</em> <strong>UTF-8</strong> y llámalo <code>index.html</code>.</li>
+      <li>Ábrelo con doble clic. Para seguir editando: clic derecho &gt; <em>Abrir con &gt; Bloc de notas</em>.
+      Guarda y recarga el navegador con F5 cada vez que cambies algo.</li>
+    </ol>
+    <p class="comprueba">Se ven el logotipo y la foto, la pestaña dice «Cerezo Rock», las tildes salen bien
+    y el enlace de correo abre el programa de correo.</p>
+  </section>
+
+  <h3 id="apartado-asi-debe-quedar-la-sesion-1">Así debe quedar la sesión 1</h3>
+  <div class="resultados">
+    <figure class=""><a href="../assets/img/taller-html/s1-escritorio.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s1-escritorio.jpg" alt="Página de Cerezo Rock sin estilos: logotipo, título, frase, foto grande del valle, conciertos y contacto" loading="lazy"></a><figcaption>Sin estilos, todo una columna y la foto a su tamaño real. Es normal: el aspecto llega en la sesión 3.</figcaption></figure>
+  </div>
+
+  <div class="sesion"><h2 id="apartado-sesion-2-la-galeria-y-las-imagenes-para-la-web">Sesión 2 · La galería y las imágenes para la web</h2>
+  <p>Pies de foto, carga diferida, una foto para cada pantalla, créditos e icono.</p></div>
+
+  <section class="paso">
+    <h3><span class="n">5</span> La galería: <code>figure</code> y <code>figcaption</code></h3>
+    <pre class="codigo">&lt;figure&gt;
+  &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;…&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+  &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+    <p><code>&lt;figure&gt;</code> agrupa una imagen con su pie de foto (<code>&lt;figcaption&gt;</code>), igual que
+    «Figura 1: …» en tus memorias. <code>loading="lazy"</code> hace que la foto no se descargue hasta que
+    te acercas a ella: úsalo en todas menos en las de arriba del todo.</p>
+    <p><strong>Haz:</strong> añade un <code>&lt;h2&gt;Galería&lt;/h2&gt;</code> y las tres fotos (escenario, guitarra
+    y auriculares, 900 × 600), cada una con su <code>figure</code>, su <code>alt</code> y el pie de <code>textos.txt</code>.</p>
+    <div class="editor" data-editor="taller-html-5">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 5</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 5">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Cabecera: logotipo y nombre del grupo --&gt;
+  &lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre del grupo debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el &lt;strong&gt;Valle del Jerte&lt;/strong&gt;. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;img src=&quot;img/valle-1200.webp&quot; alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;
+
+  &lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 15 de mayo de 2027&lt;/strong&gt; · Navaconcejo · Fiesta de la primavera&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 12 de junio de 2027&lt;/strong&gt; · Jerte · Fiestas de verano&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;!-- Aquí va la galería --&gt;
+
+  &lt;h2&gt;Contacto&lt;/h2&gt;
+  &lt;p&gt;Escríbenos a &lt;a href=&quot;mailto:cerezorock@example.com&quot;&gt;cerezorock@example.com&lt;/a&gt;.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 5: la galería"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "figure", "min": 3, "ok": "Hay tres fotos en la galería.", "ko": "Pon las tres fotos, cada una dentro de su \u003cfigure>."}, {"t": "contiene", "s": "figure", "c": ["img", "figcaption"], "ok": "Cada \u003cfigure> tiene su imagen y su pie de foto.", "ko": "Cada \u003cfigure> necesita un \u003cimg> y un \u003cfigcaption>."}, {"t": "cada", "s": "figure img", "c": "[loading=\"lazy\"]", "ok": "Las fotos de la galería tienen carga diferida.", "ko": "Añade loading=\"lazy\" a las fotos de la galería."}, {"t": "rutas", "ok": "Todas las rutas existen y están en minúsculas.", "ko": "Esta ruta no existe:"}, {"t": "alt", "ok": "Todas las imágenes tienen un alt que describe lo que se ve.", "ko": "Falta el alt (o es muy corto) en:"}, {"t": "cada", "s": "img", "c": "[width][height]", "ok": "Todas las imágenes tienen width y height.", "ko": "Pon width y height a cada imagen."}]</script>
+    </div>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">6</span> Una foto para cada pantalla: <code>srcset</code> y <code>sizes</code></h3>
+    <p>Un móvil de 390 px no necesita una foto de 1200 px: tarda más y gasta datos. Con
+    <code>srcset</code> le das al navegador las dos versiones con su ancho (<code>600w</code>, <code>1200w</code>)
+    y él elige la que le basta. <code>sizes="100vw"</code> le dice que la foto ocupa todo el ancho de la
+    pantalla. <code>src</code> se queda para los navegadores antiguos.</p>
+    <pre class="codigo">&lt;img src=&quot;img/valle-1200.webp&quot;
+     srcset=&quot;img/valle-600.webp 600w, img/valle-1200.webp 1200w&quot;
+     sizes=&quot;100vw&quot;
+     alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;</pre>
+    <p><strong>Haz:</strong> añade <code>srcset</code> y <code>sizes</code> a la foto del valle.</p>
+    <div class="editor" data-editor="taller-html-6">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 6</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 6">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Cabecera: logotipo y nombre del grupo --&gt;
+  &lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre del grupo debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el &lt;strong&gt;Valle del Jerte&lt;/strong&gt;. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;img src=&quot;img/valle-1200.webp&quot; alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;
+
+  &lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 15 de mayo de 2027&lt;/strong&gt; · Navaconcejo · Fiesta de la primavera&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 12 de junio de 2027&lt;/strong&gt; · Jerte · Fiestas de verano&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;Galería&lt;/h2&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;Escenario con batería, dos amplificadores y focos de colores&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/guitarra.webp&quot; alt=&quot;Guitarra acústica de madera sobre un fondo claro&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;La guitarra acústica de las baladas.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/auriculares.webp&quot; alt=&quot;Auriculares negros con micrófono&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;Los auriculares del local de ensayo.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;h2&gt;Contacto&lt;/h2&gt;
+  &lt;p&gt;Escríbenos a &lt;a href=&quot;mailto:cerezorock@example.com&quot;&gt;cerezorock@example.com&lt;/a&gt;.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 6: srcset"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "img[srcset*=\"valle-600.webp 600w\"]", "ok": "El srcset ofrece la foto pequeña (600w).", "ko": "En el srcset de la foto del valle falta img/valle-600.webp 600w."}, {"t": "sel", "s": "img[srcset*=\"valle-1200.webp 1200w\"]", "ok": "El srcset ofrece la foto grande (1200w).", "ko": "En el srcset falta img/valle-1200.webp 1200w."}, {"t": "sel", "s": "img[srcset][sizes]", "ok": "Tiene sizes: el navegador sabe a qué ancho se verá.", "ko": "Añade sizes=\"100vw\" a la misma imagen."}, {"t": "rutas", "ok": "Todas las rutas existen y están en minúsculas.", "ko": "Esta ruta no existe:"}]</script>
+    </div>
+    <p class="comprueba">En tu <code>index.html</code>: F12, pestaña <em>Red</em>, activa el modo móvil
+    (Ctrl+Mayús+M) con 390 de ancho y recarga con F5. En la lista sale <code>valle-600.webp</code> y no
+    <code>valle-1200.webp</code>. Quita el modo móvil, recarga y verás la grande.</p>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">7</span> Créditos, licencia e icono</h3>
+    <p>Lo que no es tuyo se cita con sus cuatro datos (3.6): título, autor, licencia y fuente. La licencia,
+    con enlace a su página. Va en el pie de página, <code>&lt;footer&gt;</code>. El icono de la pestaña se
+    enlaza en el <code>&lt;head&gt;</code>.</p>
+    <pre class="codigo">&lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;        &lt;!-- en el head --&gt;
+
+&lt;footer&gt;
+  &lt;p&gt;Foto del valle: «Valle en primavera» · Ana Pérez ·
+    &lt;a href=&quot;https://creativecommons.org/licenses/by/4.0/deed.es&quot;&gt;CC BY 4.0&lt;/a&gt; · Wikimedia Commons.
+    Resto de imágenes: Cerezo Rock, 2027.&lt;/p&gt;
+&lt;/footer&gt;</pre>
+    <p><strong>Haz:</strong> añade el <code>footer</code> con los créditos al final del <code>body</code> y el icono en el
+    <code>head</code>. La cita del valle es inventada, para practicar. El icono no se ve en el editor: míralo en la pestaña
+    de tu navegador.</p>
+    <div class="editor" data-editor="taller-html-7">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 7</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 7">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Cerezo Rock&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Cabecera: logotipo y nombre del grupo --&gt;
+  &lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre del grupo debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+  &lt;p&gt;Rock desde el &lt;strong&gt;Valle del Jerte&lt;/strong&gt;. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.&lt;/p&gt;
+
+  &lt;img src=&quot;img/valle-1200.webp&quot;
+       srcset=&quot;img/valle-600.webp 600w, img/valle-1200.webp 1200w&quot;
+       sizes=&quot;100vw&quot;
+       alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;
+
+  &lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 15 de mayo de 2027&lt;/strong&gt; · Navaconcejo · Fiesta de la primavera&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sábado 12 de junio de 2027&lt;/strong&gt; · Jerte · Fiestas de verano&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;Galería&lt;/h2&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;Escenario con batería, dos amplificadores y focos de colores&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/guitarra.webp&quot; alt=&quot;Guitarra acústica de madera sobre un fondo claro&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;La guitarra acústica de las baladas.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/auriculares.webp&quot; alt=&quot;Auriculares negros con micrófono&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;Los auriculares del local de ensayo.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;h2&gt;Contacto&lt;/h2&gt;
+  &lt;p&gt;Escríbenos a &lt;a href=&quot;mailto:cerezorock@example.com&quot;&gt;cerezorock@example.com&lt;/a&gt;.&lt;/p&gt;
+
+  &lt;!-- Aquí van los créditos --&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 7: créditos e icono"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "footer", "ok": "Hay un pie de página \u003cfooter>.", "ko": "Añade un \u003cfooter> al final del \u003cbody>."}, {"t": "texto", "s": "footer", "re": "Ana Pérez", "ok": "Los créditos citan al autor de la foto.", "ko": "Escribe la cita de la foto en el footer: título, autor, licencia y fuente."}, {"t": "sel", "s": "footer a[href*=\"creativecommons.org\"]", "ok": "La licencia enlaza a su página.", "ko": "Haz que «CC BY 4.0» sea un enlace a la página de la licencia."}, {"t": "sel", "s": "head link[rel=\"icon\"][href=\"favicon.ico\"]", "ok": "El icono de la pestaña está enlazado.", "ko": "En el \u003chead>, añade \u003clink rel=\"icon\" href=\"favicon.ico\">."}]</script>
+    </div>
+    <p class="comprueba">En tu <code>index.html</code>, la pestaña muestra las cerezas. Con F12 &gt; Red y F5,
+    abajo sale lo transferido: la página entera pesa menos de 200 KB (el límite del 3.6 era 1 MB).</p>
+  </section>
+
+  <h3 id="apartado-asi-debe-quedar-la-sesion-2">Así debe quedar la sesión 2</h3>
+  <div class="resultados">
+    <figure class="movil"><a href="../assets/img/taller-html/s2-movil.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s2-movil.jpg" alt="La misma página en un móvil: todo se ve diminuto y la foto se sale del ancho" loading="lazy"></a><figcaption>En el móvil, sin estilos, todo sale diminuto y la foto se sale del ancho. Lo arreglas en la sesión 3.</figcaption></figure>
+  </div>
+
+  <div class="sesion"><h2 id="apartado-sesion-3-dos-paginas-y-un-poco-de-estilo">Sesión 3 · Dos páginas y un poco de estilo</h2>
+  <p>Un menú que une dos páginas, la etiqueta del móvil y una hoja de estilos.</p></div>
+
+  <section class="paso">
+    <h3><span class="n">8</span> Una segunda página y un menú</h3>
+    <ol>
+      <li>Haz una copia de <code>index.html</code> en la misma carpeta y llámala <code>galeria.html</code>
+      (sin tilde: es un nombre de archivo).</li>
+      <li>En <code>galeria.html</code> deja solo el título y la galería; en <code>index.html</code> quita la galería.</li>
+      <li>En las dos, debajo del <code>&lt;h1&gt;</code>, pon el mismo menú:</li>
+    </ol>
+    <pre class="codigo">&lt;nav&gt;
+  &lt;a href=&quot;index.html&quot;&gt;Inicio&lt;/a&gt;
+  &lt;a href=&quot;galeria.html&quot;&gt;Galería&lt;/a&gt;
+&lt;/nav&gt;</pre>
+    <p>Y en el <code>head</code> de las dos, la etiqueta que le dice al móvil que use su ancho real en vez de
+    imitar una pantalla de ordenador (por eso todo salía diminuto en la sesión 2):</p>
+    <pre class="codigo">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</pre>
+    <p><strong>Haz:</strong> en el editor está la página de la galería. Añade el menú y la etiqueta viewport.
+    Los enlaces del menú no funcionan aquí (solo hay una página): pruébalos en tu carpeta.</p>
+    <div class="editor" data-editor="taller-html-8">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 8</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 8">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Galería · Cerezo Rock&lt;/title&gt;
+  &lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+
+  &lt;!-- Aquí va el menú --&gt;
+
+  &lt;h2&gt;Galería&lt;/h2&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;Escenario con batería, dos amplificadores y focos de colores&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/guitarra.webp&quot; alt=&quot;Guitarra acústica de madera sobre un fondo claro&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;La guitarra acústica de las baladas.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src=&quot;img/auriculares.webp&quot; alt=&quot;Auriculares negros con micrófono&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;Los auriculares del local de ensayo.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;Imágenes: Cerezo Rock, 2027.&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 8: el menú"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "head meta[name=\"viewport\"]", "ok": "Tiene la etiqueta viewport para el móvil.", "ko": "En el \u003chead>, añade la etiqueta meta viewport."}, {"t": "sel", "s": "nav", "ok": "Hay un menú \u003cnav>.", "ko": "Añade un \u003cnav> debajo del \u003ch1>."}, {"t": "sel", "s": "nav a[href=\"index.html\"]", "ok": "El menú enlaza con la página de inicio.", "ko": "En el menú, un enlace a index.html."}, {"t": "sel", "s": "nav a[href=\"galeria.html\"]", "ok": "El menú enlaza con la galería.", "ko": "En el menú, un enlace a galeria.html (sin tilde: es un nombre de archivo)."}]</script>
+    </div>
+    <p class="comprueba">En tu carpeta, desde cualquiera de las dos páginas llegas a la otra con el menú.</p>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">9</span> Un poco de estilo: CSS</h3>
+    <p>El HTML dice <em>qué</em> es cada cosa; el <strong>CSS</strong> dice <em>cómo se ve</em>. Una regla tiene un
+    selector (a qué afecta) y, entre llaves, propiedades con su valor:</p>
+    <pre class="codigo">body {
+  font-family: Arial, sans-serif;
+  background: #fff8f8;
+  max-width: 60rem;      /* la página no pasa de este ancho… */
+  margin: 0 auto;        /* …y queda centrada */
+  padding: 1rem;
+}
+
+img {
+  max-width: 100%;       /* ninguna imagen se sale de la pantalla */
+  height: auto;          /* y conserva su proporción */
+}
+
+h1, h2 { color: #b5123a; }
+
+nav a {                  /* los enlaces del menú, como botones */
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background: #b5123a;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.galeria {               /* tantas columnas como quepan, de 14rem como mínimo */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}</pre>
+    <p><code>.galeria</code> afecta a lo que tenga <code>class="galeria"</code>: en la página, el
+    <code>&lt;div&gt;</code> que envuelve las tres fotos. Cambia los colores a tu gusto.</p>
+    <p><strong>Haz:</strong> en el editor, escribe las reglas dentro de <code>&lt;style&gt;</code> y mira cómo cambia.
+    El logotipo sale enorme: inventa tú una regla <code>.logo</code> que lo deje a 120 px de ancho.</p>
+    <div class="editor" data-editor="taller-html-9">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 9</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 9">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Galería · Cerezo Rock&lt;/title&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;
+  &lt;style&gt;
+    /* En tu carpeta, estas reglas van en estilo.css. Escríbelas aquí debajo. */
+
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre del grupo debajo&quot; width=&quot;300&quot; height=&quot;300&quot; class=&quot;logo&quot;&gt;
+    &lt;h1&gt;Cerezo Rock&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href=&quot;index.html&quot;&gt;Inicio&lt;/a&gt;
+      &lt;a href=&quot;galeria.html&quot;&gt;Galería&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;h2&gt;Galería&lt;/h2&gt;
+    &lt;div class=&quot;galeria&quot;&gt;
+    &lt;figure&gt;
+      &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;Escenario con batería, dos amplificadores y focos de colores&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+      &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;figure&gt;
+      &lt;img src=&quot;img/guitarra.webp&quot; alt=&quot;Guitarra acústica de madera sobre un fondo claro&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+      &lt;figcaption&gt;La guitarra acústica de las baladas.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;figure&gt;
+      &lt;img src=&quot;img/auriculares.webp&quot; alt=&quot;Auriculares negros con micrófono&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+      &lt;figcaption&gt;Los auriculares del local de ensayo.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;Imágenes: Cerezo Rock, 2027.&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 9: estilos"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "re", "re": "body\\s*\\{[^}]*max-width", "ok": "El body tiene un ancho máximo.", "ko": "En la regla body, pon un max-width (por ejemplo, 60rem)."}, {"t": "re", "re": "body\\s*\\{[^}]*margin\\s*:\\s*0\\s+auto", "ok": "La página está centrada (margin: 0 auto).", "ko": "En la regla body, centra la página con margin: 0 auto."}, {"t": "re", "re": "img\\s*\\{[^}]*max-width\\s*:\\s*100%", "ok": "Las imágenes no se salen de la pantalla.", "ko": "Escribe la regla img con max-width: 100%."}, {"t": "re", "re": "img\\s*\\{[^}]*height\\s*:\\s*auto", "ok": "Las imágenes conservan su proporción.", "ko": "En la regla img, añade height: auto."}, {"t": "re", "re": "nav\\s+a\\s*\\{", "ok": "Hay estilo para los enlaces del menú.", "ko": "Escribe una regla nav a { … } para los botones del menú."}, {"t": "re", "re": "\\.galeria\\s*\\{[^}]*display\\s*:\\s*grid", "ok": "La galería se reparte en columnas (grid).", "ko": "Escribe la regla .galeria con display: grid."}]</script>
+    </div>
+    <p><strong>En tu carpeta:</strong> crea <code>estilo.css</code> con las reglas (sin <code>&lt;style&gt;</code>) y enlázala en el
+    <code>head</code> de las dos páginas con <code>&lt;link rel="stylesheet" href="estilo.css"&gt;</code>. Una sola hoja
+    para las dos: si cambias un color, cambia en toda la web.</p>
+    <p class="comprueba">Con F12 y Ctrl+Mayús+M a 390 px, la foto cabe en la pantalla, el texto se lee sin hacer
+    zoom y la galería se pone en una sola columna.</p>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">10</span> Repaso final: si algo no sale</h3>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t-html">
+      <thead><tr><th>Lo que ves</th><th>Por qué pasa</th><th>Cómo se arregla</th></tr></thead>
+      <tbody>
+        <tr><td>Un icono de imagen rota</td><td>La ruta de <code>src</code> no coincide con el archivo (mayúsculas, extensión, carpeta).</td><td>Compara letra a letra con el nombre del archivo. F12 &gt; Consola dice cuál falla.</td></tr>
+        <tr><td>Sale <code>Ã³</code> en vez de <code>ó</code></td><td>Falta <code>&lt;meta charset="utf-8"&gt;</code> o el archivo no se guardó en UTF-8.</td><td>Añade la etiqueta y vuelve a guardar eligiendo UTF-8.</td></tr>
+        <tr><td>El Bloc de notas lo guarda como <code>index.html.txt</code></td><td>En <em>Tipo</em> estaba «Documentos de texto».</td><td>Guardar como &gt; Tipo: <em>Todos los archivos</em>.</td></tr>
+        <tr><td>Media página sale en negrita o como enlace</td><td>Una etiqueta abierta sin cerrar (<code>&lt;strong&gt;</code>, <code>&lt;a&gt;</code>).</td><td>Busca dónde empieza el fallo y cierra la etiqueta.</td></tr>
+        <tr><td>Los estilos no hacen nada</td><td>El <code>href</code> del <code>link</code> no apunta a <code>estilo.css</code> o falta una llave <code>}</code>.</td><td>Revisa el nombre y que cada regla abra y cierre llave.</td></tr>
+        <tr><td>En el móvil todo sale diminuto</td><td>Falta la etiqueta <code>viewport</code>.</td><td>Añádela en el <code>head</code> de cada página.</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Antes de enseñárselo al profesor:</strong></p>
+    <ul class="entrega-lista">
+      <li>Las dos páginas se abren con doble clic y el menú lleva de una a otra.</li>
+      <li>Ninguna imagen sale rota y todas tienen <code>alt</code>, <code>width</code> y <code>height</code>.</li>
+      <li>En el móvil (390 px) se descarga <code>valle-600.webp</code> y nada se sale de la pantalla.</li>
+      <li>Los créditos citan la foto con título, autor, licencia y fuente, y la pestaña tiene el icono.</li>
+    </ul>
+    <p><strong>Reto (opcional):</strong> haz lo mismo con <strong>tu</strong> grupo o tu estudio, con el kit que
+    exportaste en el 3.5: tu logotipo, tu portada, tus fotos y tus créditos.</p>
+  </section>
+
+  <h3 id="apartado-asi-debe-quedar-la-sesion-3">Así debe quedar la sesión 3</h3>
+  <div class="resultados">
+    <figure class=""><a href="../assets/img/taller-html/s3-inicio-escritorio.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-inicio-escritorio.jpg" alt="Página de inicio de Cerezo Rock con estilos: logotipo pequeño, título granate, menú con dos botones, frase, foto y conciertos" loading="lazy"></a><figcaption>Inicio, en el ordenador: ancho limitado y centrado, menú con botones.</figcaption></figure>
+    <figure class=""><a href="../assets/img/taller-html/s3-galeria-escritorio.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-galeria-escritorio.jpg" alt="Página de la galería con las tres fotos en tres columnas" loading="lazy"></a><figcaption>Galería, en el ordenador: tres columnas.</figcaption></figure>
+    <figure class="movil"><a href="../assets/img/taller-html/s3-inicio-movil.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-inicio-movil.jpg" alt="Página de inicio en un móvil: la foto cabe y el texto se lee" loading="lazy"></a><figcaption>Inicio, en el móvil (390 px).</figcaption></figure>
+    <figure class="movil"><a href="../assets/img/taller-html/s3-galeria-movil.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-galeria-movil.jpg" alt="Galería en un móvil: las fotos una debajo de otra" loading="lazy"></a><figcaption>Galería, en el móvil: una columna.</figcaption></figure>
+  </div>
+
+  <h2 id="apartado-chuleta-de-etiquetas">Chuleta de etiquetas</h2>
+  <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t-html">
+    <thead><tr><th>Etiqueta</th><th>Para qué</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;h1&gt;</code> … <code>&lt;h3&gt;</code></td><td>Títulos, de más a menos importante. Un solo <code>h1</code> por página.</td></tr>
+      <tr><td><code>&lt;p&gt;</code> · <code>&lt;strong&gt;</code> · <code>&lt;em&gt;</code></td><td>Párrafo · texto importante (negrita) · énfasis (cursiva).</td></tr>
+      <tr><td><code>&lt;ul&gt;</code> / <code>&lt;ol&gt;</code> con <code>&lt;li&gt;</code></td><td>Lista con viñetas / numerada, y cada elemento.</td></tr>
+      <tr><td><code>&lt;a href="…"&gt;</code></td><td>Enlace a otra página, a una web o a un correo (<code>mailto:</code>).</td></tr>
+      <tr><td><code>&lt;img src alt width height&gt;</code></td><td>Imagen. Con <code>loading="lazy"</code>, <code>srcset</code> y <code>sizes</code> si hace falta.</td></tr>
+      <tr><td><code>&lt;figure&gt;</code> · <code>&lt;figcaption&gt;</code></td><td>Imagen con su pie de foto.</td></tr>
+      <tr><td><code>&lt;header&gt;</code> · <code>&lt;nav&gt;</code> · <code>&lt;main&gt;</code> · <code>&lt;footer&gt;</code></td><td>Cabecera · menú · contenido principal · pie de página.</td></tr>
+      <tr><td><code>&lt;div class="…"&gt;</code></td><td>Una caja sin significado, para agrupar y dar estilo con CSS.</td></tr>
+      <tr><td><code>&lt;link rel="stylesheet"&gt;</code> · <code>&lt;link rel="icon"&gt;</code></td><td>En el <code>head</code>: la hoja de estilos y el icono de la pestaña.</td></tr>
+      <tr><td><code>&lt;!-- … --&gt;</code></td><td>Comentario: no se ve en la página.</td></tr>
+    </tbody>
+  </table></div>
+
+  <nav class="nav-temas" aria-label="Página anterior y siguiente del tema">
+    <a href="ut03-examen.html">&laquo; Preparar el examen</a>
+    <span></span>
+  </nav>
+
+  <footer class="pie">
+    <p>0223 Aplicaciones ofimáticas · Material de consulta del alumnado.
+    Currículo: Decreto 272/2009 (Extremadura).</p>
+  </footer>
+
+</main></div>
+<script>
+(function () {
+  var BASE = new URL('../descargas/taller-html/', location.href).href;
+  var FICHEROS = ["img/logo.png", "img/valle-1200.webp", "img/valle-600.webp", "img/escenario.webp", "img/guitarra.webp", "img/auriculares.webp", "favicon.ico"];
+  function conBase(codigo) {
+    var base = '<base href="' + BASE + '" target="_blank">';
+    if (/<head[^>]*>/i.test(codigo)) return codigo.replace(/<head[^>]*>/i, function (m) { return m + base; });
+    return base + codigo;
+  }
+  function guardar(clave, valor) { try { localStorage.setItem(clave, valor); } catch (e) {} }
+  function leer(clave) { try { return localStorage.getItem(clave); } catch (e) { return null; } }
+  function borrar(clave) { try { localStorage.removeItem(clave); } catch (e) {} }
+  function rutas(d) {
+    var lista = [];
+    d.querySelectorAll('img[src]').forEach(function (i) { lista.push(i.getAttribute('src')); });
+    d.querySelectorAll('img[srcset]').forEach(function (i) {
+      i.getAttribute('srcset').split(',').forEach(function (p) { var r = p.trim().split(/\s+/)[0]; if (r) lista.push(r); });
+    });
+    d.querySelectorAll('link[rel="icon"][href]').forEach(function (l) { lista.push(l.getAttribute('href')); });
+    return lista.filter(function (r) { return FICHEROS.indexOf(r) < 0; });
+  }
+  function comprobar(codigo, reglas) {
+    var d = new DOMParser().parseFromString(codigo, 'text/html');
+    return reglas.map(function (r) {
+      var bien = true, extra = '';
+      try {
+        if (r.t === 're') bien = new RegExp(r.re, 'i').test(codigo);
+        else if (r.t === 'sel') bien = d.querySelectorAll(r.s).length >= (r.min || 1);
+        else if (r.t === 'cada') { var e = d.querySelectorAll(r.s); bien = e.length > 0 && Array.prototype.every.call(e, function (x) { return x.matches(r.c); }); }
+        else if (r.t === 'contiene') { var f = d.querySelectorAll(r.s); bien = f.length > 0 && Array.prototype.every.call(f, function (x) { return r.c.every(function (c) { return x.querySelector(c); }); }); }
+        else if (r.t === 'texto') bien = Array.prototype.some.call(d.querySelectorAll(r.s), function (x) { return new RegExp(r.re).test(x.textContent); });
+        else if (r.t === 'rutas') { var malas = rutas(d); bien = malas.length === 0; extra = malas.join(', '); }
+        else if (r.t === 'alt') {
+          var sin = Array.prototype.filter.call(d.querySelectorAll('img'), function (i) { return (i.getAttribute('alt') || '').trim().length < 12; });
+          bien = sin.length === 0; extra = sin.map(function (i) { return i.getAttribute('src') || '<img>'; }).join(', ');
+        }
+      } catch (err) { bien = false; }
+      return { bien: bien, texto: bien ? r.ok : r.ko + (extra ? ' ' + extra : '') };
+    });
+  }
+  document.querySelectorAll('.editor').forEach(function (ed) {
+    var ta = ed.querySelector('textarea'), fr = ed.querySelector('iframe'), res = ed.querySelector('.ed-resultado');
+    var reglas = JSON.parse(ed.querySelector('.ed-reglas').textContent);
+    var clave = ed.getAttribute('data-editor'), inicial = ta.value, t = null;
+    var guardado = leer(clave); if (guardado !== null) ta.value = guardado;
+    function pintar() { fr.srcdoc = conBase(ta.value); }
+    ta.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { pintar(); guardar(clave, ta.value); }, 350); res.innerHTML = ''; });
+    ta.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab' && !e.shiftKey) {
+        e.preventDefault(); var a = ta.selectionStart, b = ta.selectionEnd;
+        ta.value = ta.value.slice(0, a) + '  ' + ta.value.slice(b); ta.selectionStart = ta.selectionEnd = a + 2;
+        ta.dispatchEvent(new Event('input'));
+      }
+    });
+    ed.querySelector('.ed-restaurar').addEventListener('click', function () {
+      if (ta.value !== inicial && !window.confirm('¿Borrar lo que has escrito en este paso y volver al código del principio?')) return;
+      ta.value = inicial; borrar(clave); res.innerHTML = ''; pintar();
+    });
+    ed.querySelector('.ed-comprobar').addEventListener('click', function () {
+      var r = comprobar(ta.value, reglas), todo = r.every(function (x) { return x.bien; });
+      res.innerHTML = '';
+      r.forEach(function (x) { var li = document.createElement('li'); li.className = x.bien ? 'ok' : 'ko'; li.textContent = x.texto; res.appendChild(li); });
+      if (todo) { var li = document.createElement('li'); li.className = 'fin'; li.textContent = 'Paso superado. Pásalo a tu archivo de verdad y sigue.'; res.appendChild(li); }
+    });
+    pintar();
+  });
+})();
+</script>
+</body>
+</html>

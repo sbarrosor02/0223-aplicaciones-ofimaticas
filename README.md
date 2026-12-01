@@ -65,8 +65,8 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   con el hilo de una banda o un estudio de videojuegos. Publicados: 3.1 a
   3.6, laboratorio (9 herramientas: metadatos EXIF, histograma y niveles, capas
   y modos de fusión, conversor de formatos, tamaños para redes e impresión, entre
-  otras) y bloques 3.1 a 3.6 de ejercicios, práctica guiada de GIMP y punto de
-  control. Pendiente: instrumentos de calificación. Las imágenes de práctica
+  otras) y bloques 3.1 a 3.6 de ejercicios, práctica guiada de GIMP, punto de
+  control y taller de HTML. Pendiente: instrumentos de calificación. Las imágenes de práctica
   son inventadas y se generan con
   `scripts/generar_fotos_retoque.py`, `scripts/generar_documento_fotografiado.py`,
   `scripts/generar_material_capas.py` y `scripts/generar_material_exportar.py`;
@@ -74,6 +74,12 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   la práctica guiada de GIMP y del punto de control, con
   `scripts/generar_material_gimp.py` (sus imágenes de resultado, con
   `scripts/generar_resultados_gimp.py`).
+  **Taller de HTML** (En clase, formativo, 3 sesiones): la web de un grupo
+  inventado escrita a mano, con editor en vivo y comprobación en cada paso
+  (`web/temas/ut03-taller-html.html`). Material con
+  `scripts/generar_material_taller_html.py`; capturas con
+  `scripts/generar_resultados_taller_html.py`; soluciones en
+  `temario/soluciones/ut03-taller-html/`.
 - Resto de temas (4 a 10): pendientes.
 
 ## Navegación del aula

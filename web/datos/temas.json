@@ -559,6 +559,11 @@
           "titulo": "Plantilla de página web para publicar imágenes",
           "url": "temas/ut03-6.html#apartado-material-para-practicar",
           "nota": "página con cabecera, logotipo, imagen principal, galería y créditos; cada hueco dice qué imagen va y de qué tamaño; generada con scripts/generar_plantilla_web.py"
+        },
+        {
+          "titulo": "Taller de HTML: la web de Cerezo Rock, desde cero",
+          "url": "temas/ut03-taller-html.html",
+          "nota": "formativo, En clase, 3 sesiones de 1 h; escribir a mano una web de dos páginas: estructura, img con alt/width/height, enlaces, figure/figcaption, loading lazy, srcset y sizes, créditos con licencia, favicon, nav, viewport y CSS básico (grid); editor en vivo con comprobación en cada paso; material taller-html-material.zip (scripts/generar_material_taller_html.py); capturas con scripts/generar_resultados_taller_html.py; soluciones en temario/soluciones/ut03-taller-html/"
         }
       ],
       "secciones": {
@@ -731,6 +736,14 @@
             "titulo": "Subtema 3.6",
             "url": "ut03-6.html#apartado-7-comprueba-lo-que-has-entendido",
             "texto": "Publicar en web, redes e impresión"
+          }
+        ],
+        "enclase": [
+          {
+            "etiqueta": "Taller",
+            "titulo": "Taller de HTML: la web de Cerezo Rock",
+            "url": "ut03-taller-html.html",
+            "texto": "Individual · 3 sesiones · editor en vivo · formativo"
           }
         ]
       }
