@@ -178,7 +178,7 @@ GRUPOS_EJERCICIOS = [('', 'Boletines'), ('interactivo', 'Simuladores e interacti
 
 # 0223: los boletines se llaman bloques, se entregan en Moodle, y «En clase» es trabajo en equipo.
 AYUDA_0223 = {'ejercicios': 'Un boletín por bloque, con su entrega en Moodle. Mira en «Cómo se califica este tema» si cuentan para la nota.',
-              'enclase': 'Retos y prácticas en equipo que hacemos en el aula. Son formativos: no cuentan para la nota.'}
+              'enclase': 'Retos, talleres y prácticas que hacemos en el aula, a veces en equipo. Son formativos: no cuentan para la nota.'}
 GRUPOS_0223 = {'': 'Bloques', 'interactivo': 'Herramientas interactivas'}
 
 def ayuda(clave, texto, code):
@@ -330,6 +330,9 @@ for repo in REPOS:
         secc_tema = secciones_por_tema.get(numero)
         if secc_tema:
             source = organizar(source, path.name, numero, titulos[numero], secc_tema, web, ids_de_boletines(web, numero), code)
+        # Quita el recuadro tal y como se insertó (con o sin aula-plan detrás) para no ir acumulando líneas en blanco.
+        # Son dos pasos porque, juntos en una alternativa, el segundo empieza un carácter antes y gana.
+        source = re.sub(r'<details class="ra-ce calif-tema">.*?</details>\n\n(?=  <details class="ra-ce aula-plan">)', '', source, flags=re.S)
         source = re.sub(r'\n?<details class="ra-ce calif-tema">.*?</details>', '', source, flags=re.S)
         topic = next((t for t in data['temas'] if path.name == 'ut%02d.html' % t['ut']), None)
         box = calificacion_tema(topic, data) if topic else ''

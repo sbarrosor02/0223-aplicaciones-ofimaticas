@@ -41,6 +41,7 @@ programas y aplicando técnicas de captura y edición básicas.
 | 3.6 | Publicar en web, redes e impresión | f | 3 |
 | — | Práctica guiada de GIMP (repaso de 3.1 a 3.6) | c, d, e, f | 3 |
 | — | Punto de control (Jerte Gaming Cup) | c, d, e, f | 3 |
+| — | Taller de HTML (En clase, formativo) | f | 3 |
 
 ## Decisiones de diseño (19/10/2026)
 
@@ -66,4 +67,8 @@ programas y aplicando técnicas de captura y edición básicas.
   profesor, porque las explicaciones de GIMP repartidas en 3.3–3.6 costaban de
   seguir. Suman 6 h frente a las 2 h previstas: el tema pasa de 28 a 32
   sesiones (la programación da 28).
+- Taller de HTML (`ut03-taller-html.html`, En clase, formativo): publicado el
+  01/12/2026 a petición del profesor. Escriben a mano la web de un grupo
+  inventado (estructura, imágenes, srcset, créditos, menú y CSS básico). Suma
+  3 sesiones más: el tema pasa a 35 (la programación da 28).
 - Instrumentos de calificación: pendientes.

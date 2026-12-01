@@ -1,0 +1,57 @@
+/* La página entera: letra, colores y ancho máximo centrado */
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #fff8f8;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Las imágenes nunca se salen de la pantalla */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.logo {
+  width: 120px;
+}
+
+h1, h2 {
+  color: #b5123a;
+}
+
+/* El menú: enlaces como botones */
+nav a {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  margin-right: 0.4rem;
+  background: #b5123a;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* La galería: tantas columnas como quepan, de 14rem como mínimo */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #555;
+  border-top: 1px solid #ddd;
+}

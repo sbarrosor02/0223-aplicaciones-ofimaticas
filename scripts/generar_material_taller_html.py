@@ -1,0 +1,147 @@
+"""Genera el material del taller de HTML del Tema 3 (En clase).
+
+  web/descargas/taller-html/            lo que usa el editor en vivo de la página
+      img/logo.png                      logotipo de Cerezo Rock con transparencia (300 × 300)
+      img/valle-1200.webp               foto principal, 1200 × 800
+      img/valle-600.webp                la misma foto, 600 × 400 (para el móvil, srcset)
+      img/escenario.webp                galería, 900 × 600
+      img/guitarra.webp                 galería, 900 × 600
+      img/auriculares.webp              galería, 900 × 600
+      favicon.ico                       icono de la pestaña
+  web/descargas/taller-html-material.zip
+      taller-html/  lo mismo, más textos.txt (los textos que hay que copiar) y LEEME.txt
+
+Todas las imágenes son inventadas y salen del material del 3.5 y de la práctica
+guiada de GIMP (exportar-foto.jpg, exportar-logo-transparente.png,
+gimp-guiada-material.zip y gimp-control-material.zip).
+
+Uso: python scripts/generar_material_taller_html.py
+"""
+import io
+import zipfile
+from pathlib import Path
+
+from PIL import Image, ImageEnhance, ImageOps
+
+RAIZ = Path(__file__).resolve().parent.parent
+DESC = RAIZ / 'web' / 'descargas'
+DESTINO = DESC / 'taller-html'
+ZIP = DESC / 'taller-html-material.zip'
+
+TEXTOS = '''TEXTOS DE LA WEB DE CEREZO ROCK
+Cópialos y pégalos en tu index.html para no perder tiempo escribiendo.
+
+Nombre del grupo:
+Cerezo Rock
+
+Frase de presentación:
+Rock desde el Valle del Jerte. Cuatro amigos, un local de ensayo en Cabezuela y muchas ganas de hacer ruido.
+
+Próximos conciertos:
+Sábado 17 de abril de 2027 · Cabezuela del Valle · Festival del valle
+Sábado 15 de mayo de 2027 · Navaconcejo · Fiesta de la primavera
+Sábado 12 de junio de 2027 · Jerte · Fiestas de verano
+
+Contacto (dirección de ejemplo, no existe):
+cerezorock@example.com
+
+Pies de foto de la galería:
+escenario.webp   El escenario, listo para la prueba de sonido.
+guitarra.webp    La guitarra acústica de las baladas.
+auriculares.webp Los auriculares del local de ensayo.
+
+Créditos (la cita de la foto del valle es inventada, para practicar):
+Foto del valle: «Valle en primavera» · Ana Pérez · CC BY 4.0 · Wikimedia Commons
+Enlace a la licencia: https://creativecommons.org/licenses/by/4.0/deed.es
+Resto de imágenes: Cerezo Rock, 2027.
+'''
+
+LEEME = '''TALLER DE HTML · Tema 3 · 0223 Aplicaciones ofimáticas
+
+1. Descomprime esta carpeta en Tema3_Proyecto/taller-html.
+2. Dentro crearás tú index.html (sesión 1), galeria.html y estilo.css (sesión 3).
+3. Las imágenes están en img/ ya preparadas para la web: no las renombres.
+4. textos.txt tiene los textos de la página para copiar y pegar.
+
+Imágenes:
+  img/logo.png          300 × 300  (PNG con transparencia)
+  img/valle-1200.webp  1200 × 800
+  img/valle-600.webp    600 × 400  (la misma, para el móvil)
+  img/escenario.webp    900 × 600
+  img/guitarra.webp     900 × 600
+  img/auriculares.webp  900 × 600
+  favicon.ico           icono de la pestaña
+'''
+
+
+def del_zip(nombre_zip, interno):
+    with zipfile.ZipFile(DESC / nombre_zip) as z:
+        return Image.open(io.BytesIO(z.read(interno))).convert('RGB')
+
+
+def recortar(im, ancho, alto):
+    """Recorta al centro a la proporción ancho:alto y escala."""
+    return ImageOps.fit(im, (ancho, alto), Image.LANCZOS)
+
+
+def imagenes():
+    out = {}
+    logo = Image.open(DESC / 'exportar-logo-transparente.png').convert('RGBA')
+    out['img/logo.png'] = logo.resize((300, 300), Image.LANCZOS)
+    valle = Image.open(DESC / 'exportar-foto.jpg').convert('RGB')
+    out['img/valle-1200.webp'] = recortar(valle, 1200, 800)
+    out['img/valle-600.webp'] = recortar(valle, 600, 400)
+    esc = del_zip('gimp-guiada-material.zip', 'gimp-guiada/guiada-escenario.jpg')
+    esc = esc.rotate(-2.8, resample=Image.BICUBIC)              # endereza el suelo
+    w, h = esc.size
+    esc = esc.crop((int(w * .11), int(h * .07), int(w * .95), int(h * .93)))
+    esc = ImageEnhance.Brightness(ImageOps.autocontrast(esc, cutoff=1)).enhance(1.25)
+    out['img/escenario.webp'] = recortar(esc, 900, 600)
+    out['img/guitarra.webp'] = recortar(del_zip('gimp-guiada-material.zip', 'gimp-guiada/guiada-guitarra.jpg'), 900, 600)
+    out['img/auriculares.webp'] = recortar(del_zip('gimp-control-material.zip', 'gimp-control/pc-auriculares.jpg'), 900, 600)
+    return out, logo
+
+
+def guardar(im, ruta):
+    buf = io.BytesIO()
+    if ruta.endswith('.png'):
+        im.save(buf, 'PNG', optimize=True)
+    else:
+        im.save(buf, 'WEBP', quality=78, method=6)
+    return buf.getvalue()
+
+
+def favicon(logo):
+    cuadro = logo.crop(logo.getbbox()) if logo.getbbox() else logo
+    # Solo las cerezas: la mitad de arriba del logotipo (sin el texto).
+    w, h = cuadro.size
+    cerezas = cuadro.crop((0, 0, w, int(h * .72)))
+    lienzo = Image.new('RGBA', (max(cerezas.size),) * 2, (0, 0, 0, 0))
+    lienzo.paste(cerezas, ((lienzo.width - cerezas.width) // 2, (lienzo.height - cerezas.height) // 2))
+    buf = io.BytesIO()
+    lienzo.save(buf, 'ICO', sizes=[(16, 16), (32, 32), (48, 48)])
+    return buf.getvalue()
+
+
+def main():
+    imgs, logo = imagenes()
+    archivos = {ruta: guardar(im, ruta) for ruta, im in imgs.items()}
+    archivos['favicon.ico'] = favicon(logo)
+    for ruta, datos in archivos.items():
+        p = DESTINO / ruta
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(datos)
+    extra = {'textos.txt': TEXTOS.replace('\n', '\r\n').encode('utf-8-sig'),
+             'LEEME.txt': LEEME.replace('\n', '\r\n').encode('utf-8-sig')}
+    with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
+        for ruta, datos in sorted({**archivos, **extra}.items()):
+            info = zipfile.ZipInfo('taller-html/' + ruta, date_time=(2026, 12, 1, 9, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, datos)
+    for ruta, datos in sorted(archivos.items()):
+        print(f'{ruta:24s} {len(datos) // 1024:4d} KB')
+    print(ZIP.relative_to(RAIZ), ZIP.stat().st_size // 1024, 'KB')
+
+
+if __name__ == '__main__':
+    main()
