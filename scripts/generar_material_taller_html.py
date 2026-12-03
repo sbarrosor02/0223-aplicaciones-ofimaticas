@@ -7,13 +7,14 @@
       img/escenario.webp                galería, 900 × 600
       img/guitarra.webp                 galería, 900 × 600
       img/auriculares.webp              galería, 900 × 600
+      img/mando.webp                    para los ejemplos de la página (Jerte Gaming Cup), 300 × 200
       favicon.ico                       icono de la pestaña
   web/descargas/taller-html-material.zip
       taller-html/  lo mismo, más textos.txt (los textos que hay que copiar) y LEEME.txt
 
 Todas las imágenes son inventadas y salen del material del 3.5 y de la práctica
 guiada de GIMP (exportar-foto.jpg, exportar-logo-transparente.png,
-gimp-guiada-material.zip y gimp-control-material.zip).
+gimp-guiada-material.zip, gimp-control-material.zip y capas-mando.jpg).
 
 Uso: python scripts/generar_material_taller_html.py
 """
@@ -70,6 +71,7 @@ Imágenes:
   img/escenario.webp    900 × 600
   img/guitarra.webp     900 × 600
   img/auriculares.webp  900 × 600
+  img/mando.webp        300 × 200  (la de los ejemplos de la página)
   favicon.ico           icono de la pestaña
 '''
 
@@ -99,6 +101,7 @@ def imagenes():
     out['img/escenario.webp'] = recortar(esc, 900, 600)
     out['img/guitarra.webp'] = recortar(del_zip('gimp-guiada-material.zip', 'gimp-guiada/guiada-guitarra.jpg'), 900, 600)
     out['img/auriculares.webp'] = recortar(del_zip('gimp-control-material.zip', 'gimp-control/pc-auriculares.jpg'), 900, 600)
+    out['img/mando.webp'] = recortar(Image.open(DESC / 'capas-mando.jpg').convert('RGB'), 300, 200)
     return out, logo
 
 

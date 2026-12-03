@@ -7,7 +7,7 @@ ce: ["f"]
 horas: 3
 evaluacion: 1
 estado: publicado
-actualizado: 2026-12-01
+actualizado: 2026-12-03
 ---
 
 # Taller de HTML — la web de Cerezo Rock, desde cero
@@ -49,7 +49,10 @@ aquí escribe la página a mano, etiqueta a etiqueta.
    escritorio y a 390 px, tabla de errores típicos y reto opcional con el
    kit del propio proyecto (3.5).
 
-Cada paso de la página tiene un **editor en vivo** (código a la izquierda,
+Cada paso empieza con **«Cómo se usa»** (para qué sirve cada etiqueta, dónde va
+y los fallos típicos) y uno o dos **ejemplos** con su código y cómo se ven, sobre
+otro tema (el torneo Jerte Gaming Cup, con `img/mando.webp`), para que lo adapten
+a Cerezo Rock en vez de copiarlo. Después viene un **editor en vivo** (código a la izquierda,
 resultado a la derecha) con el material del taller y un botón *Comprobar* que
 revisa lo que se pide (etiquetas, atributos, rutas que existen) sin enseñar la
 solución.
@@ -64,3 +67,7 @@ solución.
   32 con la práctica guiada y el punto de control).
 - Se usa el Bloc de notas porque es lo que hay seguro en el aula. Si está
   instalado Visual Studio Code o Notepad++, mejor (colores y autocompletado).
+- 03/12/2026: el profesor pide ejemplos de uso («no te dice cómo usar `<h1>`»).
+  Se añaden «Cómo se usa» y ejemplos con resultado en los nueve pasos; los
+  bloques de código que eran la solución de Cerezo Rock se cambian por ejemplos
+  de otro tema.
