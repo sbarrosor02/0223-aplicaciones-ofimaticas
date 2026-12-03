@@ -9,12 +9,18 @@
       img/auriculares.webp              galería, 900 × 600
       img/mando.webp                    para los ejemplos de la página (Jerte Gaming Cup), 300 × 200
       favicon.ico                       icono de la pestaña
+      lighthouse/lenta.html             página de demostración mal hecha (para Lighthouse)
+      lighthouse/rapida.html            la misma página bien hecha
+      lighthouse/valle-grande.jpg       foto enorme (2400 × 1600) que usa lenta.html
   web/descargas/taller-html-material.zip
       taller-html/  lo mismo, más textos.txt (los textos que hay que copiar) y LEEME.txt
 
 Todas las imágenes son inventadas y salen del material del 3.5 y de la práctica
 guiada de GIMP (exportar-foto.jpg, exportar-logo-transparente.png,
 gimp-guiada-material.zip, gimp-control-material.zip y capas-mando.jpg).
+
+Lighthouse no analiza páginas abiertas desde el disco: por eso las dos páginas
+de demostración se publican y el alumnado las analiza en GitHub Pages.
 
 Uso: python scripts/generar_material_taller_html.py
 """
@@ -125,6 +131,62 @@ def favicon(logo):
     lienzo.save(buf, 'ICO', sizes=[(16, 16), (32, 32), (48, 48)])
     return buf.getvalue()
 
+LENTA = """<html>
+<head>
+<style>
+  body { font-family: Arial, sans-serif; }
+  p { color: #c8c8c8; }
+</style>
+</head>
+<body>
+<h1>Jerte Gaming Cup</h1>
+<p>El torneo de videojuegos del IES Valle del Jerte. Se juega en el aula 12 los viernes por la tarde.</p>
+<img src="valle-grande.jpg" style="width: 600px">
+<p>Así es la sala del torneo:</p>
+<img src="../img/escenario.webp" style="width: 300px">
+<p>Para apuntarte, pulsa <a href="#">aquí</a>.</p>
+</body>
+</html>
+"""
+
+RAPIDA = """<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jerte Gaming Cup</title>
+  <meta name="description" content="El torneo de videojuegos del IES Valle del Jerte.">
+  <link rel="icon" href="../favicon.ico">
+  <style>
+    body { font-family: Arial, sans-serif; color: #222; max-width: 40rem; margin: 0 auto; padding: 1rem; }
+    img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <h1>Jerte Gaming Cup</h1>
+  <p>El torneo de videojuegos del IES Valle del Jerte. Se juega en el aula 12 los viernes por la tarde.</p>
+  <img src="../img/valle-1200.webp"
+       srcset="../img/valle-600.webp 600w, ../img/valle-1200.webp 1200w"
+       sizes="(max-width: 40rem) 100vw, 40rem"
+       alt="El valle en primavera: montañas, un río y cerezos en flor" width="1200" height="800">
+  <p>Así es la sala del torneo:</p>
+  <img src="../img/escenario.webp" alt="Escenario con batería, dos amplificadores y focos de colores"
+       width="900" height="600">
+  <p><a href="mailto:gamingcup@example.com">Apúntate por correo</a>.</p>
+</body>
+</html>
+"""
+
+
+def demo_lighthouse():
+    carpeta = DESTINO / 'lighthouse'
+    carpeta.mkdir(parents=True, exist_ok=True)
+    valle = Image.open(DESC / 'exportar-foto.jpg').convert('RGB')
+    recortar(valle, 2400, 1600).save(carpeta / 'valle-grande.jpg', 'JPEG', quality=95)
+    (carpeta / 'lenta.html').write_text(LENTA, encoding='utf-8')
+    (carpeta / 'rapida.html').write_text(RAPIDA, encoding='utf-8')
+    print('lighthouse/valle-grande.jpg', (carpeta / 'valle-grande.jpg').stat().st_size // 1024, 'KB')
+
 
 def main():
     imgs, logo = imagenes()
@@ -144,6 +206,7 @@ def main():
     for ruta, datos in sorted(archivos.items()):
         print(f'{ruta:24s} {len(datos) // 1024:4d} KB')
     print(ZIP.relative_to(RAIZ), ZIP.stat().st_size // 1024, 'KB')
+    demo_lighthouse()
 
 
 if __name__ == '__main__':
