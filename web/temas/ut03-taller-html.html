@@ -20,6 +20,15 @@
   .t-html th, .t-html td { border: 1px solid var(--linea); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
   .t-html th { background: var(--acento-claro); color: var(--acento); }
   .t-html code { white-space: nowrap; }
+  .ejemplo { border: 1px solid #cfd8e3; border-radius: 8px; margin: 0.8rem 0; overflow: hidden; background: #fff; }
+  .ej-tit { margin: 0; padding: 0.35rem 0.7rem; background: #f1f4f8; border-bottom: 1px solid #cfd8e3; font-weight: 700; font-size: 0.85rem; color: var(--acento); }
+  .ej-cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .ej-cuerpo pre.codigo { margin: 0; border-radius: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .ej-vista { position: relative; border-left: 1px solid #cfd8e3; min-width: 0; padding-top: 1.3rem; }
+  .ej-etq { position: absolute; top: 0.25rem; right: 0.45rem; padding: 0 0.3rem; border-radius: 3px; background: #eef2f6; color: var(--tinta-suave); font-size: 0.72rem; }
+  .ej-vista iframe { display: block; width: 100%; height: 4rem; border: 0; background: #fff; }
+  .paso h4 { margin: 1rem 0 0.3rem; font-size: 1rem; }
+  ul.uso li { margin: 0.35rem 0; }
   .editor { border: 1px solid #b9c7d6; border-radius: 8px; background: #f7f9fb; margin: 0.9rem 0 0.4rem; overflow: hidden; }
   .ed-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; padding: 0.4rem 0.6rem; background: #e5edf5; border-bottom: 1px solid #b9c7d6; }
   .ed-tit { font-weight: 700; font-size: 0.88rem; color: var(--acento); margin-right: auto; }
@@ -44,8 +53,10 @@
     .ed-cuerpo { grid-template-columns: 1fr; }
     .ed-cuerpo textarea { border-right: 0; border-bottom: 1px solid #b9c7d6; min-height: 16rem; }
     .ed-cuerpo iframe { min-height: 18rem; }
+    .ej-cuerpo { grid-template-columns: minmax(0, 1fr); }
+    .ej-vista { border-left: 0; border-top: 1px solid #cfd8e3; }
   }
-  @media print { .editor { display: none; } .sesion { background: none; color: inherit; border: 2px solid var(--acento); } .sesion h2 { color: var(--acento); } }
+  @media print { .editor, .ej-vista { display: none; } .ej-cuerpo { grid-template-columns: 1fr; } .sesion { background: none; color: inherit; border: 2px solid var(--acento); } .sesion h2 { color: var(--acento); } }
 </style>
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
@@ -106,7 +117,7 @@
   <p>Cada paso tiene un editor: a la izquierda escribes el código y a la derecha ves el resultado
   al momento, con las imágenes del taller. <strong>Comprobar</strong> te dice qué te falta, sin darte
   la solución. Lo que escribes se queda guardado en este navegador; <strong>Empezar de nuevo</strong>
-  vuelve al código del principio. Cuando un paso esté bien, pásalo a tu archivo de verdad.</p>
+  vuelve al código del principio. Cuando un paso esté bien, pásalo a tu archivo de verdad. Antes de cada editor hay un <strong>ejemplo</strong> de cada etiqueta con su resultado, sobre otro tema (el torneo Jerte Gaming Cup): no lo copies, adáptalo a Cerezo Rock.</p>
   <figure class="estrecha">
     <pre class="codigo">&lt;etiqueta atributo=&quot;valor&quot;&gt;contenido&lt;/etiqueta&gt;</pre>
     <figcaption>Casi todo en HTML tiene esta forma: una etiqueta que abre, el contenido y la
@@ -130,6 +141,28 @@
         <tr><td><code>&lt;h1&gt;</code> · <code>&lt;p&gt;</code></td><td>El título principal (solo uno por página) y un párrafo.</td></tr>
       </tbody>
     </table></div>
+    <h4>Cómo se usan <code>&lt;h1&gt;</code> y <code>&lt;p&gt;</code></h4>
+    <ul class="uso">
+      <li><code>&lt;h1&gt;Texto&lt;/h1&gt;</code>: el título principal de la página. Va dentro de <code>&lt;body&gt;</code>, arriba del
+      todo, y hay <strong>uno solo</strong> por página. Sirve para decir «esto es el título», no para poner letra grande.</li>
+      <li><code>&lt;p&gt;Texto&lt;/p&gt;</code>: un párrafo. Cada párrafo, en su propia etiqueta. Pulsar Intro dentro del
+      código <strong>no</strong> hace un salto en la página: el navegador junta todo. Para empezar otro párrafo, abre otro <code>&lt;p&gt;</code>.</li>
+      <li><code>&lt;title&gt;</code> va en el <code>&lt;head&gt;</code> y no sale dentro de la página: solo en la pestaña.</li>
+      <li>Toda etiqueta que abres la cierras con la barra: <code>&lt;h1&gt;</code> … <code>&lt;/h1&gt;</code>. Si se te olvida, el título se come lo que va detrás.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · una página completa</p><div class="ej-cuerpo"><pre class="codigo">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Jerte Gaming Cup&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Jerte Gaming Cup&lt;/h1&gt;
+  &lt;p&gt;El torneo de videojuegos del instituto.
+     Aunque aquí hay un salto de línea, en la página sale todo seguido.&lt;/p&gt;
+  &lt;p&gt;Esto es otro párrafo: empieza en una línea nueva, con un espacio encima.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: una página completa" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> cambia el título de la pestaña por <em>Cerezo Rock</em>, escribe un
     <code>&lt;h1&gt;</code> con el nombre del grupo y cambia el párrafo por la frase de presentación
     de <code>textos.txt</code>.</p>
@@ -158,14 +191,29 @@
 
   <section class="paso">
     <h3><span class="n">2</span> Títulos, negrita y listas</h3>
-    <pre class="codigo">&lt;h2&gt;Próximos conciertos&lt;/h2&gt;
+    <h4>Cómo se usan</h4>
+    <ul class="uso">
+      <li><code>&lt;h2&gt;</code> y <code>&lt;h3&gt;</code>: títulos de apartado y de subapartado, por debajo del <code>&lt;h1&gt;</code>.
+      Puede haber tantos como apartados, pero en orden: no saltes de <code>h1</code> a <code>h3</code>.</li>
+      <li><code>&lt;strong&gt;</code> (negrita, «importante») y <code>&lt;em&gt;</code> (cursiva, «con énfasis») van <strong>dentro</strong>
+      de un párrafo o de un elemento de lista, rodeando solo las palabras que destacas.</li>
+      <li><code>&lt;ul&gt;</code> abre una lista con viñetas, cada elemento va en su <code>&lt;li&gt;</code> y la lista se cierra con
+      <code>&lt;/ul&gt;</code>. Si el orden importa (pasos, clasificación), usa <code>&lt;ol&gt;</code>: los números los pone el navegador.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · títulos, negrita, cursiva y listas</p><div class="ej-cuerpo"><pre class="codigo">&lt;h2&gt;Cómo apuntarse&lt;/h2&gt;
+&lt;p&gt;Las inscripciones cierran el &lt;strong&gt;viernes 15&lt;/strong&gt;. &lt;em&gt;No se admiten cambios de equipo.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3&gt;Juegos del torneo&lt;/h3&gt;
 &lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Sábado 17 de abril de 2027&lt;/strong&gt; · Cabezuela del Valle · Festival del valle&lt;/li&gt;
-  &lt;li&gt;…&lt;/li&gt;
-&lt;/ul&gt;</pre>
-    <p><code>&lt;h2&gt;</code> es un título de segundo nivel; <code>&lt;ul&gt;</code> abre una lista con
-    viñetas y cada <code>&lt;li&gt;</code> es un elemento. <code>&lt;strong&gt;</code> marca lo importante
-    (sale en negrita).</p>
+  &lt;li&gt;&lt;strong&gt;Fútbol&lt;/strong&gt; · uno contra uno&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Carreras&lt;/strong&gt; · por parejas&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Pasos para apuntarse&lt;/h3&gt;
+&lt;ol&gt;
+  &lt;li&gt;Rellena el formulario.&lt;/li&gt;
+  &lt;li&gt;Espera el correo de confirmación.&lt;/li&gt;
+&lt;/ol&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: títulos, negrita, cursiva y listas" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> pon <em>Valle del Jerte</em> en negrita y añade los tres conciertos de
     <code>textos.txt</code> en una lista, con la fecha en negrita.</p>
     <div class="editor" data-editor="taller-html-2">
@@ -196,16 +244,21 @@
 
   <section class="paso">
     <h3><span class="n">3</span> Imágenes: <code>src</code>, <code>alt</code>, <code>width</code> y <code>height</code></h3>
-    <pre class="codigo">&lt;img src=&quot;img/logo.png&quot; alt=&quot;Logotipo de Cerezo Rock: dos cerezas con el nombre debajo&quot; width=&quot;300&quot; height=&quot;300&quot;&gt;</pre>
-    <p><code>&lt;img&gt;</code> no se cierra. Sus cuatro atributos ya los viste en el 3.6:</p>
-    <ul>
-      <li><code>src</code>: la ruta <strong>relativa</strong> desde la página: <code>img/logo.png</code> es «dentro
-      de la carpeta img, el archivo logo.png». En un servidor <code>IMG/Logo.PNG</code> es otro archivo:
-      escribe las rutas exactamente igual que los nombres, en minúsculas.</li>
-      <li><code>alt</code>: describe lo que se ve. Lo lee el lector de pantalla y aparece si la imagen no carga.</li>
-      <li><code>width</code> y <code>height</code>: los píxeles reales de la imagen (los tienes en <code>LEEME.txt</code>).</li>
+    <h4>Cómo se usa <code>&lt;img&gt;</code></h4>
+    <ul class="uso">
+      <li>Se pone donde quieres que salga la imagen, normalmente entre dos párrafos. <strong>No se cierra</strong>: no existe <code>&lt;/img&gt;</code>.</li>
+      <li><code>src</code>: la ruta <strong>relativa</strong> desde la página. <code>img/mando.webp</code> es «dentro de la carpeta
+      img, el archivo mando.webp». En un servidor <code>IMG/Mando.WEBP</code> es otro archivo: escribe la ruta exactamente igual que el nombre.</li>
+      <li><code>alt</code>: una frase que describe lo que se ve. La lee el lector de pantalla y aparece en lugar de la imagen
+      si no carga. «imagen» o «foto» no describen nada.</li>
+      <li><code>width</code> y <code>height</code>: los píxeles reales de la imagen (los del taller están en <code>LEEME.txt</code>;
+      los tuyos, en GIMP, en <em>Imagen &gt; Escalar la imagen</em>). Así la página no da saltos mientras carga.</li>
     </ul>
-    <p><strong>Haz:</strong> el logotipo de arriba sale <strong>roto</strong>. Arregla su ruta y ponle
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · la imagen bien puesta</p><div class="ej-cuerpo"><pre class="codigo">&lt;p&gt;Este es el mando oficial del torneo:&lt;/p&gt;
+&lt;img src=&quot;img/mando.webp&quot; alt=&quot;Mando de videoconsola negro sobre una mesa&quot; width=&quot;300&quot; height=&quot;200&quot;&gt;
+&lt;p&gt;Tráelo cargado.&lt;/p&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: la imagen bien puesta" tabindex="-1"></iframe></div></div></div>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · la misma imagen con la ruta mal: sale el alt</p><div class="ej-cuerpo"><pre class="codigo">&lt;img src=&quot;imagenes/Mando.webp&quot; alt=&quot;Mando de videoconsola negro sobre una mesa&quot; width=&quot;300&quot; height=&quot;200&quot;&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: la misma imagen con la ruta mal: sale el alt" tabindex="-1"></iframe></div></div></div>
+    <p><strong>Haz:</strong> en el editor, el logotipo sale <strong>roto</strong>. Arregla su ruta y ponle
     <code>alt</code>, <code>width</code> y <code>height</code>. Después, donde dice el comentario, pon la foto
     <code>img/valle-1200.webp</code> (1200 × 800).</p>
     <div class="editor" data-editor="taller-html-3">
@@ -244,11 +297,19 @@
 
   <section class="paso">
     <h3><span class="n">4</span> Enlaces y comentarios</h3>
-    <pre class="codigo">&lt;p&gt;Escríbenos a &lt;a href=&quot;mailto:cerezorock@example.com&quot;&gt;cerezorock@example.com&lt;/a&gt;.&lt;/p&gt;
-&lt;!-- Esto es un comentario: el navegador no lo enseña --&gt;</pre>
-    <p><code>&lt;a href="…"&gt;</code> es un enlace. El <code>href</code> puede ser otra página
-    (<code>galeria.html</code>), una web (<code>https://…</code>) o un correo (<code>mailto:…</code>).
-    Los comentarios sirven para dejarte notas en el código.</p>
+    <h4>Cómo se usan <code>&lt;a&gt;</code> y los comentarios</h4>
+    <ul class="uso">
+      <li><code>&lt;a href="destino"&gt;texto&lt;/a&gt;</code>: el texto de dentro es lo que se ve y se pulsa; <code>href</code> es adónde lleva.
+      Va dentro de un párrafo o de un elemento de lista.</li>
+      <li>El <code>href</code> puede ser otra página de tu web (<code>equipos.html</code>), una web completa con
+      <code>https://</code>, o un correo con <code>mailto:</code> delante de la dirección.</li>
+      <li>Un comentario empieza por <code>&lt;!--</code> y acaba en <code>--&gt;</code>. Puede ocupar varias líneas y no sale en la página:
+      sirve para dejarte notas.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · tres tipos de enlace y un comentario</p><div class="ej-cuerpo"><pre class="codigo">&lt;!-- Enlaces a otra página, a una web y a un correo --&gt;
+&lt;p&gt;Lee las &lt;a href=&quot;bases.html&quot;&gt;bases del torneo&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;¿Qué son los &lt;a href=&quot;https://es.wikipedia.org/wiki/Deportes_electrónicos&quot;&gt;deportes electrónicos&lt;/a&gt;?&lt;/p&gt;
+&lt;p&gt;Dudas: &lt;a href=&quot;mailto:gamingcup@example.com&quot;&gt;gamingcup@example.com&lt;/a&gt;&lt;/p&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: tres tipos de enlace y un comentario" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> añade al final un apartado <em>Contacto</em> con el enlace de correo y escribe
     un comentario encima del logotipo que diga qué es esa parte.</p>
     <div class="editor" data-editor="taller-html-4">
@@ -308,13 +369,18 @@
 
   <section class="paso">
     <h3><span class="n">5</span> La galería: <code>figure</code> y <code>figcaption</code></h3>
-    <pre class="codigo">&lt;figure&gt;
-  &lt;img src=&quot;img/escenario.webp&quot; alt=&quot;…&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
-  &lt;figcaption&gt;El escenario, listo para la prueba de sonido.&lt;/figcaption&gt;
-&lt;/figure&gt;</pre>
-    <p><code>&lt;figure&gt;</code> agrupa una imagen con su pie de foto (<code>&lt;figcaption&gt;</code>), igual que
-    «Figura 1: …» en tus memorias. <code>loading="lazy"</code> hace que la foto no se descargue hasta que
-    te acercas a ella: úsalo en todas menos en las de arriba del todo.</p>
+    <h4>Cómo se usan</h4>
+    <ul class="uso">
+      <li><code>&lt;figure&gt;</code> envuelve una imagen y su pie de foto, igual que «Figura 1: …» en tus memorias. Una
+      <code>figure</code> por foto.</li>
+      <li><code>&lt;figcaption&gt;</code> va <strong>dentro</strong> de la <code>figure</code>, debajo (o encima) de la imagen.</li>
+      <li><code>loading="lazy"</code> es un atributo más del <code>img</code>: la foto no se descarga hasta que te acercas a ella. Úsalo en
+      todas menos en las de arriba del todo.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · una foto con su pie</p><div class="ej-cuerpo"><pre class="codigo">&lt;figure&gt;
+  &lt;img src=&quot;img/mando.webp&quot; alt=&quot;Mando de videoconsola negro sobre una mesa&quot; width=&quot;300&quot; height=&quot;200&quot; loading=&quot;lazy&quot;&gt;
+  &lt;figcaption&gt;El mando oficial de la final.&lt;/figcaption&gt;
+&lt;/figure&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: una foto con su pie" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> añade un <code>&lt;h2&gt;Galería&lt;/h2&gt;</code> y las tres fotos (escenario, guitarra
     y auriculares, 900 × 600), cada una con su <code>figure</code>, su <code>alt</code> y el pie de <code>textos.txt</code>.</p>
     <div class="editor" data-editor="taller-html-5">
@@ -363,6 +429,12 @@
     <code>srcset</code> le das al navegador las dos versiones con su ancho (<code>600w</code>, <code>1200w</code>)
     y él elige la que le basta. <code>sizes="100vw"</code> le dice que la foto ocupa todo el ancho de la
     pantalla. <code>src</code> se queda para los navegadores antiguos.</p>
+    <ul class="uso">
+      <li><code>srcset</code>: la lista de archivos separados por comas. Cada uno lleva su ruta, un espacio y su ancho real en
+      píxeles con una <code>w</code> pegada (<code>600w</code>).</li>
+      <li><code>sizes</code>: cuánto ocupará la foto en la pantalla. <code>100vw</code> es «todo el ancho de la ventana».</li>
+      <li><code>src</code>, <code>alt</code>, <code>width</code> y <code>height</code> se quedan como estaban.</li>
+    </ul>
     <pre class="codigo">&lt;img src=&quot;img/valle-1200.webp&quot;
      srcset=&quot;img/valle-600.webp 600w, img/valle-1200.webp 1200w&quot;
      sizes=&quot;100vw&quot;
@@ -425,16 +497,19 @@
 
   <section class="paso">
     <h3><span class="n">7</span> Créditos, licencia e icono</h3>
-    <p>Lo que no es tuyo se cita con sus cuatro datos (3.6): título, autor, licencia y fuente. La licencia,
-    con enlace a su página. Va en el pie de página, <code>&lt;footer&gt;</code>. El icono de la pestaña se
-    enlaza en el <code>&lt;head&gt;</code>.</p>
-    <pre class="codigo">&lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;        &lt;!-- en el head --&gt;
-
-&lt;footer&gt;
-  &lt;p&gt;Foto del valle: «Valle en primavera» · Ana Pérez ·
-    &lt;a href=&quot;https://creativecommons.org/licenses/by/4.0/deed.es&quot;&gt;CC BY 4.0&lt;/a&gt; · Wikimedia Commons.
-    Resto de imágenes: Cerezo Rock, 2027.&lt;/p&gt;
-&lt;/footer&gt;</pre>
+    <h4>Cómo se usan</h4>
+    <ul class="uso">
+      <li><code>&lt;footer&gt;</code>: el pie de página. Va una vez, al final del <code>&lt;body&gt;</code>, y dentro lleva párrafos normales.</li>
+      <li>Lo que no es tuyo se cita con sus cuatro datos (3.6): <strong>título, autor, licencia y fuente</strong>. La licencia, con
+      enlace a su página.</li>
+      <li><code>&lt;link rel="icon" href="favicon.ico"&gt;</code> va en el <code>&lt;head&gt;</code>, no se cierra y pone el icono de la pestaña.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · unos créditos</p><div class="ej-cuerpo"><pre class="codigo">&lt;footer&gt;
+  &lt;p&gt;Foto del mando: «Mando negro» · Luis Gómez ·
+    &lt;a href=&quot;https://creativecommons.org/licenses/by-sa/4.0/deed.es&quot;&gt;CC BY-SA 4.0&lt;/a&gt; · Openverse.&lt;/p&gt;
+  &lt;p&gt;Jerte Gaming Cup, 2027.&lt;/p&gt;
+&lt;/footer&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: unos créditos" tabindex="-1"></iframe></div></div></div>
+    <pre class="codigo">&lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;        &lt;!-- en el head de tu página --&gt;</pre>
     <p><strong>Haz:</strong> añade el <code>footer</code> con los créditos al final del <code>body</code> y el icono en el
     <code>head</code>. La cita del valle es inventada, para practicar. El icono no se ve en el editor: míralo en la pestaña
     de tu navegador.</p>
@@ -513,10 +588,16 @@
       <li>En <code>galeria.html</code> deja solo el título y la galería; en <code>index.html</code> quita la galería.</li>
       <li>En las dos, debajo del <code>&lt;h1&gt;</code>, pon el mismo menú:</li>
     </ol>
-    <pre class="codigo">&lt;nav&gt;
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · un menú de tres páginas</p><div class="ej-cuerpo"><pre class="codigo">&lt;h1&gt;Jerte Gaming Cup&lt;/h1&gt;
+&lt;nav&gt;
   &lt;a href=&quot;index.html&quot;&gt;Inicio&lt;/a&gt;
-  &lt;a href=&quot;galeria.html&quot;&gt;Galería&lt;/a&gt;
-&lt;/nav&gt;</pre>
+  &lt;a href=&quot;equipos.html&quot;&gt;Equipos&lt;/a&gt;
+  &lt;a href=&quot;resultados.html&quot;&gt;Resultados&lt;/a&gt;
+&lt;/nav&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: un menú de tres páginas" tabindex="-1"></iframe></div></div></div>
+    <ul class="uso">
+      <li><code>&lt;nav&gt;</code> agrupa los enlaces del menú. Va debajo del título y es <strong>el mismo</strong> en todas las páginas.</li>
+      <li>Cada <code>href</code> lleva el nombre exacto del archivo: sin tildes, sin espacios y en minúsculas.</li>
+    </ul>
     <p>Y en el <code>head</code> de las dos, la etiqueta que le dice al móvil que use su ancho real en vez de
     imitar una pantalla de ordenador (por eso todo salía diminuto en la sesión 2):</p>
     <pre class="codigo">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</pre>
@@ -571,6 +652,22 @@
     <h3><span class="n">9</span> Un poco de estilo: CSS</h3>
     <p>El HTML dice <em>qué</em> es cada cosa; el <strong>CSS</strong> dice <em>cómo se ve</em>. Una regla tiene un
     selector (a qué afecta) y, entre llaves, propiedades con su valor:</p>
+    <ul class="uso">
+      <li>Una regla se escribe <code>selector { propiedad: valor; }</code>: dos puntos entre propiedad y valor y punto y coma al final.</li>
+      <li>Un selector con el nombre de una etiqueta (<code>h1</code>, <code>p</code>, <code>img</code>) afecta a <strong>todas</strong> esas etiquetas.
+      Uno con punto (<code>.aviso</code>) afecta solo a las que tengan <code>class="aviso"</code>.</li>
+      <li>Las reglas van dentro de <code>&lt;style&gt;</code> en el <code>&lt;head&gt;</code>, o mejor en un archivo <code>.css</code> aparte.</li>
+    </ul>
+    <div class="ejemplo"><p class="ej-tit">Ejemplo · tres reglas y su efecto</p><div class="ej-cuerpo"><pre class="codigo">&lt;style&gt;
+  h1 { color: darkgreen; }
+  p { font-family: Arial, sans-serif; }
+  .aviso { background: lightyellow; padding: 0.5rem; border: 1px solid orange; }
+&lt;/style&gt;
+
+&lt;h1&gt;Jerte Gaming Cup&lt;/h1&gt;
+&lt;p&gt;Este párrafo solo cambia de letra.&lt;/p&gt;
+&lt;p class=&quot;aviso&quot;&gt;Este, además, tiene class=&quot;aviso&quot;.&lt;/p&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: tres reglas y su efecto" tabindex="-1"></iframe></div></div></div>
+    <p>Estas son las reglas para la web de Cerezo Rock:</p>
     <pre class="codigo">body {
   font-family: Arial, sans-serif;
   background: #fff8f8;
@@ -730,7 +827,7 @@ nav a {                  /* los enlaces del menú, como botones */
 <script>
 (function () {
   var BASE = new URL('../descargas/taller-html/', location.href).href;
-  var FICHEROS = ["img/logo.png", "img/valle-1200.webp", "img/valle-600.webp", "img/escenario.webp", "img/guitarra.webp", "img/auriculares.webp", "favicon.ico"];
+  var FICHEROS = ["img/logo.png", "img/valle-1200.webp", "img/valle-600.webp", "img/escenario.webp", "img/guitarra.webp", "img/auriculares.webp", "img/mando.webp", "favicon.ico"];
   function conBase(codigo) {
     var base = '<base href="' + BASE + '" target="_blank">';
     if (/<head[^>]*>/i.test(codigo)) return codigo.replace(/<head[^>]*>/i, function (m) { return m + base; });
@@ -767,6 +864,14 @@ nav a {                  /* los enlaces del menú, como botones */
       return { bien: bien, texto: bien ? r.ok : r.ko + (extra ? ' ' + extra : '') };
     });
   }
+  document.querySelectorAll('.ejemplo').forEach(function (ej) {
+    var codigo = ej.querySelector('pre').textContent, fr = ej.querySelector('iframe');
+    var doc = /<html/i.test(codigo) ? codigo : '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"></head><body>' + codigo + '</body></html>';
+    fr.addEventListener('load', function () {
+      try { var h = Math.ceil(fr.contentDocument.body.getBoundingClientRect().bottom) + 10; fr.style.height = Math.min(Math.max(h, 56), 480) + 'px'; } catch (e) {}
+    });
+    fr.srcdoc = conBase(doc);
+  });
   document.querySelectorAll('.editor').forEach(function (ed) {
     var ta = ed.querySelector('textarea'), fr = ed.querySelector('iframe'), res = ed.querySelector('.ed-resultado');
     var reglas = JSON.parse(ed.querySelector('.ed-reglas').textContent);
