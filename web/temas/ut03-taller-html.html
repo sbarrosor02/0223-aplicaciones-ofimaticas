@@ -44,6 +44,7 @@
   .ed-resultado li.ok::before { content: "✓ "; color: var(--ok); font-weight: 700; }
   .ed-resultado li.ko::before { content: "✗ "; color: var(--mal); font-weight: 700; }
   .ed-resultado li.fin { font-weight: 700; color: var(--ok); }
+  .ed-resultado li.cuenta { font-weight: 700; color: var(--acento); margin-bottom: 0.3rem; }
   .resultados { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.8rem; align-items: start; margin: 0.8rem 0; }
   .resultados figure { margin: 0; background: var(--fondo-suave); border: 1px solid var(--linea); border-radius: 6px; padding: 0.6rem; }
   .resultados img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: cover; object-position: top; border: 1px solid var(--linea); }
@@ -116,8 +117,11 @@
   <h3>Cómo se usa el editor en vivo</h3>
   <p>Cada paso tiene un editor: a la izquierda escribes el código y a la derecha ves el resultado
   al momento, con las imágenes del taller. <strong>Comprobar</strong> te dice qué te falta, sin darte
-  la solución. Lo que escribes se queda guardado en este navegador; <strong>Empezar de nuevo</strong>
-  vuelve al código del principio. Cuando un paso esté bien, pásalo a tu archivo de verdad. Antes de cada editor hay un <strong>ejemplo</strong> de cada etiqueta con su resultado, sobre otro tema (el torneo Jerte Gaming Cup): no lo copies, adáptalo a Cerezo Rock.</p>
+  la solución, y te avisa si alguna etiqueta o llave se ha quedado sin cerrar (con su número de línea). Lo que
+  escribes se queda guardado en este navegador. <strong>Traer mi paso anterior</strong> copia aquí lo que hiciste en
+  el paso de antes, para seguir con tu propio código; <strong>Descargar</strong> te baja el archivo
+  (<code>index.html</code> o <code>galeria.html</code>) para que lo muevas a tu carpeta <code>taller-html</code>, y
+  <strong>Empezar de nuevo</strong> vuelve al código del principio. Antes de cada editor hay un <strong>ejemplo</strong> de cada etiqueta con su resultado, sobre otro tema (el torneo Jerte Gaming Cup): no lo copies, adáptalo a Cerezo Rock.</p>
   <figure class="estrecha">
     <pre class="codigo">&lt;etiqueta atributo=&quot;valor&quot;&gt;contenido&lt;/etiqueta&gt;</pre>
     <figcaption>Casi todo en HTML tiene esta forma: una etiqueta que abre, el contenido y la
@@ -166,9 +170,10 @@
     <p><strong>Haz:</strong> cambia el título de la pestaña por <em>Cerezo Rock</em>, escribe un
     <code>&lt;h1&gt;</code> con el nombre del grupo y cambia el párrafo por la frase de presentación
     de <code>textos.txt</code>.</p>
-    <div class="editor" data-editor="taller-html-1">
+    <div class="editor" data-editor="taller-html-1" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 1</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 1">&lt;!DOCTYPE html&gt;
@@ -216,9 +221,10 @@
 &lt;/ol&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: títulos, negrita, cursiva y listas" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> pon <em>Valle del Jerte</em> en negrita y añade los tres conciertos de
     <code>textos.txt</code> en una lista, con la fecha en negrita.</p>
-    <div class="editor" data-editor="taller-html-2">
+    <div class="editor" data-editor="taller-html-2" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 2</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-1">Traer mi paso 1</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 2">&lt;!DOCTYPE html&gt;
@@ -261,9 +267,10 @@
     <p><strong>Haz:</strong> en el editor, el logotipo sale <strong>roto</strong>. Arregla su ruta y ponle
     <code>alt</code>, <code>width</code> y <code>height</code>. Después, donde dice el comentario, pon la foto
     <code>img/valle-1200.webp</code> (1200 × 800).</p>
-    <div class="editor" data-editor="taller-html-3">
+    <div class="editor" data-editor="taller-html-3" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 3</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-2">Traer mi paso 2</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 3">&lt;!DOCTYPE html&gt;
@@ -312,9 +319,10 @@
 &lt;p&gt;Dudas: &lt;a href=&quot;mailto:gamingcup@example.com&quot;&gt;gamingcup@example.com&lt;/a&gt;&lt;/p&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: tres tipos de enlace y un comentario" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> añade al final un apartado <em>Contacto</em> con el enlace de correo y escribe
     un comentario encima del logotipo que diga qué es esa parte.</p>
-    <div class="editor" data-editor="taller-html-4">
+    <div class="editor" data-editor="taller-html-4" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 4</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-3">Traer mi paso 3</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 4">&lt;!DOCTYPE html&gt;
@@ -383,9 +391,10 @@
 &lt;/figure&gt;</pre><div class="ej-vista"><span class="ej-etq">Así se ve</span><iframe sandbox="allow-same-origin" title="Así se ve el ejemplo: una foto con su pie" tabindex="-1"></iframe></div></div></div>
     <p><strong>Haz:</strong> añade un <code>&lt;h2&gt;Galería&lt;/h2&gt;</code> y las tres fotos (escenario, guitarra
     y auriculares, 900 × 600), cada una con su <code>figure</code>, su <code>alt</code> y el pie de <code>textos.txt</code>.</p>
-    <div class="editor" data-editor="taller-html-5">
+    <div class="editor" data-editor="taller-html-5" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 5</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-4">Traer mi paso 4</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 5">&lt;!DOCTYPE html&gt;
@@ -440,9 +449,10 @@
      sizes=&quot;100vw&quot;
      alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;</pre>
     <p><strong>Haz:</strong> añade <code>srcset</code> y <code>sizes</code> a la foto del valle.</p>
-    <div class="editor" data-editor="taller-html-6">
+    <div class="editor" data-editor="taller-html-6" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 6</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-5">Traer mi paso 5</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 6">&lt;!DOCTYPE html&gt;
@@ -513,9 +523,10 @@
     <p><strong>Haz:</strong> añade el <code>footer</code> con los créditos al final del <code>body</code> y el icono en el
     <code>head</code>. La cita del valle es inventada, para practicar. El icono no se ve en el editor: míralo en la pestaña
     de tu navegador.</p>
-    <div class="editor" data-editor="taller-html-7">
+    <div class="editor" data-editor="taller-html-7" data-archivo="index.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 7</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-6">Traer mi paso 6</button><button type="button" class="ed-descargar">Descargar index.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 7">&lt;!DOCTYPE html&gt;
@@ -603,9 +614,10 @@
     <pre class="codigo">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</pre>
     <p><strong>Haz:</strong> en el editor está la página de la galería. Añade el menú y la etiqueta viewport.
     Los enlaces del menú no funcionan aquí (solo hay una página): pruébalos en tu carpeta.</p>
-    <div class="editor" data-editor="taller-html-8">
+    <div class="editor" data-editor="taller-html-8" data-archivo="galeria.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 8</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-7">Traer mi paso 7</button><button type="button" class="ed-descargar">Descargar galeria.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 8">&lt;!DOCTYPE html&gt;
@@ -701,9 +713,10 @@ nav a {                  /* los enlaces del menú, como botones */
     <code>&lt;div&gt;</code> que envuelve las tres fotos. Cambia los colores a tu gusto.</p>
     <p><strong>Haz:</strong> en el editor, escribe las reglas dentro de <code>&lt;style&gt;</code> y mira cómo cambia.
     El logotipo sale enorme: inventa tú una regla <code>.logo</code> que lo deje a 120 px de ancho.</p>
-    <div class="editor" data-editor="taller-html-9">
+    <div class="editor" data-editor="taller-html-9" data-archivo="galeria.html">
       <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 9</span>
         <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-traer" data-de="taller-html-8">Traer mi paso 8</button><button type="button" class="ed-descargar">Descargar galeria.html</button>
         <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
       <div class="ed-cuerpo">
         <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 9">&lt;!DOCTYPE html&gt;
@@ -765,7 +778,39 @@ nav a {                  /* los enlaces del menú, como botones */
   </section>
 
   <section class="paso">
-    <h3><span class="n">10</span> Repaso final: si algo no sale</h3>
+    <h3><span class="n">10</span> Revisa tu web como un profesional</h3>
+    <p>Dos herramientas gratuitas que usa cualquiera que hace webs: una revisa que el código esté bien escrito y la
+    otra puntúa la página y te dice qué mejorar.</p>
+    <h4>El validador del W3C</h4>
+    <ol>
+      <li>Abre <a href="https://validator.w3.org/#validate_by_input">validator.w3.org</a> y entra en la pestaña
+      <em>Validate by Direct Input</em>.</li>
+      <li>Copia todo el código de tu <code>index.html</code>, pégalo en el recuadro y pulsa <em>Check</em>.</li>
+      <li>Lee la lista: cada <strong>Error</strong> dice la línea y qué pasa (está en inglés: «Unclosed element» es una
+      etiqueta sin cerrar; «An img element must have an alt attribute», una imagen sin <code>alt</code>). Arréglalo, vuelve a
+      pegar y repite hasta que no quede ninguno. Haz lo mismo con <code>galeria.html</code>.</li>
+    </ol>
+    <h4>Lighthouse, en F12</h4>
+    <p>Lighthouse puntúa de 0 a 100 el <strong>rendimiento</strong> (lo que tarda en cargar), la <strong>accesibilidad</strong>
+    (si la puede usar todo el mundo), las <strong>prácticas recomendadas</strong> y el <strong>SEO</strong> (si los buscadores la
+    entienden). No funciona con páginas abiertas desde tu disco, así que vas a analizar dos versiones publicadas de la
+    misma página del torneo: una mal hecha y otra bien hecha.</p>
+    <ol>
+      <li>Abre la <a href="../descargas/taller-html/lighthouse/lenta.html">versión mal hecha</a> en Chrome o Edge.</li>
+      <li>F12, pestaña <em>Lighthouse</em> (si no la ves, está detrás de <em>»</em>). Elige <em>Móvil</em>, marca las cuatro
+      categorías y pulsa el botón azul para analizar la página.</li>
+      <li>Repite con la <a href="../descargas/taller-html/lighthouse/rapida.html">versión bien hecha</a>.</li>
+    </ol>
+    <p>Compara las dos. Debajo de cada puntuación, Lighthouse explica qué falla. En la versión mal hecha te dirá que
+    las imágenes no tienen <code>alt</code> ni <code>width</code> y <code>height</code>, que falta <code>lang</code>, el
+    <code>&lt;title&gt;</code>, la etiqueta viewport y el <code>&lt;!DOCTYPE&gt;</code>, que el texto gris claro no se
+    lee bien y que la foto es mucho más grande de lo que se ve. Es justo lo que has aprendido en el taller.</p>
+    <p class="comprueba">La versión bien hecha saca 100 o casi en las cuatro categorías; la mal hecha suspende en
+    accesibilidad. Apunta tres cosas que Lighthouse critica de la mal hecha y en qué paso del taller se arreglan.</p>
+  </section>
+
+  <section class="paso">
+    <h3><span class="n">11</span> Repaso final: si algo no sale</h3>
     <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t-html">
       <thead><tr><th>Lo que ves</th><th>Por qué pasa</th><th>Cómo se arregla</th></tr></thead>
       <tbody>
@@ -780,11 +825,12 @@ nav a {                  /* los enlaces del menú, como botones */
     <p><strong>Antes de enseñárselo al profesor:</strong></p>
     <ul class="entrega-lista">
       <li>Las dos páginas se abren con doble clic y el menú lleva de una a otra.</li>
+      <li>El validador del W3C no da ningún error en ninguna de las dos.</li>
       <li>Ninguna imagen sale rota y todas tienen <code>alt</code>, <code>width</code> y <code>height</code>.</li>
       <li>En el móvil (390 px) se descarga <code>valle-600.webp</code> y nada se sale de la pantalla.</li>
       <li>Los créditos citan la foto con título, autor, licencia y fuente, y la pestaña tiene el icono.</li>
     </ul>
-    <p><strong>Reto (opcional):</strong> haz lo mismo con <strong>tu</strong> grupo o tu estudio, con el kit que
+    <p><strong>Para ir más allá (opcional):</strong> haz lo mismo con <strong>tu</strong> grupo o tu estudio, con el kit que
     exportaste en el 3.5: tu logotipo, tu portada, tus fotos y tus créditos.</p>
   </section>
 
@@ -795,6 +841,63 @@ nav a {                  /* los enlaces del menú, como botones */
     <figure class="movil"><a href="../assets/img/taller-html/s3-inicio-movil.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-inicio-movil.jpg" alt="Página de inicio en un móvil: la foto cabe y el texto se lee" loading="lazy"></a><figcaption>Inicio, en el móvil (390 px).</figcaption></figure>
     <figure class="movil"><a href="../assets/img/taller-html/s3-galeria-movil.jpg" title="Ver la imagen en grande"><img src="../assets/img/taller-html/s3-galeria-movil.jpg" alt="Galería en un móvil: las fotos una debajo de otra" loading="lazy"></a><figcaption>Galería, en el móvil: una columna.</figcaption></figure>
   </div>
+
+  <section class="paso">
+    <h3 id="apartado-reto-final-arregla-la-web-del-torneo"><span class="n">12</span> Reto final: arregla la web del torneo</h3>
+    <p>Alguien ha hecho la web de la Jerte Gaming Cup con prisas y tiene <strong>8 fallos</strong> de los que has visto
+    en el taller. Encuéntralos y arréglalos. <strong>Comprobar</strong> te dice cuántos llevas arreglados y te da una pista de
+    cada uno que queda, pero no te dice dónde está (salvo el número de línea de las etiquetas sin cerrar): búscalo en el
+    código y en la vista previa.</p>
+    <div class="editor" data-editor="taller-html-10" data-archivo="torneo.html" data-reto="8">
+      <div class="ed-barra"><span class="ed-tit">Editor en vivo · paso 12</span>
+        <button type="button" class="ed-comprobar">Comprobar</button>
+        <button type="button" class="ed-descargar">Descargar torneo.html</button>
+        <button type="button" class="ed-restaurar">Empezar de nuevo</button></div>
+      <div class="ed-cuerpo">
+        <textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML del paso 12">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+  &lt;title&gt;Jerte Gaming Cup&lt;/title&gt;
+  &lt;style&gt;
+    body { font-family: Arial, sans-serif; max-width: 50rem; margin: 0 auto; padding: 1rem; }
+    img { max-width: 100%; height: auto; }
+    h1 { color: darkgreen;
+    nav a { margin-right: 1rem; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Jerte Gaming Cup
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Inicio&lt;/a&gt;
+    &lt;a href=&quot;galería.html&quot;&gt;Galería&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;p&gt;El torneo de videojuegos del IES Valle del Jerte. Se juega en el aula 12 los viernes por la tarde.&lt;/p&gt;
+  &lt;img src=&quot;IMG/Mando.webp&quot; alt=&quot;Mando de videoconsola negro sobre una mesa&quot; width=&quot;300&quot; height=&quot;200&quot;&gt;
+
+  &lt;h2&gt;Cómo llegar&lt;/h2&gt;
+  &lt;p&gt;El instituto está en pleno valle:&lt;/p&gt;
+  &lt;img src=&quot;img/valle-1200.webp&quot;
+       srcset=&quot;img/valle-600.webp 600, img/valle-1200.webp 1200w&quot;
+       sizes=&quot;100vw&quot;
+       alt=&quot;El valle en primavera: montañas, un río y cerezos en flor&quot; width=&quot;1200&quot; height=&quot;800&quot;&gt;
+
+  &lt;figure&gt;
+    &lt;img src=&quot;img/auriculares.webp&quot; alt=&quot;&quot; width=&quot;900&quot; height=&quot;600&quot; loading=&quot;lazy&quot;&gt;
+    &lt;figcaption&gt;Los auriculares de la final.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;p&gt;Dudas: &lt;a href=&quot;gamingcup@example.com&quot;&gt;gamingcup@example.com&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+        <iframe sandbox="allow-same-origin" title="Resultado del paso 12: el reto de depuración"></iframe>
+      </div>
+      <ul class="ed-resultado" aria-live="polite"></ul>
+      <script type="application/json" class="ed-reglas">[{"t": "sel", "s": "head meta[charset]", "ok": "Las tildes y la ñ se verán bien en cualquier ordenador.", "ko": "Falta algo en el head para que las tildes y la ñ se vean bien siempre."}, {"t": "rutas", "ok": "Todas las imágenes cargan.", "ko": "Hay una imagen que no carga.", "oculta": true}, {"t": "alt", "ok": "Todas las imágenes tienen texto alternativo.", "ko": "Hay una imagen sin texto alternativo (o con uno que no describe nada).", "oculta": true}, {"t": "srcsetw", "ok": "El srcset está bien escrito.", "ko": "El srcset está mal escrito: cada archivo necesita su ancho con w."}, {"t": "hrefs", "ok": "Los enlaces apuntan a nombres de archivo correctos.", "ko": "Hay un enlace que no lleva a ningún archivo: revisa cómo está escrito el href.", "oculta": true}, {"t": "sel", "s": "a[href^=\"mailto:\"]", "ok": "El enlace de correo abre el programa de correo.", "ko": "El enlace de correo no abre el programa de correo."}]</script>
+    </div>
+    <p class="comprueba">Cuando salga «Arreglados 8 de 8», la vista previa tiene el título en verde, el menú en
+    su sitio, las tres imágenes y el enlace de correo funciona.</p>
+  </section>
 
   <h2 id="apartado-chuleta-de-etiquetas">Chuleta de etiquetas</h2>
   <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t-html">
@@ -845,9 +948,35 @@ nav a {                  /* los enlaces del menú, como botones */
     d.querySelectorAll('link[rel="icon"][href]').forEach(function (l) { lista.push(l.getAttribute('href')); });
     return lista.filter(function (r) { return FICHEROS.indexOf(r) < 0; });
   }
+  var VACIAS = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'];
+  function blancos(t) { return t.replace(/[^\n]/g, ' '); }
+  function etiquetas(codigo) {
+    var css = '', fallos = [], pila = [], m;
+    var limpio = codigo.replace(/<!--[\s\S]*?-->/g, blancos)
+      .replace(/(<style[^>]*>)([\s\S]*?)(<\/style>)/gi, function (x, a, b, c) { css += b; return a + blancos(b) + c; });
+    function linea(i) { return limpio.slice(0, i).split('\n').length; }
+    var re = /<(\/?)([a-zA-Z][a-zA-Z0-9]*)\b[^>]*>/g;
+    while ((m = re.exec(limpio))) {
+      var cierra = m[1] === '/', n = m[2].toLowerCase(), l = linea(m.index);
+      if (VACIAS.indexOf(n) >= 0) { if (cierra) fallos.push('Sobra </' + n + '> en la línea ' + l + ': <' + n + '> no se cierra nunca.'); continue; }
+      if (!cierra) { pila.push({ n: n, l: l }); continue; }
+      var k = -1;
+      for (var j = pila.length - 1; j >= 0; j--) { if (pila[j].n === n) { k = j; break; } }
+      if (k < 0) { fallos.push('Sobra </' + n + '> en la línea ' + l + ': no hay ningún <' + n + '> abierto.'); continue; }
+      for (var q = pila.length - 1; q > k; q--) fallos.push('El <' + pila[q].n + '> de la línea ' + pila[q].l + ' no se cierra: falta </' + pila[q].n + '>.');
+      pila.length = k;
+    }
+    pila.forEach(function (x) { fallos.push('El <' + x.n + '> de la línea ' + x.l + ' no se cierra: falta </' + x.n + '>.'); });
+    var abren = (css.match(/\{/g) || []).length, cierran = (css.match(/\}/g) || []).length;
+    if (abren !== cierran) fallos.push('En el CSS hay ' + abren + ' { y ' + cierran + ' }: a alguna regla le falta su llave.');
+    return fallos;
+  }
   function comprobar(codigo, reglas) {
     var d = new DOMParser().parseFromString(codigo, 'text/html');
-    return reglas.map(function (r) {
+    var mal = etiquetas(codigo);
+    var previo = mal.length ? mal.map(function (f) { return { bien: false, texto: f }; })
+      : [{ bien: true, texto: 'Todas las etiquetas se abren y se cierran bien.' }];
+    return previo.concat(reglas.map(function (r) {
       var bien = true, extra = '';
       try {
         if (r.t === 're') bien = new RegExp(r.re, 'i').test(codigo);
@@ -860,9 +989,19 @@ nav a {                  /* los enlaces del menú, como botones */
           var sin = Array.prototype.filter.call(d.querySelectorAll('img'), function (i) { return (i.getAttribute('alt') || '').trim().length < 12; });
           bien = sin.length === 0; extra = sin.map(function (i) { return i.getAttribute('src') || '<img>'; }).join(', ');
         }
+        else if (r.t === 'srcsetw') {
+          bien = Array.prototype.every.call(d.querySelectorAll('img[srcset]'), function (i) {
+            return i.getAttribute('srcset').split(',').every(function (p) { return /^\S+\s+\d+w$/.test(p.trim()); });
+          });
+        }
+        else if (r.t === 'hrefs') {
+          var raras = Array.prototype.map.call(d.querySelectorAll('a[href], link[href]'), function (a) { return a.getAttribute('href'); })
+            .filter(function (h) { return /[^A-Za-z0-9._~:\/?#@!$&'()*+,;=-]/.test(h); });
+          bien = raras.length === 0; extra = raras.join(', ');
+        }
       } catch (err) { bien = false; }
-      return { bien: bien, texto: bien ? r.ok : r.ko + (extra ? ' ' + extra : '') };
-    });
+      return { bien: bien, texto: bien ? r.ok : r.ko + (extra && !r.oculta ? ' ' + extra : '') };
+    }));
   }
   document.querySelectorAll('.ejemplo').forEach(function (ej) {
     var codigo = ej.querySelector('pre').textContent, fr = ej.querySelector('iframe');
@@ -876,6 +1015,7 @@ nav a {                  /* los enlaces del menú, como botones */
     var ta = ed.querySelector('textarea'), fr = ed.querySelector('iframe'), res = ed.querySelector('.ed-resultado');
     var reglas = JSON.parse(ed.querySelector('.ed-reglas').textContent);
     var clave = ed.getAttribute('data-editor'), inicial = ta.value, t = null;
+    var archivo = ed.getAttribute('data-archivo'), reto = +ed.getAttribute('data-reto') || 0;
     var guardado = leer(clave); if (guardado !== null) ta.value = guardado;
     function pintar() { fr.srcdoc = conBase(ta.value); }
     ta.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { pintar(); guardar(clave, ta.value); }, 350); res.innerHTML = ''; });
@@ -886,6 +1026,20 @@ nav a {                  /* los enlaces del menú, como botones */
         ta.dispatchEvent(new Event('input'));
       }
     });
+    var traer = ed.querySelector('.ed-traer');
+    if (traer) traer.addEventListener('click', function () {
+      var antes = document.querySelector('.editor[data-editor="' + traer.getAttribute('data-de') + '"] textarea');
+      if (!antes) return;
+      if (ta.value !== inicial && ta.value !== antes.value &&
+          !window.confirm('¿Cambiar lo que hay en este editor por tu código del paso anterior?')) return;
+      ta.value = antes.value; guardar(clave, ta.value); res.innerHTML = ''; pintar();
+    });
+    ed.querySelector('.ed-descargar').addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([ta.value], { type: 'text/html;charset=utf-8' }));
+      a.download = archivo; document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    });
     ed.querySelector('.ed-restaurar').addEventListener('click', function () {
       if (ta.value !== inicial && !window.confirm('¿Borrar lo que has escrito en este paso y volver al código del principio?')) return;
       ta.value = inicial; borrar(clave); res.innerHTML = ''; pintar();
@@ -893,8 +1047,14 @@ nav a {                  /* los enlaces del menú, como botones */
     ed.querySelector('.ed-comprobar').addEventListener('click', function () {
       var r = comprobar(ta.value, reglas), todo = r.every(function (x) { return x.bien; });
       res.innerHTML = '';
+      if (reto) {
+        var quedan = r.filter(function (x) { return !x.bien; }).length;
+        var cab = document.createElement('li'); cab.className = 'cuenta';
+        cab.textContent = 'Arreglados ' + Math.max(0, reto - quedan) + ' de ' + reto + (quedan ? '. Te quedan ' + quedan + '.' : '.');
+        res.appendChild(cab);
+      }
       r.forEach(function (x) { var li = document.createElement('li'); li.className = x.bien ? 'ok' : 'ko'; li.textContent = x.texto; res.appendChild(li); });
-      if (todo) { var li = document.createElement('li'); li.className = 'fin'; li.textContent = 'Paso superado. Pásalo a tu archivo de verdad y sigue.'; res.appendChild(li); }
+      if (todo) { var li = document.createElement('li'); li.className = 'fin'; li.textContent = reto ? '¡Reto superado! La web del torneo ya no tiene fallos.' : 'Paso superado. Pásalo a tu archivo de verdad y sigue.'; res.appendChild(li); }
     });
     pintar();
   });

@@ -45,9 +45,14 @@ aquí escribe la página a mano, etiqueta a etiqueta.
 3. **Dos páginas y un poco de estilo.** `galeria.html` y un menú `nav` con
    enlaces relativos; `meta viewport`; hoja `estilo.css` enlazada con `link`:
    letra y colores, ancho máximo centrado, `img { max-width: 100%; height: auto }`,
-   menú con aspecto de botones y galería con `grid`. Comprobación final en
-   escritorio y a 390 px, tabla de errores típicos y reto opcional con el
-   kit del propio proyecto (3.5).
+   menú con aspecto de botones y galería con `grid`. Revisión con el validador
+   del W3C (entrada directa) y con Lighthouse sobre dos páginas de
+   demostración publicadas (`web/descargas/taller-html/lighthouse/lenta.html`
+   y `rapida.html`: Lighthouse no analiza archivos abiertos desde el disco).
+   Repaso con la tabla de errores típicos y la lista de comprobación, y
+   **reto final de depuración**: la web de la Jerte Gaming Cup con 8 fallos
+   (charset, llave CSS, `</h1>`, href con tilde, ruta en mayúsculas, srcset sin
+   `w`, alt vacío y `mailto:`), con contador «Arreglados X de 8».
 
 Cada paso empieza con **«Cómo se usa»** (para qué sirve cada etiqueta, dónde va
 y los fallos típicos) y uno o dos **ejemplos** con su código y cómo se ven, sobre
@@ -55,7 +60,10 @@ otro tema (el torneo Jerte Gaming Cup, con `img/mando.webp`), para que lo adapte
 a Cerezo Rock en vez de copiarlo. Después viene un **editor en vivo** (código a la izquierda,
 resultado a la derecha) con el material del taller y un botón *Comprobar* que
 revisa lo que se pide (etiquetas, atributos, rutas que existen) sin enseñar la
-solución.
+solución. *Comprobar* avisa además de etiquetas sin cerrar (con el número de
+línea), cierres que sobran y llaves `{ }` desparejadas en el CSS. Cada editor
+puede **traer el código del paso anterior** y **descargar** el archivo
+(`index.html` o `galeria.html`).
 
 ## Decisiones (01/12/2026)
 
@@ -71,3 +79,8 @@ solución.
   Se añaden «Cómo se usa» y ejemplos con resultado en los nueve pasos; los
   bloques de código que eran la solución de Cerezo Rock se cambian por ejemplos
   de otro tema.
+- 03/12/2026: se añaden traer el paso anterior y descargar, el aviso de
+  etiquetas y llaves sin cerrar, el validador del W3C y Lighthouse (paso 10) y
+  el reto final de depuración (paso 12). Lighthouse probado en local con las
+  dos páginas de demostración: la mal hecha saca 47 en accesibilidad y 73 en
+  SEO; la bien hecha, 100 en las cuatro categorías.
