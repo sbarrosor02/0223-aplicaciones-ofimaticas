@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tema 3 · Si te incorporas con el curso empezado · 0223 Aplicaciones ofimáticas</title>
+<link rel="stylesheet" href="../assets/estilo.css">
+<style>
+  .etapas { list-style: none; margin: 1.2rem 0; padding: 0; counter-reset: etapa; }
+  .etapa { position: relative; background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 0.9rem 1rem 0.8rem 3.4rem; margin: 0 0 0.9rem; counter-increment: etapa; }
+  .etapa::before { content: counter(etapa); position: absolute; left: 0.9rem; top: 0.85rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--acento); color: #fff; font-weight: 700; display: grid; place-items: center; }
+  .etapa h3 { margin: 0 0 0.15rem; }
+  .etapa .cuando { margin: 0 0 0.5rem; color: var(--tinta-suave); font-size: 0.9rem; }
+  .etapa h4 { margin: 0.7rem 0 0.2rem; font-size: 0.95rem; }
+  .etapa ul { margin: 0.2rem 0; padding-left: 1.2rem; }
+  .etapa .checklist { padding-left: 0; }
+  .etapa .hito { margin: 0.6rem 0 0; padding: 0.4rem 0.7rem; background: var(--acento-claro); border-radius: 6px; font-size: 0.93rem; }
+  .tc { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 1rem 0; }
+  .tc th, .tc td { border: 1px solid var(--linea); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+  .tc th { background: var(--acento-claro); color: var(--acento); }
+  .aula-tabla table.tc { min-width: 0; }
+  @media (max-width: 30rem) {
+    .etapa { padding-left: 1rem; padding-top: 2.9rem; }
+    .etapa::before { top: 0.7rem; left: 1rem; }
+  }
+</style>
+<link rel="stylesheet" href="../assets/aula.css">
+<script defer src="../assets/aula.js"></script>
+<link rel="stylesheet" href="../assets/organizacion.css">
+</head>
+<body data-modulo="0223">
+<a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
+<div class="aula-layout"><aside class="aula-indice"><a class="indice-inicio" href="../index.html">Inicio del módulo</a><a class="indice-tema" href="ut03.html"><span>Tema 3</span>Imagen digital: captura, edición y publicación</a><a class="indice-material" href="../recursos.html?tema=3">Todo el material del tema 3</a><details open><summary>En esta página</summary><ul><li><a href="#apartado-1-como-funciona">1. Cómo funciona</a></li><li><a href="#apartado-2-que-tienes-que-entregar">2. Qué tienes que entregar</a></li><li><a href="#apartado-3-las-seis-etapas">3. Las seis etapas</a></li><li><a href="#apartado-4-preparar-la-prueba">4. Preparar la prueba</a></li><li><a href="#apartado-5-si-te-atascas">5. Si te atascas</a></li></ul></details></aside><main class="envoltura" id="contenido" tabindex="-1"><nav class="aula-migas" aria-label="Estás en"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="ut03.html">Tema 3 · Imagen digital: captura, edición y publicación</a><span aria-hidden="true">›</span><a href="ut03.html#seccion-teoria">Teoría</a><span aria-hidden="true">›</span><span aria-current="page">Si te incorporas con el curso empezado: itinerario del Tema 3</span></nav>
+
+  <header class="cab">
+    <p class="modulo">0223 · Aplicaciones ofimáticas · Tema 3</p>
+    <h1>Si te incorporas con el curso empezado: itinerario del Tema 3</h1>
+    <p class="meta">1.º SMR · Curso 2026/2027 · Guía de trabajo · Individual · Entrega en Moodle</p>
+  </header>
+<nav class="subnav" aria-label="Apartados del tema 3">
+    <a href="ut03.html" class="inicio-tema">Portada del tema</a>
+    <a href="ut03.html#seccion-teoria" class="sec-teoria" aria-current="true">Teoría</a>
+    <a href="ut03-ejercicios.html" class="sec-ejercicios">Ejercicios</a>
+    <a href="ut03.html#seccion-practicas" class="sec-practicas">Prácticas</a>
+    <a href="ut03-examen.html" class="sec-examen">Preparar el examen</a>
+    <a href="ut03-taller-html.html" class="sec-enclase">En clase</a>
+  </nav>
+<div class="aula-herramientas"><button type="button" data-imprimir hidden>Imprimir / guardar PDF</button></div>
+
+  <details class="ra-ce"><summary>Qué se evalúa · RA y criterios</summary>
+    <h2 id="apartado-resultado-de-aprendizaje-y-criterios-de-evaluacion">Resultado de aprendizaje y criterios de evaluación</h2>
+    <p><strong>RA5.</strong> Manipula imágenes digitales analizando las
+    posibilidades de distintos programas y aplicando técnicas de captura y edición
+    básicas.</p>
+    <ul>
+      <li><strong>a)</strong> Se han analizado los distintos formatos de imágenes.</li>
+      <li><strong>b)</strong> Se ha realizado la adquisición de imágenes con periféricos.</li>
+      <li><strong>c)</strong> Se ha trabajado con imágenes a diferentes resoluciones, según su finalidad.</li>
+      <li><strong>d)</strong> Se han empleado herramientas para la edición de imagen digital.</li>
+      <li><strong>e)</strong> Se han importado y exportado imágenes en diversos formatos.</li>
+      <li><strong>f)</strong> Se ha publicado imágenes en diferentes medios.</li>
+    </ul>
+    <p>Esta página no añade nada que evaluar: ordena el mismo trabajo que ha hecho el
+    resto del grupo para que puedas hacerlo a tu ritmo.</p>
+  </details>
+
+  <div class="aviso">
+    <strong>Para quién es esta página.</strong> Para quien llega al módulo cuando el
+    grupo ya ha terminado el Tema 3. Se empieza <strong>después del
+    <a href="ut02-incorporacion.html">itinerario del Tema 2</a></strong>. Vas a hacer
+    <strong>las mismas tareas que tus compañeros</strong>, ni más ni menos, en un
+    orden pensado para trabajar solo. Mientras tanto, sigues las clases del tema que
+    toque con el resto del grupo.
+  </div>
+
+  <section>
+    <h2 id="apartado-1-como-funciona">1. Cómo funciona</h2>
+    <ul>
+      <li><strong>Seis etapas, una detrás de otra.</strong> En cada una lees un
+      subtema, haces su bloque de ejercicios y entregas sus prácticas. Todo el tema
+      gira alrededor de <strong>tu propio proyecto</strong> (una banda o un estudio de
+      videojuegos), que eliges en el bloque 3.1 y vas completando.</li>
+      <li><strong>Cada entrega tiene su fecha límite</strong>, que ves junto a ella y
+      en el <a href="#apartado-calendario-de-entregas">calendario de entregas</a>. Hay
+      dos plazos por semana como mucho: miércoles y viernes.</li>
+      <li><strong>Necesitas GIMP 3.</strong> Está instalado en el aula; para casa es
+      gratis en gimp.org. Para las fotos te basta el móvil.</li>
+      <li><strong>Todo el material tiene el resultado esperado.</strong> Al final de
+      cada bloque y de cada práctica hay un recuadro <em>Qué entregas</em> con los
+      archivos, las comprobaciones y cómo debe quedar. Míralo <strong>antes</strong>
+      de empezar.</li>
+      <li><strong>Para ver los conceptos por dentro</strong> (resolución, compresión,
+      capas…), usa el <a href="laboratorio-imagen.html">laboratorio de imagen</a>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 id="apartado-2-que-tienes-que-entregar">2. Qué tienes que entregar</h2>
+    <p>Lo mismo que el resto del grupo (pesos de cada apartado en
+    <a href="calificacion.html">Cómo se califica el módulo</a>):</p>
+    <ul>
+      <li><strong>Bloques de ejercicios</strong> 3.1 a 3.6 (<code>E31</code> a
+      <code>E36</code>). Las normas de entrega están en
+      <a href="ut03-ejercicios.html#apartado-como-se-entrega-cada-bloque">Cómo se
+      entrega cada bloque</a>.</li>
+      <li><strong>Prácticas de cada subtema</strong> P3.1 a P3.6 (<code>p31</code> a
+      <code>p36</code>).</li>
+      <li><strong>Práctica guiada de GIMP</strong> (<code>p37</code>) y
+      <strong>punto de control</strong> (<code>p38</code>).</li>
+      <li>La <strong>prueba de evaluación</strong> del tema.</li>
+    </ul>
+    <p><strong>No tienes que hacer</strong> el taller de HTML: es una actividad de
+    clase y no cuenta para la nota. Si te apetece, puedes hacerlo por tu cuenta.</p>
+  </section>
+
+  <section>
+    <h2 id="apartado-3-las-seis-etapas">3. Las seis etapas</h2>
+
+    <h3 id="apartado-calendario-de-entregas">Calendario de entregas</h3>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="tc">
+      <thead><tr><th>Fecha límite</th><th>Entrega</th></tr></thead>
+      <tbody>
+        <tr><td>Viernes 19 de febrero</td><td>Bloque 3.1 (E31) y prácticas P3.1 (p31)</td></tr>
+        <tr><td>Viernes 26 de febrero</td><td>Bloque 3.2 (E32) y prácticas P3.2 (p32)</td></tr>
+        <tr><td>Miércoles 3 de marzo</td><td>Bloque 3.3 (E33)</td></tr>
+        <tr><td>Viernes 5 de marzo</td><td>Prácticas P3.3 (p33)</td></tr>
+        <tr><td>Miércoles 10 de marzo</td><td>Bloque 3.4 (E34)</td></tr>
+        <tr><td>Viernes 12 de marzo</td><td>Prácticas P3.4 (p34)</td></tr>
+        <tr><td>Miércoles 17 de marzo</td><td>Práctica guiada de GIMP (p37)</td></tr>
+        <tr><td>Viernes 19 de marzo</td><td>Bloque 3.5 (E35) y prácticas P3.5 (p35)</td></tr>
+        <tr><td>Miércoles 7 de abril</td><td>Bloque 3.6 (E36) y prácticas P3.6 (p36)</td></tr>
+        <tr><td>Viernes 9 de abril</td><td>Punto de control (p38)</td></tr>
+        <tr><td>Semana del 12 de abril</td><td>Prueba de evaluación del RA5</td></tr>
+      </tbody>
+    </table></div>
+
+    <p>Marca cada casilla cuando lo hayas entregado. Las marcas no se guardan: si
+    quieres llevar la cuenta, imprime la página.</p>
+
+    <ol class="etapas">
+      <li class="etapa">
+        <h3>La imagen digital y tu proyecto</h3>
+        <p class="cuando">Del 15 al 19 de febrero · subtema 3.1</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-1.html">Tema 3.1 · La imagen digital</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-1.html">Bloque 3.1</a> → <code>&lt;usuario&gt;_E31.zip</code> · <strong>vie 19 feb</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-1.html#apartado-6-practicas-del-subtema">Prácticas P3.1</a> → <code>p31</code> · <strong>vie 19 feb</strong></label></li>
+        </ul>
+        <p class="hito">En el bloque 3.1 eliges el proyecto que te va a acompañar todo el
+        tema. Piénsalo bien: lo vas a usar en todas las etapas.</p>
+      </li>
+
+      <li class="etapa">
+        <h3>Obtener imágenes</h3>
+        <p class="cuando">Del 22 al 26 de febrero · subtema 3.2</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-2.html">Tema 3.2 · Obtener imágenes: escáner, cámara y capturas</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-2.html">Bloque 3.2</a> → <code>&lt;usuario&gt;_E32.zip</code> · <strong>vie 26 feb</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-2.html#apartado-6-practicas-del-subtema">Prácticas P3.2</a> → <code>p32</code> · <strong>vie 26 feb</strong></label></li>
+        </ul>
+        <p class="hito"><strong>La práctica P3.2.1 se hace en pareja</strong> (un móvil para
+        los dos). Avisa al profesor al empezar la etapa: te dirá con quién la haces. Cada
+        uno entrega su ZIP.</p>
+      </li>
+
+      <li class="etapa">
+        <h3>Retoque básico en GIMP</h3>
+        <p class="cuando">Del 1 al 5 de marzo · subtema 3.3</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-3.html">Tema 3.3 · Retoque básico en GIMP</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-3.html">Bloque 3.3</a> → <code>&lt;usuario&gt;_E33.zip</code> · <strong>mié 3 mar</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-3.html#apartado-8-practicas-del-subtema">Prácticas P3.3</a> → <code>p33</code> · <strong>vie 5 mar</strong></label></li>
+        </ul>
+      </li>
+
+      <li class="etapa">
+        <h3>Capas, selecciones y texto · práctica guiada</h3>
+        <p class="cuando">Del 8 al 17 de marzo · subtema 3.4</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-4.html">Tema 3.4 · Capas, selecciones y texto</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-4.html">Bloque 3.4</a> → <code>&lt;usuario&gt;_E34.zip</code> · <strong>mié 10 mar</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-4.html#apartado-6-practicas-del-subtema">Prácticas P3.4</a> → <code>p34</code> · <strong>vie 12 mar</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-gimp-guiada.html">Práctica guiada de GIMP: el cartel del concierto</a> → <code>p37</code> · <strong>mié 17 mar</strong></label></li>
+        </ul>
+        <p class="hito">La práctica guiada repasa todo GIMP paso a paso. Es el mejor
+        entrenamiento para el punto de control.</p>
+      </li>
+
+      <li class="etapa">
+        <h3>Importar, exportar y optimizar</h3>
+        <p class="cuando">Del 15 al 19 de marzo · subtema 3.5</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-5.html">Tema 3.5 · Importar, exportar y optimizar</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-5.html">Bloque 3.5</a> → <code>&lt;usuario&gt;_E35.zip</code> · <strong>vie 19 mar</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-5.html#apartado-6-practicas-del-subtema">Prácticas P3.5</a> → <code>p35</code> · <strong>vie 19 mar</strong></label></li>
+        </ul>
+      </li>
+
+      <li class="etapa">
+        <h3>Publicar · punto de control</h3>
+        <p class="cuando">Después de Semana Santa, hasta el 9 de abril · subtema 3.6</p>
+        <h4>Lee</h4>
+        <ul><li><a href="ut03-6.html">Tema 3.6 · Publicar en web, redes e impresión</a>.</li></ul>
+        <h4>Entrega</h4>
+        <ul class="checklist">
+          <li><label><input type="checkbox"> <a href="ut03-bloque-6.html">Bloque 3.6</a> → <code>&lt;usuario&gt;_E36.zip</code> · <strong>mié 7 abr</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-6.html#apartado-6-practicas-del-subtema">Prácticas P3.6</a> → <code>p36</code> · <strong>mié 7 abr</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut03-practica-control.html">Punto de control: Jerte Gaming Cup</a> → <code>p38</code> · <strong>vie 9 abr</strong></label></li>
+        </ul>
+        <p class="hito"><strong>Último punto de control.</strong> Es evaluable y sin guía.
+        El profesor te dirá si lo haces en clase o en casa.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2 id="apartado-4-preparar-la-prueba">4. Preparar la prueba</h2>
+    <p>Repasa con las <a href="ut03-examen.html">autocomprobaciones de cada
+    subtema</a>, que se corrigen solas. La prueba es la <strong>semana del 12 de
+    abril</strong>; el profesor te confirma el día.</p>
+  </section>
+
+  <section>
+    <h2 id="apartado-5-si-te-atascas">5. Si te atascas</h2>
+    <ul>
+      <li><strong>No te sale algo en GIMP:</strong> vuelve al apartado de teoría que
+      cita el enunciado y mira el recuadro <em>Cómo debe quedar</em>. Si sigue sin
+      salir, pregunta.</li>
+      <li><strong>Vas más rápido de lo previsto:</strong> puedes adelantar la siguiente
+      etapa; las fechas son plazos máximos, no mínimos.</li>
+      <li><strong>Vas más lento:</strong> habla con el profesor antes de que venza el
+      plazo, no después.</li>
+    </ul>
+  </section>
+
+  <nav class="nav-temas" aria-label="Página anterior y siguiente del tema">
+    <a href="ut03.html">&laquo; Portada del tema</a>
+    <a href="ut03-1.html">Tema 3.1 &raquo;</a>
+  </nav>
+
+  <footer class="pie">
+    <p>0223 Aplicaciones ofimáticas · Material de consulta del alumnado.
+    Currículo: Decreto 272/2009 (Extremadura).</p>
+  </footer>
+
+</main></div>
+</body>
+</html>

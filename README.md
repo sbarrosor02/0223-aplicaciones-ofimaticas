@@ -65,6 +65,10 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   de entregas del curso 2026/27 (del 18/12/2026 al 12/02/2027, prueba la semana
   del 15/02/2027). La pareja del bloque 2.6 la fija el profesor. No lleva nombres
   ni datos de ningún alumno.
+- **Itinerario de incorporación al Tema 3** (`web/temas/ut03-incorporacion.html`):
+  continúa el del Tema 2. Seis etapas con las mismas tareas del grupo (bloques
+  3.1–3.6, P3.1–P3.6, práctica guiada y punto de control), entregas del 19/02/2027
+  al 09/04/2027 y prueba la semana del 12/04/2027. Sin datos de ningún alumno.
 - **Tema 3 — Imagen digital (RA5, 28 h)**: en progreso. Seis subtemas (3.1 a
   3.6) con GIMP 3 como editor y un **laboratorio de imagen** propio
   (`web/temas/laboratorio-imagen.html`) para los conceptos. Ejercicios guiados
