@@ -575,10 +575,21 @@
           "titulo": "Taller de HTML: la web de Cerezo Rock, desde cero",
           "url": "temas/ut03-taller-html.html",
           "nota": "formativo, En clase, 3 sesiones de 1 h; escribir a mano una web de dos páginas: estructura, img con alt/width/height, enlaces, figure/figcaption, loading lazy, srcset y sizes, créditos con licencia, favicon, nav, viewport y CSS básico (grid); editor en vivo con comprobación en cada paso; material taller-html-material.zip (scripts/generar_material_taller_html.py); capturas con scripts/generar_resultados_taller_html.py; soluciones en temario/soluciones/ut03-taller-html/"
+        },
+        {
+          "titulo": "Itinerario de incorporación al Tema 3",
+          "url": "temas/ut03-incorporacion.html",
+          "nota": "continúa el del Tema 2: mismas tareas que el grupo (bloques 3.1-3.6, prácticas P3.1-P3.6, práctica guiada p37 y punto de control p38) en seis etapas, con calendario de entregas del 19/02/2027 al 09/04/2027 (sin entregas en Semana Santa) y prueba la semana del 12/04/2027; el taller de HTML no hace falta; la pareja de la P3.2.1 la fija el profesor; sin datos de ningún alumno"
         }
       ],
       "secciones": {
         "teoria": [
+          {
+            "etiqueta": "Consulta",
+            "titulo": "Si te incorporas con el curso empezado",
+            "url": "ut03-incorporacion.html",
+            "texto": "Itinerario del tema en seis etapas, con las mismas tareas que el grupo"
+          },
           {
             "etiqueta": "Tema 3.1",
             "titulo": "La imagen digital",
