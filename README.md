@@ -59,6 +59,11 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   del examen práctico para casa, con pistas por bloque, material y un
   autocorrector (`web/herramientas/ut02-autocorrector.html`) que solo conoce esa
   versión. Se genera desde `examenes/ut02/repaso_web.py` (privado).
+- **Itinerario de incorporación al Tema 2** (`web/temas/ut02-incorporacion.html`):
+  guía para quien llega con el tema terminado. Ordena en siete etapas las mismas
+  tareas del grupo (bloques 2.0–2.7, taller, PC1–PC3 y carta), con semanas
+  orientativas; los plazos y la pareja del bloque 2.6 los fija el profesor. Es
+  genérica: no lleva nombres ni datos de ningún alumno.
 - **Tema 3 — Imagen digital (RA5, 28 h)**: en progreso. Seis subtemas (3.1 a
   3.6) con GIMP 3 como editor y un **laboratorio de imagen** propio
   (`web/temas/laboratorio-imagen.html`) para los conceptos. Ejercicios guiados

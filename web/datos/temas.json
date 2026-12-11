@@ -200,6 +200,11 @@
           "url": "temas/ut02-examen-repaso.html",
           "evaluable": false,
           "nota": "formativo, para casa; versión R del examen práctico (Cerezo Eventos) con el mismo formato que las versiones de examen; pistas desplegables por bloque; descargas examen-repaso-ut2-material.zip y examen-repaso-ut2-enunciado.pdf; autocorrector en web/herramientas/ut02-autocorrector.html, construido solo con la versión R (las versiones de examen no se publican)"
+        },
+        {
+          "titulo": "Itinerario de incorporación al Tema 2",
+          "url": "temas/ut02-incorporacion.html",
+          "nota": "guía para el alumnado que se incorpora con el tema terminado: mismas tareas que el grupo (bloques 2.0-2.7, taller T1-T5, PC1-PC3 y carta) ordenadas en siete etapas con semanas orientativas; plazos y pareja del bloque 2.6 los fija el profesor; sin datos de ningún alumno"
         }
       ],
       "instrumentos": {
@@ -236,6 +241,12 @@
       },
       "secciones": {
         "teoria": [
+          {
+            "etiqueta": "Consulta",
+            "titulo": "Si te incorporas con el curso empezado",
+            "url": "ut02-incorporacion.html",
+            "texto": "Itinerario del tema en siete etapas, con las mismas tareas que el grupo"
+          },
           {
             "etiqueta": "Tema 2.0",
             "titulo": "Repaso: primer documento y edición básica",
