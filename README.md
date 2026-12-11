@@ -61,9 +61,10 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   versión. Se genera desde `examenes/ut02/repaso_web.py` (privado).
 - **Itinerario de incorporación al Tema 2** (`web/temas/ut02-incorporacion.html`):
   guía para quien llega con el tema terminado. Ordena en siete etapas las mismas
-  tareas del grupo (bloques 2.0–2.7, taller, PC1–PC3 y carta), con semanas
-  orientativas; los plazos y la pareja del bloque 2.6 los fija el profesor. Es
-  genérica: no lleva nombres ni datos de ningún alumno.
+  tareas del grupo (bloques 2.0–2.7, taller, PC1–PC3 y carta), con el calendario
+  de entregas del curso 2026/27 (del 18/12/2026 al 12/02/2027, prueba la semana
+  del 15/02/2027). La pareja del bloque 2.6 la fija el profesor. No lleva nombres
+  ni datos de ningún alumno.
 - **Tema 3 — Imagen digital (RA5, 28 h)**: en progreso. Seis subtemas (3.1 a
   3.6) con GIMP 3 como editor y un **laboratorio de imagen** propio
   (`web/temas/laboratorio-imagen.html`) para los conceptos. Ejercicios guiados

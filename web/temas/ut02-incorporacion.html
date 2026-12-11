@@ -18,6 +18,7 @@
   .tc { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 1rem 0; }
   .tc th, .tc td { border: 1px solid var(--linea); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
   .tc th { background: var(--acento-claro); color: var(--acento); }
+  .aula-tabla table.tc { min-width: 0; }
   @media (max-width: 30rem) {
     .etapa { padding-left: 1rem; padding-top: 2.9rem; }
     .etapa::before { top: 0.7rem; left: 1rem; }
@@ -76,8 +77,9 @@
       <li><strong>Siete etapas, una detrás de otra.</strong> Cada etapa te dice qué
       teoría leer, qué bloque de ejercicios hacer y, cuando toca, qué práctica
       entregar. No pases a la siguiente sin haber entregado la anterior.</li>
-      <li><strong>Las fechas te las da el profesor</strong> al empezar, por escrito y
-      todas de una vez. Las semanas que ves en cada etapa son orientativas.</li>
+      <li><strong>Cada entrega tiene su fecha límite</strong>, que ves junto a ella y
+      en el <a href="#apartado-calendario-de-entregas">calendario de entregas</a>. Hay
+      dos plazos por semana: miércoles y viernes. En Navidad no hay entregas.</li>
       <li><strong>Entregas pequeñas y a menudo.</strong> Cada bloque que subes a Moodle
       lo corrige el profesor y te dice si vas bien antes de seguir. Es mucho más fácil
       corregir el rumbo pronto que al final.</li>
@@ -110,13 +112,31 @@
 
   <section>
     <h2 id="apartado-3-las-siete-etapas">3. Las siete etapas</h2>
+    <h3 id="apartado-calendario-de-entregas">Calendario de entregas</h3>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="tc">
+      <thead><tr><th>Fecha límite</th><th>Entrega</th></tr></thead>
+      <tbody>
+        <tr><td>Viernes 18 de diciembre</td><td>Bloques 2.0 y 2.1 (E20, E21)</td></tr>
+        <tr><td>Miércoles 13 de enero</td><td>Bloque 2.2 (E22)</td></tr>
+        <tr><td>Viernes 15 de enero</td><td>Bloque 2.3 (E23)</td></tr>
+        <tr><td>Miércoles 20 de enero</td><td>PC1 (p21)</td></tr>
+        <tr><td>Viernes 22 de enero</td><td>Carta del restaurante (p23)</td></tr>
+        <tr><td>Miércoles 27 de enero</td><td>Bloque 2.4 (E24)</td></tr>
+        <tr><td>Viernes 29 de enero</td><td>Bloque 2.5 (E25) y taller T1 a T5 (p25)</td></tr>
+        <tr><td>Miércoles 3 de febrero</td><td>PC2 (p22) y bloque 2.6 (E26)</td></tr>
+        <tr><td>Viernes 5 de febrero</td><td>Bloque 2.7 (E27)</td></tr>
+        <tr><td>Viernes 12 de febrero</td><td>PC3 (p24)</td></tr>
+        <tr><td>Semana del 15 de febrero</td><td>Prueba de evaluación del RA2</td></tr>
+      </tbody>
+    </table></div>
+
     <p>Marca cada casilla cuando lo hayas entregado. Las marcas no se guardan: si
     quieres llevar la cuenta, imprime la página.</p>
 
     <ol class="etapas">
       <li class="etapa">
         <h3>Ponerte a punto con Word</h3>
-        <p class="cuando">Semana 1 orientativa · subtemas 2.0 y 2.1</p>
+        <p class="cuando">Del 14 al 18 de diciembre · subtemas 2.0 y 2.1</p>
         <h4>Lee</h4>
         <ul>
           <li><a href="ut02-0.html">Tema 2.0 · Repaso</a>. Si ya escribes, guardas y copias
@@ -125,8 +145,8 @@
         </ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-0.html">Bloque 2.0</a> → <code>&lt;usuario&gt;_E20.zip</code></label></li>
-          <li><label><input type="checkbox"> <a href="ut02-bloque-1.html">Bloque 2.1</a> → <code>&lt;usuario&gt;_E21.zip</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-0.html">Bloque 2.0</a> → <code>&lt;usuario&gt;_E20.zip</code> · <strong>vie 18 dic</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-1.html">Bloque 2.1</a> → <code>&lt;usuario&gt;_E21.zip</code> · <strong>vie 18 dic</strong></label></li>
         </ul>
         <p class="hito">Antes de empezar, lee <a href="ut02-ejercicios.html#apartado-como-se-entrega-cada-bloque">Cómo
         se entrega cada bloque</a>: la memoria en PDF tiene unas normas que vas a usar
@@ -135,27 +155,27 @@
 
       <li class="etapa">
         <h3>Estilos y formato</h3>
-        <p class="cuando">Semana 2 orientativa · subtema 2.2</p>
+        <p class="cuando">Del 8 al 13 de enero · subtema 2.2</p>
         <h4>Lee</h4>
         <ul><li><a href="ut02-2.html">Tema 2.2 · Formato de documento y estilos</a>. Es el
         subtema más importante: todo lo que viene después se apoya en los estilos.</li></ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-2.html">Bloque 2.2</a> → <code>&lt;usuario&gt;_E22.zip</code></label></li>
-          <li><label><input type="checkbox"> <a href="ut02-practicas-taller.html#apartado-t1-tabulaciones-pedidos-y-autorizacion">Taller T1 · Tabulaciones</a> (lo guardas para la entrega del taller)</label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-2.html">Bloque 2.2</a> → <code>&lt;usuario&gt;_E22.zip</code> · <strong>mié 13 ene</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas-taller.html#apartado-t1-tabulaciones-pedidos-y-autorizacion">Taller T1 · Tabulaciones</a> (lo guardas para la entrega del taller del 29 de enero)</label></li>
         </ul>
       </li>
 
       <li class="etapa">
         <h3>Tablas, imágenes y gráficos · primera práctica</h3>
-        <p class="cuando">Semanas 3 y 4 orientativas · subtema 2.3</p>
+        <p class="cuando">Del 14 al 20 de enero · subtema 2.3</p>
         <h4>Lee</h4>
         <ul><li><a href="ut02-3.html">Tema 2.3 · Tablas, imágenes y elementos gráficos</a>.</li></ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-3.html">Bloque 2.3</a> → <code>&lt;usuario&gt;_E23.zip</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-3.html">Bloque 2.3</a> → <code>&lt;usuario&gt;_E23.zip</code> · <strong>vie 15 ene</strong></label></li>
           <li><label><input type="checkbox"> <a href="ut02-practicas-taller.html#apartado-t2-una-tabla-con-celdas-combinadas">T2</a>, <a href="ut02-practicas-taller.html#apartado-t3-portada-con-formas-y-wordart">T3</a> y <a href="ut02-practicas-taller.html#apartado-t4-grafico-de-anillo">T4</a> del taller</label></li>
-          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc1-documento-profesional-integrador">PC1 · Documento profesional integrador</a> → <code>p21</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc1-documento-profesional-integrador">PC1 · Documento profesional integrador</a> → <code>p21</code> · <strong>mié 20 ene</strong></label></li>
         </ul>
         <p class="hito"><strong>Primer punto de control.</strong> La PC1 junta todo lo de
         las etapas 1 a 3. Si te sale bien, la base del tema está hecha.</p>
@@ -163,17 +183,17 @@
 
       <li class="etapa">
         <h3>La carta del restaurante</h3>
-        <p class="cuando">Semana 5 orientativa · caso práctico del criterio c</p>
+        <p class="cuando">21 y 22 de enero · caso práctico del criterio c</p>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-practicas-carta.html">Caso práctico · La carta de un restaurante</a> → <code>p23</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas-carta.html">Caso práctico · La carta de un restaurante</a> → <code>p23</code> · <strong>vie 22 ene</strong></label></li>
         </ul>
         <p class="hito">Aquí el diseño lo decides tú. Lee la rúbrica antes de abrir Word.</p>
       </li>
 
       <li class="etapa">
         <h3>Plantillas, documentos largos y correspondencia · segunda práctica</h3>
-        <p class="cuando">Semanas 6 y 7 orientativas · subtemas 2.4 y 2.5</p>
+        <p class="cuando">Del 25 de enero al 3 de febrero · subtemas 2.4 y 2.5</p>
         <h4>Lee</h4>
         <ul>
           <li><a href="ut02-4.html">Tema 2.4 · Plantillas y documentos estructurados</a>.</li>
@@ -181,21 +201,21 @@
         </ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-4.html">Bloque 2.4</a> → <code>&lt;usuario&gt;_E24.zip</code></label></li>
-          <li><label><input type="checkbox"> <a href="ut02-bloque-5.html">Bloque 2.5</a> → <code>&lt;usuario&gt;_E25.zip</code></label></li>
-          <li><label><input type="checkbox"> <a href="ut02-practicas-taller.html#apartado-t5-cartas-que-cambian-segun-el-destinatario">T5</a> y entrega del taller completo → <code>p25</code> (T1 a T5 como <code>a01</code> a <code>a05</code>)</label></li>
-          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc2-dossier-corporativo-y-mailing-comercial">PC2 · Dossier corporativo y mailing</a> → <code>p22</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-4.html">Bloque 2.4</a> → <code>&lt;usuario&gt;_E24.zip</code> · <strong>mié 27 ene</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-5.html">Bloque 2.5</a> → <code>&lt;usuario&gt;_E25.zip</code> · <strong>vie 29 ene</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas-taller.html#apartado-t5-cartas-que-cambian-segun-el-destinatario">T5</a> y entrega del taller completo → <code>p25</code> (T1 a T5 como <code>a01</code> a <code>a05</code>) · <strong>vie 29 ene</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc2-dossier-corporativo-y-mailing-comercial">PC2 · Dossier corporativo y mailing</a> → <code>p22</code> · <strong>mié 3 feb</strong></label></li>
         </ul>
       </li>
 
       <li class="etapa">
         <h3>Trabajo colaborativo y seguridad</h3>
-        <p class="cuando">Semana 8 orientativa · subtema 2.6</p>
+        <p class="cuando">Hasta el 3 de febrero · subtema 2.6</p>
         <h4>Lee</h4>
         <ul><li><a href="ut02-6.html">Tema 2.6 · Trabajo colaborativo y seguridad documental</a>.</li></ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-6.html">Bloque 2.6</a> → <code>&lt;usuario&gt;_E26.zip</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-6.html">Bloque 2.6</a> → <code>&lt;usuario&gt;_E26.zip</code> · <strong>mié 3 feb</strong></label></li>
         </ul>
         <p class="hito"><strong>Este bloque se hace en pareja</strong> (revisas un CV ajeno y
         otra persona revisa el tuyo). Avisa al profesor cuando llegues: te dirá con
@@ -204,13 +224,13 @@
 
       <li class="etapa">
         <h3>Macros y proyecto final</h3>
-        <p class="cuando">Semanas 9 y 10 orientativas · subtema 2.7</p>
+        <p class="cuando">Del 4 al 12 de febrero · subtema 2.7</p>
         <h4>Lee</h4>
         <ul><li><a href="ut02-7.html">Tema 2.7 · Macros y elaboración de manuales</a>.</li></ul>
         <h4>Entrega</h4>
         <ul class="checklist">
-          <li><label><input type="checkbox"> <a href="ut02-bloque-7.html">Bloque 2.7</a> → <code>&lt;usuario&gt;_E27.zip</code></label></li>
-          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc3-proyecto-final-manual-de-usuario-con-macros">PC3 · Manual de usuario con macros</a> → <code>p24</code></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-bloque-7.html">Bloque 2.7</a> → <code>&lt;usuario&gt;_E27.zip</code> · <strong>vie 5 feb</strong></label></li>
+          <li><label><input type="checkbox"> <a href="ut02-practicas.html#apartado-pc3-proyecto-final-manual-de-usuario-con-macros">PC3 · Manual de usuario con macros</a> → <code>p24</code> · <strong>vie 12 feb</strong></label></li>
         </ul>
         <p class="hito"><strong>Último punto de control.</strong> Con la PC3 tienes todas las
         prácticas del tema.</p>
@@ -230,8 +250,8 @@
       <a href="../herramientas/ut02-autocorrector.html">autocorrector</a> que te dice
       qué está bien.</li>
     </ul>
-    <p>La fecha de la prueba la fija el profesor contigo. Haz el repaso completo al
-    menos una vez antes.</p>
+    <p>La prueba es la <strong>semana del 15 de febrero</strong>; el profesor te
+    confirma el día. Haz el repaso completo al menos una vez antes.</p>
   </section>
 
   <section>
