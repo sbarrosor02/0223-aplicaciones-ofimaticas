@@ -57,6 +57,13 @@
   </details>
 
   <div class="aviso">
+    <strong>Se hace con LibreOffice Writer.</strong> Desde el 14 de diciembre de
+    2026 la carta se hace y se entrega en Writer (<code>.odt</code>). En cada
+    requisito tienes la ruta de menú de Writer. Si ya la entregaste en Word, no
+    tienes que repetirla.
+  </div>
+
+  <div class="aviso">
     <strong>No es copiar una carta.</strong> Te damos los textos y unos requisitos
     técnicos; el diseño lo decides tú. Dos cartas pueden ser muy distintas y estar
     las dos perfectas, siempre que debajo estén bien construidas.
@@ -70,8 +77,8 @@
     contraportada; por dentro, los platos.</p>
     <p class="pie-fig"><em>El restaurante, sus platos, su teléfono y sus redes son
     inventados.</em></p>
-    <p><a href="../descargas/carta-contenido.docx" download>⬇ Descargar
-    <code>carta-contenido.docx</code></a> — todos los textos, sin formato:</p>
+    <p><a href="../descargas/carta-contenido.odt" download>⬇ Descargar
+    <code>carta-contenido.odt</code></a> — todos los textos, sin formato:</p>
     <ul>
       <li>Los textos del <strong>exterior</strong>: nombre, eslogan, reservas,
       horario, dirección, redes, avisos y la lista de los 14 alérgenos numerados.</li>
@@ -96,20 +103,25 @@
         <li>A4 <strong>horizontal</strong>, márgenes estrechos (1,27 cm) y
         <strong>exactamente dos páginas</strong>: la 1 es el exterior y la 2 el
         interior.</li>
-        <li>Entre las dos páginas, un <strong>salto de sección (página
-        siguiente)</strong>, para que cada una tenga su propio diseño de
-        columnas. <em>(2.2)</em></li>
+        <li>Márgenes y orientación, en <code>Formato &gt; Página…</code>.</li>
+        <li>Entre las dos páginas, un <strong>salto de página</strong>
+        (<code>Insertar &gt; Salto de página</code>). El interior irá en su propia
+        <strong>sección</strong> (R2), para que solo él tenga columnas.
+        <em>(2.2)</em></li>
       </ul>
     </div>
 
     <div class="req">
       <h3>R2 · Interior a tres columnas</h3>
       <ul>
-        <li>La página 2 a <strong>tres columnas</strong> (<code>Disposición &gt;
-        Columnas</code>), solo en esa sección.</li>
+        <li>La página 2 a <strong>tres columnas</strong>, solo ella: selecciona
+        todo el texto del interior y <code>Formato &gt; Columnas…</code>, 3
+        columnas, <em>Aplicar a: Selección</em>. Writer mete ese texto en una
+        sección con sus columnas (la ves en <code>Formato &gt;
+        Secciones…</code>).</li>
         <li>Para pasar a la columna siguiente, <strong>salto de columna</strong>
-        (<code>Disposición &gt; Saltos &gt; Columna</code>), nunca una fila de
-        Intros. <em>(2.2)</em></li>
+        (<code>Insertar &gt; Más saltos &gt; Salto de columna</code>), nunca una fila
+        de Intros. <em>(2.2)</em></li>
       </ul>
     </div>
 
@@ -118,16 +130,18 @@
       <p>Crea al menos tres estilos y aplícalos a <strong>todos</strong> los textos
       del interior: <em>(2.2)</em></p>
       <ul>
-        <li><strong>Sección carta</strong>, basado en <em>Título 1</em>, para «PARA
-        PICAR», «ENSALADAS»… Si lo decoras (sombreado, borde, color), que sea dentro
-        del propio estilo.</li>
+        <li><strong>Sección carta</strong>, basado en <em>Título 1</em> (al crearlo,
+        en la pestaña <em>Organizador</em>, <em>Heredar de: Título 1</em>), para
+        «PARA PICAR», «ENSALADAS»… Si lo decoras (fondo, borde, color), que sea
+        dentro del propio estilo.</li>
         <li><strong>Plato</strong>, para la línea del nombre y el precio.</li>
         <li><strong>Descripción</strong>, para la línea de debajo: más pequeña, en
         cursiva y pegada al plato.</li>
       </ul>
-      <p>Prueba de que funciona: el <em>Panel de navegación</em> muestra las seis
-      secciones, y al cambiar el color del estilo <em>Sección carta</em> cambian las
-      seis a la vez.</p>
+      <p>Prueba de que funciona: el <em>Navegador</em> (<kbd>F5</kbd>) muestra las
+      seis secciones en <em>Títulos</em>, y al cambiar el color del estilo
+      <em>Sección carta</em> cambian las seis a la vez. Si no salen en el Navegador,
+      revisa en el estilo <em>Esquema y lista &gt; Nivel de esquema: Nivel 1</em>.</p>
     </div>
 
     <div class="req">
@@ -135,11 +149,15 @@
       <ul>
         <li>El precio de cada plato, pegado al margen derecho de su columna con una
         <strong>tabulación derecha con relleno de puntos</strong>, definida
-        <strong>dentro del estilo <em>Plato</em></strong> (<code>Modificar estilo &gt;
-        Formato &gt; Tabulaciones</code>). <em>(2.2 y T1)</em></li>
-        <li>Truco: con <code>Buscar y reemplazar</code> cambia
-        <code>&nbsp;|&nbsp;</code> por <code>^t</code> y te ahorras poner las
-        tabulaciones a mano en treinta platos. <em>(2.1)</em></li>
+        <strong>dentro del estilo <em>Plato</em></strong> (<code>Editar estilo… &gt;
+        Tabulaciones</code>: tipo <em>Derecha</em> y un <em>Carácter de relleno</em>
+        de puntos). <em>(2.2 y T1)</em></li>
+        <li>Truco: con <code>Editar &gt; Buscar y reemplazar…</code> marca
+        <em>Expresiones regulares</em> (en <em>Otras opciones</em>) y cambia
+        <code>&nbsp;\|&nbsp;</code> por <code>\t</code>: te ahorras poner las
+        tabulaciones a mano en treinta platos. La barra va precedida de
+        <code>\</code> porque, con expresiones regulares, <code>|</code> sola
+        significa «o». <em>(2.1)</em></li>
       </ul>
     </div>
 
@@ -148,19 +166,22 @@
       <ul>
         <li>En la contraportada, una <strong>leyenda con los 14 alérgenos</strong>:
         cada uno con un icono y su nombre. Los iconos pueden ser formas (un círculo de
-        color con el número dentro) o iconos de <code>Insertar &gt; Iconos</code>.
+        color con el número dentro, con <code>Insertar &gt; Forma</code>) o imágenes
+        de la <em>Galería</em> (<code>Insertar &gt; Multimedia &gt; Galería</code>).
         Usa una tabla sin bordes para ordenarlos. <em>(2.3 y T3)</em></li>
         <li>En cada plato, los números de sus alérgenos, en un tamaño pequeño o en
-        superíndice.</li>
+        superíndice (<code>Formato &gt; Texto &gt; Superíndice</code>).</li>
       </ul>
     </div>
 
     <div class="req">
       <h3>R6 · Portada y logotipo</h3>
       <ul>
-        <li>Un <strong>logotipo propio</strong> hecho con formas y WordArt,
-        <strong>agrupados</strong> en un solo objeto (<code>Formato de forma &gt;
-        Agrupar</code>). <em>(2.3 y T3)</em></li>
+        <li>Un <strong>logotipo propio</strong> hecho con formas y Fontwork (el
+        WordArt de Writer, en <code>Insertar &gt; Fontwork…</code>),
+        <strong>agrupados</strong> en un solo objeto: selecciónalos con
+        <kbd>Mayús</kbd> pulsada y <code>Formato &gt; Agrupar &gt; Agrupar</code>.
+        <em>(2.3 y T3)</em></li>
         <li>El nombre del restaurante y el eslogan.</li>
       </ul>
     </div>
@@ -168,12 +189,14 @@
     <div class="req">
       <h3>R7 · Imágenes</h3>
       <ul>
-        <li>Al menos <strong>dos imágenes</strong>; una de ellas, de fondo o detrás del
-        texto, con el ajuste adecuado y la transparencia o el brillo necesarios para
-        que el texto se lea. <em>(2.3)</em></li>
-        <li>Todas con <strong>texto alternativo</strong>.</li>
-        <li>Solo imágenes con <strong>licencia libre</strong>: las de
-        <code>Insertar &gt; Imágenes &gt; Imágenes de stock</code>, o de bancos como
+        <li>Al menos <strong>dos imágenes</strong>; una de ellas, de fondo, detrás
+        del texto (clic derecho &gt; <em>Ajuste &gt; En fondo</em>), con la
+        transparencia o el brillo necesarios para que el texto se lea (barra
+        <em>Imagen</em>, casilla <em>Transparencia</em>, o <code>Formato &gt; Imagen
+        &gt; Color</code>). <em>(2.3)</em></li>
+        <li>Todas con <strong>alternativa textual</strong> (clic derecho &gt;
+        <em>Propiedades… &gt; Opciones</em>).</li>
+        <li>Solo imágenes con <strong>licencia libre</strong>, de bancos como
         Pexels, Unsplash o Pixabay. En la contraportada, en letra pequeña, indica de
         dónde salen.</li>
       </ul>
@@ -190,8 +213,8 @@
     <div class="req">
       <h3>R9 · Lista para imprimir</h3>
       <ul>
-        <li>Exportada a <strong>PDF</strong> (<code>Archivo &gt; Guardar como &gt;
-        PDF</code>). <em>(2.5)</em></li>
+        <li>Exportada a <strong>PDF</strong> (<code>Archivo &gt; Exportar a &gt;
+        Exportar a PDF…</code>). <em>(2.5)</em></li>
         <li>Haz una vista previa a doble cara: para que el interior no salga al revés,
         se imprime con <em>Voltear las páginas por el borde corto</em>.</li>
       </ul>
@@ -203,7 +226,7 @@
     <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="tc">
       <thead><tr><th>Sesión</th><th>Qué haces</th></tr></thead>
       <tbody>
-        <tr><td>1</td><td>Página y secciones (R1). Pega el contenido del interior, crea los tres estilos, aplícalos, sustituye las barras por tabulaciones y fija la del precio (R3, R4). Pon las tres columnas y los saltos de columna (R2).</td></tr>
+        <tr><td>1</td><td>Página y salto de página (R1). Pega el contenido del interior, crea los tres estilos, aplícalos, sustituye las barras por tabulaciones y fija la del precio (R3, R4). Pon las tres columnas y los saltos de columna (R2).</td></tr>
         <tr><td>2</td><td>Contraportada: datos de contacto y la leyenda de alérgenos (R5). Pon los números de alérgenos en los platos.</td></tr>
         <tr><td>3</td><td>Portada: logotipo agrupado, imágenes y textos (R6, R7). Ajusta colores y fuentes (R8).</td></tr>
         <tr><td>4</td><td>Revisión con la lista de comprobación, ortografía, PDF y vista previa a doble cara (R9). Entrega.</td></tr>
@@ -220,19 +243,19 @@
     <h2 id="apartado-4-que-se-entrega">4. Qué se entrega</h2>
     <div class="entrega">
       <p><strong>Entrega en Moodle (tarea «Caso práctico: carta del restaurante»):</strong></p>
-      <p><code>Carta_Apellido_Nombre.docx</code> — el documento editable.</p>
+      <p><code>Carta_Apellido_Nombre.odt</code> — el documento editable.</p>
       <p><code>Carta_Apellido_Nombre.pdf</code> — la versión para imprimir.</p>
       <p>Sin tildes, sin eñes y sin espacios en los nombres de archivo.</p>
     </div>
     <ul class="checklist">
-      <li><label><input type="checkbox"> Son exactamente dos páginas A4 horizontales, separadas por un salto de sección</label></li>
-      <li><label><input type="checkbox"> El interior está a tres columnas y cambia de columna con saltos de columna</label></li>
-      <li><label><input type="checkbox"> Todos los textos del interior tienen uno de mis tres estilos y el panel de navegación muestra las seis secciones</label></li>
+      <li><label><input type="checkbox"> Son exactamente dos páginas A4 horizontales, separadas por un salto de página</label></li>
+      <li><label><input type="checkbox"> El interior está en una sección a tres columnas y cambia de columna con saltos de columna</label></li>
+      <li><label><input type="checkbox"> Todos los textos del interior tienen uno de mis tres estilos y el Navegador muestra las seis secciones</label></li>
       <li><label><input type="checkbox"> Los precios están alineados con una tabulación derecha con puntos, definida en el estilo</label></li>
       <li><label><input type="checkbox"> Están los 14 alérgenos con su icono, y cada plato lleva sus números</label></li>
-      <li><label><input type="checkbox"> El logotipo es un único grupo de formas y WordArt</label></li>
-      <li><label><input type="checkbox"> Hay al menos dos imágenes con texto alternativo y he indicado su origen</label></li>
-      <li><label><input type="checkbox"> El PDF se ve igual que el Word</label></li>
+      <li><label><input type="checkbox"> El logotipo es un único grupo de formas y Fontwork</label></li>
+      <li><label><input type="checkbox"> Hay al menos dos imágenes con alternativa textual y he indicado su origen</label></li>
+      <li><label><input type="checkbox"> El PDF se ve igual que el documento de Writer</label></li>
     </ul>
   </section>
 
@@ -241,11 +264,11 @@
     <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="tc">
       <thead><tr><th>Apartado</th><th>Qué se mira</th><th>Puntos</th></tr></thead>
       <tbody>
-        <tr><td>Página, secciones y columnas</td><td>R1 y R2: dos páginas A4 horizontales, salto de sección, tres columnas solo en el interior, saltos de columna</td><td class="num">1,5</td></tr>
-        <tr><td>Estilos</td><td>R3: tres estilos propios bien definidos y aplicados a todo el interior; el panel de navegación funciona</td><td class="num">2</td></tr>
+        <tr><td>Página, secciones y columnas</td><td>R1 y R2: dos páginas A4 horizontales, salto de página, tres columnas solo en la sección del interior, saltos de columna</td><td class="num">1,5</td></tr>
+        <tr><td>Estilos</td><td>R3: tres estilos propios bien definidos y aplicados a todo el interior; el Navegador muestra las seis secciones</td><td class="num">2</td></tr>
         <tr><td>Precios</td><td>R4: tabulación derecha con relleno dentro del estilo; ningún precio alineado con espacios</td><td class="num">1,5</td></tr>
         <tr><td>Alérgenos</td><td>R5: leyenda completa y ordenada, y números en todos los platos que los tienen</td><td class="num">1,5</td></tr>
-        <tr><td>Portada, logotipo e imágenes</td><td>R6 y R7: logotipo agrupado, imágenes con ajuste adecuado, texto alternativo y origen indicado</td><td class="num">2</td></tr>
+        <tr><td>Portada, logotipo e imágenes</td><td>R6 y R7: logotipo agrupado, imágenes con ajuste adecuado, alternativa textual y origen indicado</td><td class="num">2</td></tr>
         <tr><td>Diseño y legibilidad</td><td>R8: coherencia visual, contraste, número de fuentes y ortografía</td><td class="num">1</td></tr>
         <tr><td>Entrega</td><td>R9: PDF correcto, los dos archivos y nombres según lo indicado</td><td class="num">0,5</td></tr>
       </tbody>
@@ -261,13 +284,15 @@
     <h2 id="apartado-6-errores-que-cuestan-puntos">6. Errores que cuestan puntos</h2>
     <ul>
       <li><strong>El interior también sale apaisado pero con una sola columna</strong>:
-      las columnas se aplicaron a todo el documento o no hay salto de sección.</li>
-      <li><strong>Un plato se parte entre dos columnas</strong>: activa <em>Conservar con
-      el siguiente</em> en el estilo <em>Plato</em> para que no se separe de su
+      las columnas se aplicaron a toda la página o a todo el documento, en vez de
+      solo al texto del interior con <em>Aplicar a: Selección</em>.</li>
+      <li><strong>Un plato se parte entre dos columnas</strong>: activa <em>Mantener junto
+      al párrafo siguiente</em> (<em>Flujo del texto</em>) en el estilo <em>Plato</em> para que no se separe de su
       descripción.</li>
-      <li><strong>Las imágenes saltan al escribir</strong>: tienen el ajuste <em>En línea
-      con el texto</em>. Usa <em>Detrás del texto</em> o <em>Delante del texto</em> y
-      fija su posición en la página.</li>
+      <li><strong>Las imágenes saltan al escribir</strong>: están ancladas
+      <em>Como carácter</em> o <em>Al párrafo</em>. Ánclalas a la página
+      (clic derecho &gt; <em>Ancla &gt; A la página</em>), usa el ajuste <em>En
+      fondo</em> o <em>Continuo</em> y colócalas donde quieras.</li>
       <li><strong>Sale una tercera página en blanco</strong>: hay un párrafo vacío al
       final. Bórralo o reduce su tamaño a 1 pt.</li>
     </ul>

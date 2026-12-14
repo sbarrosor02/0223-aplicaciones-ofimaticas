@@ -37,6 +37,16 @@
     para comprobar que sabes aplicarlo todo por tu cuenta.
   </div>
 
+  <div class="aviso">
+    <strong>Se hacen con LibreOffice Writer.</strong> Desde el 14 de diciembre de
+    2026 estas prácticas se hacen y se entregan en Writer, con sus formatos
+    (<code>.odt</code> para los documentos y <code>.ott</code> para las
+    plantillas). Los apuntes del tema explican Word, pero las ideas son las mismas:
+    en cada especificación tienes la ruta de menú de Writer. Si ya entregaste una
+    práctica en Word, no tienes que repetirla. ¿No tienes la fuente Calibri? Usa
+    <em>Carlito</em>, que viene con LibreOffice y ocupa lo mismo.
+  </div>
+
   <section>
     <h2 id="apartado-pc1-documento-profesional-integrador">PC1 · Documento profesional integrador</h2>
     <p class="meta"><strong>Integra los subtemas 2.0 a 2.3</strong> · evaluable ·
@@ -53,10 +63,11 @@
 
     <div class="tarjeta">
       <p><strong>Material de partida (descarga).</strong> Este documento trae el
-      contenido en bruto, en estilo <em>Normal</em>, y <strong>contiene más de
-      diez faltas de ortografía a propósito</strong> que tendrás que corregir:</p>
-      <p><a href="../descargas/pc1-material-partida.docx" download>⬇ Descargar
-      <code>pc1-material-partida.docx</code></a> — ábrelo en Word y guárdalo con un
+      contenido en bruto, en el estilo <em>Estilo de párrafo predeterminado</em>, y
+      <strong>contiene más de diez faltas de ortografía a propósito</strong> que
+      tendrás que corregir:</p>
+      <p><a href="../descargas/pc1-material-partida.odt" download>⬇ Descargar
+      <code>pc1-material-partida.odt</code></a> — ábrelo en Writer y guárdalo con un
       nombre nuevo antes de empezar a trabajar.</p>
     </div>
 
@@ -69,91 +80,114 @@
     <p><strong>Página</strong></p>
     <ul>
       <li>Tamaño <strong>A4</strong>, orientación <strong>vertical</strong>,
-      márgenes <strong>2,5 cm</strong> en los cuatro lados.</li>
-      <li><strong>Portada</strong> integrada
-      (<code>Insertar &gt; Portada</code>) con el título, tu nombre como autor y la
-      fecha.</li>
+      márgenes <strong>2,5 cm</strong> en los cuatro lados
+      (<code>Formato &gt; Página…</code>, pestaña <em>Página</em>).</li>
+      <li><strong>Portada</strong> con <code>Formato &gt; Portada…</code>:
+      <em>Insertar portadas nuevas</em>, una portada en la página 1 y
+      <strong>sin</strong> marcar <em>Restablecer numeración de páginas tras las
+      portadas</em>. En ella, el título, tu nombre como autor y la fecha.</li>
       <li>Numeración <strong>Página X de Y</strong> en el pie, alineada a la
-      derecha. La <strong>portada no lleva número</strong> (activa «Primera página
-      diferente»).</li>
-      <li>Marca de agua <strong>«BORRADOR»</strong> mientras trabajas.</li>
+      derecha: con el cursor en la página 2, <code>Insertar &gt; Cabecera y pie
+      &gt; Pie de página &gt; Estilo de página predeterminado</code>; escribe
+      «Página », <code>Insertar &gt; Campo &gt; Número de página</code>, « de » y
+      <code>Insertar &gt; Campo &gt; Recuento de páginas</code>. La
+      <strong>portada no lleva número</strong>: tiene su propio estilo de página,
+      <em>Primera página</em>, sin pie.</li>
+      <li>Marca de agua <strong>«BORRADOR»</strong> mientras trabajas
+      (<code>Formato &gt; Marca de agua…</code>).</li>
     </ul>
 
     <p><strong>Estilos y texto</strong></p>
     <ul>
       <li>Aplica el estilo <strong>Título 1</strong> a cada apartado (Descripción,
-      Especificaciones, Montaje y Notas de seguridad) y modifícalo para que sea
-      <strong>Calibri Light, 16 pt, en color azul</strong>.</li>
+      Especificaciones, Montaje y Notas de seguridad) y modifícalo (clic derecho en
+      el panel <em>Estilos</em>, <kbd>F11</kbd> &gt; <em>Editar estilo…</em>) para
+      que sea <strong>Calibri Light, 16 pt, en color azul</strong>.</li>
       <li>El <strong>título principal</strong> del documento:
       <strong>centrado</strong>, Calibri Light, <strong>24 pt</strong> y negrita.</li>
-      <li>El cuerpo (estilo <strong>Normal</strong>):
-      <strong>Calibri 11 pt</strong>, <strong>justificado</strong>,
-      <strong>interlineado 1,15</strong> y <strong>espaciado posterior de
-      6 pt</strong>.</li>
-      <li>El apartado «Notas de seguridad», como <strong>lista con viñetas</strong>.</li>
+      <li>El cuerpo (<strong>Estilo de párrafo predeterminado</strong>, el que en
+      Word se llama Normal): <strong>Calibri 11 pt</strong>,
+      <strong>justificado</strong>, <strong>interlineado proporcional
+      115 %</strong> (es el 1,15 de Word) y <strong>espaciado bajo el párrafo de
+      6 pt</strong>. Writer mide en centímetros, pero puedes escribir
+      <code>6pt</code> en la casilla y lo convierte él.</li>
+      <li>El apartado «Notas de seguridad», como <strong>lista con viñetas</strong>
+      (<code>Formato &gt; Listas &gt; Lista no ordenada</code>).</li>
     </ul>
 
     <p><strong>Tabla de especificaciones</strong></p>
     <ul>
       <li>Convierte la lista de especificaciones en una tabla de
-      <strong>2 columnas</strong>: <em>Componente</em> y <em>Característica</em>,
-      con <strong>fila de encabezado</strong>.</li>
-      <li>Aplica un estilo de tabla con encabezado de color (por ejemplo,
-      <em>«Tabla de cuadrícula 4 – Énfasis 1»</em> o equivalente), con el
-      encabezado en <strong>negrita</strong>.</li>
+      <strong>2 columnas</strong> (<code>Tabla &gt; Convertir &gt; Texto en
+      tabla…</code>): <em>Componente</em> y <em>Característica</em>, con
+      <strong>fila de encabezado</strong>.</li>
+      <li>Aplica un estilo de tabla con encabezado de color
+      (<code>Tabla &gt; Estilos de formato automático…</code>, por ejemplo
+      <em>«Lista azul»</em>), con el encabezado en <strong>negrita</strong>.</li>
       <li>Contenido alineado a la izquierda y la tabla <strong>centrada</strong> en
-      la página.</li>
+      la página (<code>Tabla &gt; Propiedades de tabla…</code>, pestaña
+      <em>Tabla</em>, <em>Alineación: Centrado</em>).</li>
     </ul>
 
     <p><strong>Imagen</strong></p>
     <ul>
-      <li>Inserta una imagen de un ordenador de sobremesa (foto, imagen en línea
-      con licencia o captura de pantalla) con un <strong>ancho de 6 cm</strong>.</li>
-      <li><strong>Ajuste de texto: Cuadrado</strong>, colocada a la derecha del
-      apartado «Descripción».</li>
-      <li>Dale el estilo de imagen <strong>«Marco simple, blanco»</strong> (o uno
-      con marco) y añádele <strong>texto alternativo</strong> que la describa.</li>
+      <li>Inserta una imagen de un ordenador de sobremesa (foto con licencia libre
+      o captura de pantalla) con <code>Insertar &gt; Imagen…</code>, con un
+      <strong>ancho de 6 cm</strong> y <em>Mantener proporción</em> marcado
+      (clic derecho &gt; <em>Propiedades…</em> &gt; pestaña <em>Tipo</em>).</li>
+      <li><strong>Ajuste: Paralelo</strong> (es el «Cuadrado» de Word), colocada a
+      la derecha del apartado «Descripción».</li>
+      <li>Ponle un <strong>borde</strong> en los cuatro lados (pestaña
+      <em>Bordes</em>) y <strong>texto alternativo</strong> que la describa
+      (pestaña <em>Opciones</em> &gt; <em>Alternativa textual</em>).</li>
     </ul>
 
     <p><strong>Diagrama del montaje</strong></p>
     <ul>
-      <li>Representa los <strong>seis pasos de montaje</strong> con un
-      <strong>SmartArt de tipo Proceso</strong> (por ejemplo, «Proceso básico» o
-      «Proceso de flechas»), con los colores del tema.</li>
+      <li>Writer no tiene SmartArt. Representa los <strong>seis pasos de
+      montaje</strong> con un <strong>diagrama de proceso hecho con
+      formas</strong>: seis rectángulos redondeados
+      (<code>Insertar &gt; Forma &gt; Formas básicas</code>) con el texto de cada
+      paso dentro, unidos por flechas, alineados
+      (<code>Formato &gt; Alinear objetos</code>) y
+      <strong>agrupados</strong> en un solo objeto
+      (<code>Formato &gt; Agrupar &gt; Agrupar</code>).</li>
     </ul>
 
     <p><strong>Revisión y entrega</strong></p>
     <ul>
       <li><strong>Corrige todas las faltas de ortografía</strong> del texto de
       partida (hay más de diez, puestas a propósito) y revisa el documento con
-      <code>F7</code>. <strong>Quita la marca de agua</strong> en la versión
-      final.</li>
-      <li>Guarda como <code>pc1_apellido_nombre.docx</code> y exporta a
-      <strong>PDF</strong> con el mismo nombre.</li>
+      <kbd>F7</kbd>. <strong>Quita la marca de agua</strong> en la versión final
+      (<code>Formato &gt; Marca de agua…</code>, borra el texto).</li>
+      <li>Guarda como <code>pc1_apellido_nombre.odt</code> y exporta a
+      <strong>PDF</strong> con el mismo nombre
+      (<code>Archivo &gt; Exportar a &gt; Exportar a PDF…</code>).</li>
     </ul>
 
     <h3>Cómo se evalúa (rúbrica, 10 puntos)</h3>
     <p>Cada punto se comprueba sobre el valor exacto pedido: se aplicó o no.</p>
     <ul>
       <li><strong>Estilos y texto (2,0)</strong> — Título 1 (Calibri Light 16,
-      azul), título principal centrado a 24 y Normal (Calibri 11, justificado,
-      interlineado 1,15).</li>
+      azul), título principal centrado a 24 y estilo predeterminado (Calibri 11,
+      justificado, interlineado 115 %).</li>
       <li><strong>Tabla de especificaciones (2,0)</strong> — 2 columnas con
       encabezado de color en negrita, centrada.</li>
-      <li><strong>Imagen (1,5)</strong> — 6 cm, ajuste Cuadrado, con marco y texto
+      <li><strong>Imagen (1,5)</strong> — 6 cm, ajuste Paralelo, con borde y texto
       alternativo.</li>
-      <li><strong>Diagrama SmartArt de proceso (1,5)</strong> — los seis pasos.</li>
+      <li><strong>Diagrama de proceso (1,5)</strong> — los seis pasos con formas,
+      unidos por flechas y agrupados.</li>
       <li><strong>Página (1,5)</strong> — A4 y márgenes 2,5 cm; portada;
       numeración «Página X de Y» con la portada sin número.</li>
       <li><strong>Ortografía corregida (1,0)</strong> — sin faltas y marca de agua
       quitada.</li>
-      <li><strong>Entrega (0,5)</strong> — <code>.docx</code> y <code>.pdf</code>
+      <li><strong>Entrega (0,5)</strong> — <code>.odt</code> y <code>.pdf</code>
       con el nombre correcto.</li>
     </ul>
     <div class="tarjeta">
       <p><strong>Consejo de método.</strong> Hazlo en el orden en que lo
       aprendiste: primero <em>estilos y estructura</em>, luego el <em>formato</em>,
-      después la <em>tabla, la imagen y el SmartArt</em>, y al final la
+      después la <em>tabla, la imagen y el diagrama</em>, y al final la
       <em>página</em> (portada y numeración) y la <em>revisión</em>. Es más rápido
       y comete menos errores que ir saltando.</p>
     </div>
@@ -177,9 +211,9 @@
 
     <div class="tarjeta">
       <p><strong>Material de partida (dos descargas).</strong></p>
-      <p><a href="../descargas/pc2-material-partida.docx" download>⬇ Descargar
-      <code>pc2-material-partida.docx</code></a> — el texto del dossier en bruto:
-      todo en estilo <em>Normal</em>, sin un solo título aplicado, con marcas
+      <p><a href="../descargas/pc2-material-partida.odt" download>⬇ Descargar
+      <code>pc2-material-partida.odt</code></a> — el texto del dossier en bruto:
+      todo en el estilo predeterminado, sin un solo título aplicado, con marcas
       <code>[FIGURA: …]</code> y <code>[TABLA: …]</code> indicando qué falta, y con
       <strong>quince faltas de ortografía puestas a propósito</strong>.</p>
       <p><a href="../descargas/pc2-clientes.xlsx" download>⬇ Descargar
@@ -196,87 +230,107 @@
     <ul>
       <li>Documento nuevo en blanco. Página <strong>A4 vertical</strong>, márgenes
       <strong>2,5 cm</strong> en los cuatro lados.</li>
-      <li>Modifica el estilo <strong>Normal</strong>: Calibri <strong>11</strong>,
-      <strong>justificado</strong>, interlineado <strong>1,15</strong> y espaciado
-      posterior <strong>6 pt</strong>.</li>
+      <li>Modifica el <strong>Estilo de párrafo predeterminado</strong>: Calibri
+      <strong>11</strong>, <strong>justificado</strong>, interlineado proporcional
+      <strong>115 %</strong> y espaciado bajo el párrafo <strong>6 pt</strong>.</li>
       <li>Modifica <strong>Título 1</strong>: Calibri Light <strong>16</strong>, en
-      azul, y con <strong>Salto de página anterior</strong> activado
-      (<code>Modificar &gt; Formato &gt; Párrafo &gt; Líneas y saltos de
-      página</code>). No metas los saltos a mano.</li>
+      azul, y con salto de página antes, dentro del estilo
+      (<code>Editar estilo… &gt; Flujo del texto &gt; Saltos</code>: marca
+      <em>Insertar</em>, tipo <em>Página</em>, posición <em>Antes</em>). No metas
+      los saltos a mano.</li>
       <li>Modifica <strong>Título 2</strong>: Calibri Light <strong>13</strong>,
       sin salto de página.</li>
-      <li><strong>Encabezado</strong>: <code>Soporte Integral Jerte · Dossier de
-      servicios</code>, alineado a la derecha, Calibri 9.</li>
-      <li><strong>Pie</strong>: numeración <strong>Página X de Y</strong>,
+      <li><strong>Cabecera</strong> (el encabezado de Word):
+      <code>Soporte Integral Jerte · Dossier de servicios</code>, alineada a la
+      derecha, Calibri 9.</li>
+      <li><strong>Pie</strong>: numeración <strong>Página X de Y</strong> con los
+      campos <em>Número de página</em> y <em>Recuento de páginas</em>,
       centrada.</li>
-      <li>Guarda como <strong>Plantilla de Word (*.dotx)</strong> con el nombre
-      <code>pc2-plantilla.dotx</code>, <strong>en la carpeta que te propone
-      Word</strong>. Comprueba que aparece en
-      <code>Archivo &gt; Nuevo &gt; PERSONAL</code>.</li>
+      <li>Guárdala como plantilla con
+      <code>Archivo &gt; Plantillas &gt; Guardar como plantilla…</code>: nombre
+      <code>pc2-plantilla</code>, categoría <em>Mis plantillas</em>. Comprueba que
+      aparece en <code>Archivo &gt; Nuevo &gt; Plantillas</code>.</li>
     </ul>
 
     <p><strong>Parte B · El dossier</strong></p>
     <ul>
       <li>Crea el documento <strong>desde tu plantilla</strong>
-      (<code>Archivo &gt; Nuevo &gt; PERSONAL</code>). <strong>No vale</strong>
-      abrir el <code>.dotx</code> y escribir encima. Guárdalo como
-      <code>pc2-dossier.docx</code>.</li>
-      <li>Pega dentro el contenido del material de partida.</li>
+      (<code>Archivo &gt; Nuevo &gt; Plantillas</code>, doble clic en
+      <em>pc2-plantilla</em>). <strong>No vale</strong> abrir la plantilla con
+      <em>Editar</em> y escribir encima. Guárdalo como
+      <code>pc2-dossier.odt</code>.</li>
+      <li>Mete dentro el contenido del material de partida con
+      <code>Insertar &gt; Texto desde archivo…</code>.</li>
       <li>Aplica <strong>Título 1</strong> a las <strong>siete</strong> secciones
       principales y <strong>Título 2</strong> a los subapartados
       (<em>En qué consiste</em>, <em>Qué incluye</em>, <em>Plazos y garantía</em>,
       <em>Casos especiales</em>, <em>Diagnóstico y recuperación</em>).</li>
-      <li><strong>Portada</strong> integrada
-      (<code>Insertar &gt; Portada</code>) con el título <em>Dossier de
-      servicios</em>, tu nombre como autor y la fecha.</li>
-      <li>Después de la portada, una página con la palabra <code>Índice</code>
-      <strong>en estilo Normal</strong> y debajo una <strong>tabla de contenido
-      automática</strong>.</li>
+      <li><strong>Portada</strong> con <code>Formato &gt; Portada…</code>, con el
+      título <em>Dossier de servicios</em>, tu nombre como autor y la fecha.</li>
+      <li>Después de la portada, un <strong>sumario</strong> (la tabla de contenido
+      de Writer): <code>Insertar &gt; Sumario e índice &gt; Sumario, índice o
+      bibliografía…</code>, tipo <em>Sumario</em>, con el título
+      <code>Índice</code> escrito en el propio cuadro de diálogo.</li>
       <li>Sustituye las <strong>cinco</strong> marcas <code>[FIGURA: …]</code> por
       imágenes reales (sirve cualquiera), de <strong>8 cm de ancho</strong>, con
-      ajuste de texto <strong>Cuadrado</strong> y <strong>texto
-      alternativo</strong>.</li>
-      <li>Ponle a cada imagen un título con
-      <code>Referencias &gt; Insertar título</code>, rótulo
-      <strong>Ilustración</strong>, colocado <strong>debajo</strong>.</li>
+      ajuste <strong>Paralelo</strong> y <strong>alternativa textual</strong>.</li>
+      <li>Ponle a cada imagen una leyenda: clic derecho &gt;
+      <code>Insertar leyenda…</code>, categoría <strong>Ilustración</strong>,
+      posición <strong>Debajo</strong>.</li>
       <li>Sustituye las <strong>tres</strong> marcas <code>[TABLA: …]</code> por
       tablas reales de al menos <strong>3 filas</strong>, con <strong>fila de
-      encabezado</strong> y un estilo de tabla con color. Título con rótulo
-      <strong>Tabla</strong>, colocado <strong>encima</strong>.</li>
-      <li>Antes del apartado <em>Contacto</em>, añade <code>Índice de figuras</code>
-      en Normal y debajo una <strong>tabla de ilustraciones</strong>.</li>
-      <li>En <em>Tarifas y condiciones</em>, inserta una <strong>referencia
-      cruzada</strong> a una de las tablas, con <em>Referencia a: Solo rótulo y
-      número</em>.</li>
+      encabezado</strong> y un estilo de tabla con color. Leyenda con categoría
+      <strong>Tabla</strong>, posición <strong>Encima</strong>.</li>
+      <li>Antes del apartado <em>Contacto</em>, un índice de las imágenes: mismo
+      menú que el sumario, tipo <em>Índice de figuras</em>, categoría
+      <em>Ilustración</em> y título <code>Índice de figuras</code>.</li>
+      <li>En <em>Tarifas y condiciones</em>, inserta una
+      <strong>remisión</strong> (así llama Writer a la referencia cruzada) a una
+      de las tablas: <code>Insertar &gt; Remisión…</code>, tipo <em>Tabla</em> e
+      <em>Insertar referencia a: Categoría y número</em>.</li>
       <li>Pon una <strong>nota al pie</strong> en la frase del descuento del quince
-      por ciento, aclarando alguna condición.</li>
-      <li><strong>Actualiza la tabla de contenido al final de todo</strong>,
-      eligiendo <em>Actualizar toda la tabla</em>.</li>
+      por ciento, aclarando alguna condición
+      (<code>Insertar &gt; Nota al pie y final &gt; Nota al pie</code>).</li>
+      <li><strong>Actualiza los índices al final de todo</strong>:
+      <code>Herramientas &gt; Actualizar &gt; Actualizar todo</code>.</li>
     </ul>
 
     <p><strong>Parte C · El mailing comercial</strong></p>
     <ul>
+      <li><strong>Antes de nada, ordena la lista.</strong> El asistente de Writer
+      combina las cartas en el orden de la hoja y no sabe ordenar. Abre
+      <code>pc2-clientes.xlsx</code> en Calc,
+      <code>Datos &gt; Ordenar…</code>: <em>Clave de ordenación 1</em>
+      <code>Apellidos</code> ascendente y <em>Clave de ordenación 2</em>
+      <code>Nombre</code> ascendente. Guarda con <em>Usar formato Excel
+      2007-365</em> y ciérralo.</li>
       <li>Crea otro documento <strong>desde la misma plantilla</strong> y guárdalo
-      como <code>pc2-cartas.docx</code>.</li>
+      como <code>pc2-cartas.odt</code>.</li>
       <li>Redacta una carta comercial de <strong>media página</strong> con el texto
       fijo: presentación de la empresa, el dossier que se adjunta y una
       despedida.</li>
-      <li>Conéctala con <code>pc2-clientes.xlsx</code>, hoja
-      <code>Clientes$</code>.</li>
-      <li>Inserta un <strong>Bloque de direcciones</strong> y una <strong>Línea de
-      saludo</strong>. Tendrás que usar <strong>Asignar campos</strong>: las
-      columnas de este Excel <strong>no se llaman</strong> como los campos estándar
-      de Word.</li>
+      <li>Abre <code>Herramientas &gt; Asistente para combinar
+      correspondencia…</code>: <em>Usar el documento actual</em>, tipo
+      <em>Carta</em>.</li>
+      <li>En <em>Insertar bloque de dirección</em>, pulsa <em>Seleccionar lista
+      de direcciones…</em> &gt; <em>Añadir…</em> y elige
+      <code>pc2-clientes.xlsx</code>; la tabla se llama <code>Clientes</code>.</li>
+      <li>Ahí mismo, <strong>Filtro…</strong>: <code>TipoCliente</code>
+      <em>=</em> <strong>Empresa</strong>, operador <strong>Y</strong>,
+      <code>Correo</code> <em>no nulo</em> (no está vacío).</li>
+      <li>Inserta el <strong>bloque de dirección</strong> y resuelve
+      <strong>Correspondencia de campos…</strong>: las columnas de este Excel
+      <strong>no se llaman</strong> como los campos de Writer.</li>
+      <li>En <em>Crear saludo</em>, marca <em>Insertar saludo personalizado</em>:
+      el campo <code>Trato</code> con el valor <code>Sra.</code> indica una
+      destinataria; elige un saludo con los apellidos.</li>
       <li>Inserta además <strong>dos campos sueltos</strong> en el cuerpo:
-      <code>Razon</code> y <code>Antiguedad</code>.</li>
-      <li><strong>Filtra</strong> los destinatarios: solo
-      <code>TipoCliente</code> igual a <strong>Empresa</strong>,
-      <strong>Y</strong> <code>Correo</code> <strong>No está vacío</strong>.</li>
-      <li><strong>Ordena</strong> por <code>Apellidos</code> ascendente y
-      <em>Luego por</em> <code>Nombre</code> ascendente.</li>
-      <li><code>Finalizar y combinar &gt; Editar documentos individuales &gt;
-      Todos</code>, y guarda el resultado como
-      <code>pc2-cartas-combinadas.docx</code>.</li>
+      <code>Razon</code> y <code>Antiguedad</code>
+      (<code>Insertar &gt; Campo &gt; Más campos…</code>, pestaña <em>Base de
+      datos</em>, <em>Campos de combinación de correspondencia</em>).</li>
+      <li>Termina el asistente. En la barra <em>Combinar correspondencia</em>,
+      pulsa <strong>Editar documentos individuales</strong> y guarda el
+      resultado como <code>pc2-cartas-combinadas.odt</code>.</li>
     </ul>
 
     <div class="aviso">
@@ -285,20 +339,20 @@
       <strong>exactamente 6 cartas</strong>, y la <strong>cuarta</strong> debe ser
       la de <em>Floristería El Almendro</em>. Si te salen 8, no has aplicado el
       filtro del correo; si te salen 14, no has filtrado nada. Si la cuarta es otra,
-      revisa el <em>Luego por</em>.
+      revisa la segunda clave de ordenación en Calc.
     </div>
 
     <p><strong>Revisión y entrega</strong></p>
     <ul>
       <li>Corrige las <strong>quince faltas de ortografía</strong> del material de
-      partida. Pasa el corrector (<code>F7</code>), pero
+      partida. Pasa el corrector (<kbd>F7</kbd>), pero
       <strong>léelo también</strong>: alguna falta es una letra cambiada de sitio,
       no una tilde.</li>
       <li>Exporta a PDF <strong>el dossier</strong> y <strong>las cartas
       combinadas</strong>.</li>
       <li>Entrega <strong>cinco archivos</strong>:
-      <code>pc2-plantilla.dotx</code>, <code>pc2-dossier.docx</code>,
-      <code>pc2-dossier.pdf</code>, <code>pc2-cartas-combinadas.docx</code> y
+      <code>pc2-plantilla.ott</code>, <code>pc2-dossier.odt</code>,
+      <code>pc2-dossier.pdf</code>, <code>pc2-cartas-combinadas.odt</code> y
       <code>pc2-cartas-combinadas.pdf</code>, comprimidos en
       <code>&lt;usuario&gt;_p22.zip</code> con los nombres del recuadro <em>Entrega</em>.</li>
     </ul>
@@ -306,54 +360,54 @@
     <h3>Cómo se evalúa (rúbrica, 10 puntos)</h3>
     <p>Cada punto se comprueba sobre el valor exacto pedido: se aplicó o no.</p>
     <ul>
-      <li><strong>Plantilla (1,5)</strong> — <code>.dotx</code> guardada donde toca
-      y visible en PERSONAL; Normal, Título 1 y Título 2 con los valores exactos;
-      encabezado y pie con «Página X de Y».</li>
-      <li><strong>Estructura y tabla de contenido (2,0)</strong> — los siete
-      Título 1 y los Título 2 bien aplicados; portada; índice generado
-      <strong>y actualizado al final</strong>; el salto de página viene del estilo,
-      no puesto a mano.</li>
+      <li><strong>Plantilla (1,5)</strong> — <code>.ott</code> guardada con
+      <em>Guardar como plantilla</em> y visible en <em>Archivo › Nuevo ›
+      Plantillas</em>; estilo predeterminado, Título 1 y Título 2 con los valores
+      exactos; cabecera y pie con «Página X de Y».</li>
+      <li><strong>Estructura y sumario (2,0)</strong> — los siete Título 1 y los
+      Título 2 bien aplicados; portada; sumario generado <strong>y actualizado al
+      final</strong>; el salto de página viene del estilo, no puesto a mano.</li>
       <li><strong>Figuras y tablas (1,5)</strong> — cinco imágenes a 8 cm con
-      ajuste Cuadrado y texto alternativo; tres tablas con fila de encabezado;
-      todas con su título insertado con <em>Insertar título</em>.</li>
-      <li><strong>Referencias del documento (1,5)</strong> — tabla de
-      ilustraciones, una referencia cruzada a una tabla y una nota al pie.</li>
+      ajuste Paralelo y alternativa textual; tres tablas con fila de encabezado;
+      todas con su leyenda insertada con <em>Insertar leyenda</em>.</li>
+      <li><strong>Referencias del documento (1,5)</strong> — índice de figuras,
+      una remisión a una tabla y una nota al pie.</li>
       <li><strong>Combinación: conexión y campos (1,5)</strong> — bloque de
-      direcciones <strong>completo</strong> (es decir, con <em>Asignar campos</em>
-      resuelto), línea de saludo y los dos campos sueltos.</li>
+      dirección <strong>completo</strong> (es decir, con la <em>Correspondencia
+      de campos</em> resuelta), saludo personalizado y los dos campos
+      sueltos.</li>
       <li><strong>Combinación: filtro y orden (1,0)</strong> — salen las
       <strong>6</strong> cartas correctas y en el orden pedido.</li>
       <li><strong>Ortografía (0,5)</strong> — las quince faltas corregidas.</li>
       <li><strong>Entrega (0,5)</strong> — los cinco archivos, con los nombres
       exactos.</li>
     </ul>
-
     <div class="tarjeta">
       <p><strong>Consejo de método.</strong> El orden importa, y mucho más que en
       el PC1. Haz <strong>primero la plantilla entera</strong> y no la toques más:
       si dejas los estilos para el final, tendrás que repasar documento por
       documento. Después el dossier, <strong>estructura antes que adornos</strong>
-      (títulos → portada → índice → imágenes y tablas → referencias), y deja la
-      <strong>tabla de contenido para el último paso</strong>, porque cada cosa que
-      añadas la desactualiza. El mailing va aparte y no depende del dossier: si te
-      atascas, empiézalo y vuelve luego.</p>
+      (títulos → portada → sumario → imágenes y tablas → referencias), y deja la
+      <strong>actualización de los índices para el último paso</strong>, porque
+      cada cosa que añadas los desactualiza. El mailing va aparte y no depende del
+      dossier: si te atascas, empiézalo y vuelve luego.</p>
     </div>
 
     <section class="entrega" aria-labelledby="entrega-pc2">
       <h3 id="entrega-pc2">Qué entregas de la PC2</h3>
       <p class="entrega-sub">La plantilla, el dossier y las cartas combinadas, cada uno con su PDF cuando lo lleva.</p>
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_p22.zip</code>. En su raíz:</p>
-      <div class="aula-tabla"><table class="entrega-nombres"><thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Parte</th></tr></thead><tbody><tr><td><code>pc2-plantilla.dotx</code></td><td><code>&lt;usuario&gt;_a01.dotx</code></td><td>A · Plantilla</td></tr><tr><td><code>pc2-dossier.docx</code></td><td><code>&lt;usuario&gt;_a02.docx</code></td><td>B · Dossier</td></tr><tr><td><code>pc2-dossier.pdf</code></td><td><code>&lt;usuario&gt;_a02.pdf</code></td><td>B · Dossier</td></tr><tr><td><code>pc2-cartas-combinadas.docx</code></td><td><code>&lt;usuario&gt;_a03.docx</code></td><td>C · Mailing</td></tr><tr><td><code>pc2-cartas-combinadas.pdf</code></td><td><code>&lt;usuario&gt;_a03.pdf</code></td><td>C · Mailing</td></tr></tbody></table></div>
-      <p class="entrega-ojo"><strong>La plantilla no está en tu carpeta de trabajo.</strong> Word la guarda en <code>Documentos\Plantillas personalizadas de Office</code>: cópiala de ahí antes de renombrarla. Si la mueves, deja de salir en <em>Archivo › Nuevo › Personal</em>.</p>
+      <div class="aula-tabla"><table class="entrega-nombres"><thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Parte</th></tr></thead><tbody><tr><td><code>pc2-plantilla.ott</code></td><td><code>&lt;usuario&gt;_a01.ott</code></td><td>A · Plantilla</td></tr><tr><td><code>pc2-dossier.odt</code></td><td><code>&lt;usuario&gt;_a02.odt</code></td><td>B · Dossier</td></tr><tr><td><code>pc2-dossier.pdf</code></td><td><code>&lt;usuario&gt;_a02.pdf</code></td><td>B · Dossier</td></tr><tr><td><code>pc2-cartas-combinadas.odt</code></td><td><code>&lt;usuario&gt;_a03.odt</code></td><td>C · Mailing</td></tr><tr><td><code>pc2-cartas-combinadas.pdf</code></td><td><code>&lt;usuario&gt;_a03.pdf</code></td><td>C · Mailing</td></tr></tbody></table></div>
+      <p class="entrega-ojo"><strong>La plantilla no está en tu carpeta de trabajo.</strong> Writer la guarda en su carpeta de plantillas: la ruta aparece en <em>Herramientas › Opciones › LibreOffice › Rutas › Plantillas</em>. Cópiala de ahí antes de renombrarla. Si la mueves, deja de salir en <em>Archivo › Nuevo › Plantillas</em>.</p>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li>La plantilla tiene márgenes de 2,5 cm; Normal en Calibri 11, justificado, 1,15 y 6 pt después; Título 1 en Calibri Light 16 azul con salto de página anterior; Título 2 en Calibri Light 13.</li>
-        <li>El encabezado dice «Soporte Integral Jerte · Dossier de servicios» a la derecha en 9 pt, y el pie «Página X de Y» centrado.</li>
-        <li>El dossier está creado desde la plantilla: en <em>Archivo › Información</em> aparece <code>pc2-plantilla</code>.</li>
-        <li>Siete apartados con Título 1, portada, «Índice» en Normal y tabla de contenido actualizada al final.</li>
-        <li>Cinco imágenes de 8 cm, en Cuadrado, con texto alternativo y título «Ilustración N» debajo.</li>
-        <li>Tres tablas de al menos 3 filas, con fila de encabezado y título «Tabla N» encima.</li>
-        <li>Índice de figuras antes de Contacto, una referencia cruzada a una tabla en Tarifas y una nota al pie en el descuento del 15 %.</li>
+        <li>La plantilla tiene márgenes de 2,5 cm; estilo predeterminado en Calibri 11, justificado, 115 % y 6 pt debajo; Título 1 en Calibri Light 16 azul con salto de página antes; Título 2 en Calibri Light 13.</li>
+        <li>La cabecera dice «Soporte Integral Jerte · Dossier de servicios» a la derecha en 9 pt, y el pie «Página X de Y» centrado.</li>
+        <li>El dossier está creado desde la plantilla: en <em>Archivo › Propiedades › General</em> aparece <code>Plantilla: pc2-plantilla</code>.</li>
+        <li>Siete apartados con Título 1, portada, sumario con el título «Índice» y actualizado al final.</li>
+        <li>Cinco imágenes de 8 cm, en Paralelo, con alternativa textual y leyenda «Ilustración N» debajo.</li>
+        <li>Tres tablas de al menos 3 filas, con fila de encabezado y leyenda «Tabla N» encima.</li>
+        <li>Índice de figuras antes de Contacto, una remisión a una tabla en Tarifas y una nota al pie en el descuento del 15 %.</li>
         <li>Las cartas combinadas son <strong>6</strong> y la cuarta es la de Floristería El Almendro.</li>
         <li>Has corregido las quince faltas del material de partida.</li>
       </ul>
@@ -371,12 +425,12 @@
         </figure>
         <figure>
           <div class="hoja">
-            <p class="pie" style="text-align:left">Tabla 2. Tarifas de mantenimiento</p>
+            <p class="pie" style="text-align:left">Tabla 2: Tarifas de mantenimiento</p>
             <table><tr><th>Plan</th><th>Visitas</th><th>Precio</th></tr><tr><td>Básico</td><td>2 al año</td><td>120 €</td></tr><tr><td>Empresa</td><td>4 al año</td><td>220 €</td></tr></table>
             <p style="margin-top:.4rem">…las tarifas de la <span class="campo">Tabla 2</span> incluyen un 15 % de descuento<sup>1</sup>.</p>
             <p style="font-size:.78em;border-top:1px solid #999;margin-top:.4rem;padding-top:.2rem"><sup>1</sup> Solo para contratos de un año o más.</p>
           </div>
-          <figcaption>tabla con su título encima, referencia cruzada y nota al pie.</figcaption>
+          <figcaption>tabla con su leyenda encima, remisión y nota al pie.</figcaption>
         </figure>
         <figure class="entrega-ancho">
           <div class="hoja">
@@ -389,9 +443,9 @@
               <tr><td>5</td><td>Sra. Rocío Núñez Pardo</td><td>Clínica Dental Ambroz</td><td>Hervás</td></tr>
               <tr><td>6</td><td>Sr. Emilio Núñez Vega</td><td>Bodegas Alagón</td><td>Montehermoso</td></tr>
             </table>
-            <p style="margin-top:.4rem"><b>Asignar campos:</b> Dirección 1 → Calle · Ciudad → Localidad · Estado o provincia → Provincia · Código postal → CP · Nombre de la compañía → Razon · Tratamiento de cortesía → Trato.</p>
+            <p style="margin-top:.4rem"><b>Correspondencia de campos:</b> Título → Trato · Nombre(s) → Nombre · Apellido(s) → Apellidos · Compañía → Razon · Dirección, renglón 1 → Calle · Ciudad → Localidad · Estado o provincia → Provincia · Código postal → CP.</p>
           </div>
-          <figcaption>las 6 cartas en su orden (TipoCliente = Empresa, con correo; por Apellidos y luego Nombre). Las dos Núñez Pardo se ordenan por el nombre: Ana antes que Rocío.</figcaption>
+          <figcaption>las 6 cartas en su orden (TipoCliente = Empresa, con correo; ordenadas en Calc por Apellidos y luego Nombre). Las dos Núñez Pardo se ordenan por el nombre: Ana antes que Rocío.</figcaption>
         </figure>
       </div>
     </section>
@@ -410,8 +464,9 @@
     que dejes preparada una <strong>plantilla de manuales con macros</strong>, para
     que el próximo manual de la empresa se haga en la mitad de tiempo.</p>
     <p>Como en los otros puntos de control, no hay pasos guiados: hay un pliego de
-    especificaciones. Todo lo que se pide está en los apuntes del
-    <a href="ut02-7.html">subtema 2.7</a> y en los anteriores.</p>
+    especificaciones. Las ideas están en los apuntes del
+    <a href="ut02-7.html">subtema 2.7</a> y en los anteriores; las rutas de
+    Writer, en cada especificación.</p>
 
     <div class="tarjeta">
       <p><strong>Elige tres procedimientos</strong> de esta lista. Tienen que poder
@@ -430,69 +485,100 @@
       </ol>
     </div>
 
+    <div class="aviso">
+      <strong>Antes de empezar, activa dos opciones</strong> en
+      <code>Herramientas &gt; Opciones &gt; LibreOffice</code>:
+      <em>Avanzado &gt; Activar grabación de macros (limitada)</em>, para que
+      aparezca <code>Herramientas &gt; Macros &gt; Grabar macro</code>, y
+      <em>Seguridad &gt; Seguridad de macros… &gt; Media</em>, para que Writer te
+      pregunte antes de ejecutar las macros de tus documentos en vez de
+      bloquearlas.
+    </div>
+
     <h3>Especificaciones a aplicar</h3>
     <p>Se comprueban una a una: se aplicaron o no se aplicaron.</p>
 
     <p><strong>Parte A · La plantilla de manuales</strong></p>
     <ul>
       <li>Documento nuevo en blanco. A4 vertical, márgenes <strong>2,5 cm</strong>.</li>
-      <li><strong>Normal</strong>: Calibri 11, interlineado 1,15, espaciado posterior
-      6 pt.</li>
-      <li><strong>Título 1</strong>: 16 pt, en color, con <strong>Salto de página
-      anterior</strong>. <strong>Título 2</strong>: 13 pt. Los dos numerados con una
-      <strong>lista multinivel</strong> vinculada a los estilos (1, 1.1, 1.2…).</li>
-      <li>Tres <strong>estilos nuevos</strong>:
+      <li><strong>Estilo de párrafo predeterminado</strong>: Calibri 11,
+      interlineado proporcional 115 %, espaciado bajo el párrafo 6 pt.</li>
+      <li><strong>Título 1</strong>: 16 pt, en color, con salto de página antes
+      (<em>Flujo del texto &gt; Saltos</em>). <strong>Título 2</strong>: 13 pt. Los
+      dos numerados (1, 1.1, 1.2…) con
+      <code>Herramientas &gt; Numeración de títulos…</code>: nivel 1 con Título 1
+      y número <em>1, 2, 3…</em>; nivel 2 con Título 2, número <em>1, 2, 3…</em> y
+      <em>Mostrar subniveles: 2</em>.</li>
+      <li>Tres <strong>estilos de párrafo nuevos</strong> (panel <em>Estilos</em>,
+      clic derecho &gt; <em>Nuevo…</em>; en <em>Organizador</em>,
+      <em>Heredar de: Estilo de párrafo predeterminado</em>):
         <ul>
-          <li><strong>Paso</strong>: basado en Normal, con <strong>numeración
-          automática</strong> (1., 2., 3.).</li>
-          <li><strong>Aviso</strong>: basado en Normal, sombreado
-          <code>RGB(255, 242, 204)</code>, borde izquierdo naranja de 3 pt y sangría
-          izquierda de 0,5 cm.</li>
-          <li><strong>Captura</strong>: centrado y con <strong>Conservar con el
-          siguiente</strong> activado, para que una imagen no se separe nunca de su
-          título.</li>
+          <li><strong>Paso</strong>, con <strong>numeración automática</strong>
+          1., 2., 3.: pestaña <em>Esquema y lista</em>, <em>Estilo de lista:
+          Numeración 123</em>.</li>
+          <li><strong>Aviso</strong>: fondo
+          <code>RGB(255, 242, 204)</code> (pestaña <em>Área</em>, botón
+          <em>Color</em>), borde izquierdo naranja de 3 pt (<em>Bordes</em>) y
+          sangría antes del texto de 0,5 cm.</li>
+          <li><strong>Captura</strong>: centrado y con <strong>Mantener junto al
+          párrafo siguiente</strong> (<em>Flujo del texto</em>), para que una imagen
+          no se separe nunca de su leyenda.</li>
         </ul>
       </li>
-      <li><strong>Encabezado</strong>: <code>Soporte Integral Jerte · Manual de
+      <li><strong>Cabecera</strong>: <code>Soporte Integral Jerte · Manual de
       usuario</code>, a la derecha, 9 pt. <strong>Pie</strong>: Página X de Y,
       centrado.</li>
       <li><strong>Contenido fijo</strong> en la plantilla: una portada (título,
       destinatarios, autor y fecha), una tabla <strong>Control de versiones</strong>
-      con las columnas Versión · Fecha · Autor · Cambios, y una página con la palabra
-      <code>Índice</code> en Normal.</li>
-      <li><strong>Tres macros</strong>, guardadas <strong>en la plantilla</strong>, no
-      en Normal.dotm:
+      con las columnas Versión · Fecha · Autor · Cambios, y una página para el
+      sumario.</li>
+      <li>Guárdala con <code>Archivo &gt; Plantillas &gt; Guardar como
+      plantilla…</code>, nombre <code>pc3-plantilla</code>, categoría <em>Mis
+      plantillas</em>. Cierra el documento y ábrela para seguir con
+      <code>Archivo &gt; Plantillas &gt; Editar plantilla…</code>: las macros y
+      los botones tienen que ir <strong>dentro de la plantilla</strong>.</li>
+      <li><strong>Tres macros</strong>, grabadas con
+      <code>Herramientas &gt; Macros &gt; Grabar macro</code>. Al pulsar
+      <em>Finalizar grabación</em>, guárdala en la plantilla: en la lista, abre
+      <em>pc3-plantilla</em> &gt; <em>Standard</em>, pulsa <em>Módulo nuevo</em>
+      (la primera vez), escribe el nombre de la macro y <em>Guardar</em>.
+      <strong>No</strong> la guardes en <em>Mis macros</em>, que solo existe en tu
+      ordenador.
         <ul>
-          <li><code>InsertarAviso</code>: aplica el estilo Aviso y escribe
-          «Importante: » en negrita.</li>
-          <li><code>FormatoCaptura</code>: con una imagen seleccionada, le aplica el
-          estilo Captura, le pone un borde gris de 0,75 pt e inserta debajo un título
-          con el rótulo <strong>Figura</strong>.</li>
-          <li><code>ActualizarCampos</code>: selecciona todo el documento, actualiza
-          los campos (<kbd>F9</kbd>; si pregunta por la tabla de contenido,
-          <em>Actualizar toda la tabla</em>) y vuelve al principio.</li>
+          <li><code>InsertarAviso</code>: aplica el estilo Aviso (desde el panel
+          <em>Estilos</em>), activa la negrita, escribe «Importante: » y quita la
+          negrita.</li>
+          <li><code>FormatoCaptura</code>: con el cursor en el párrafo de una
+          imagen anclada <em>Como carácter</em>, le aplica el estilo Captura y
+          pasa al párrafo siguiente. La leyenda la pones tú después con
+          <em>Insertar leyenda</em>, categoría <strong>Figura</strong>.</li>
+          <li><code>ActualizarCampos</code>: ejecuta
+          <code>Herramientas &gt; Actualizar &gt; Actualizar todo</code> y vuelve al
+          principio del documento con <kbd>Ctrl</kbd>+<kbd>Inicio</kbd>.</li>
         </ul>
       </li>
-      <li>Cada macro con un <strong>botón</strong> en la barra de herramientas de
-      acceso rápido guardada <strong>para la plantilla</strong> (en el desplegable
-      <em>Personalizar barra de herramientas de acceso rápido</em> elige tu
-      <code>.dotm</code>, no <em>Para todos los documentos</em>) y con un
-      <strong>atajo de teclado</strong> que esté <em>[sin asignar]</em>.</li>
-      <li>En el editor VBA, añade al principio de cada macro una línea de comentario
-      con tu nombre y la fecha.</li>
-      <li>Guárdala como <strong>Plantilla de Word habilitada para macros
-      (*.dotm)</strong> con el nombre <code>pc3-plantilla.dotm</code>, en la carpeta
-      que te propone Word.</li>
+      <li>Cada macro con un <strong>botón</strong> en una barra de herramientas
+      guardada <strong>en la plantilla</strong>:
+      <code>Herramientas &gt; Personalizar…</code>, pestaña <em>Barras de
+      herramientas</em>; en <em>Alcance</em> elige <em>pc3-plantilla</em> (no
+      <em>LibreOffice Writer</em>), en <em>Objetivo</em> la barra
+      <em>Estándar</em>, busca tu macro en la categoría <em>Macros</em> y pásala a
+      la barra con la flecha.</li>
+      <li>En el editor (<code>Herramientas &gt; Macros &gt; Editar
+      macros…</code>), añade debajo de la primera línea de cada macro una línea de
+      comentario, empezada por <code>REM</code> o por un apóstrofo, con tu nombre y
+      la fecha. Guarda la plantilla.</li>
     </ul>
 
     <p><strong>Parte B · El manual</strong></p>
     <ul>
       <li>Créalo <strong>desde tu plantilla</strong> (<code>Archivo &gt; Nuevo &gt;
-      PERSONAL</code>) y guárdalo como <code>pc3-manual.docx</code>. Las macros
-      siguen funcionando porque viven en la plantilla.</li>
+      Plantillas</code>) y guárdalo como <code>pc3-manual.odt</code>. Writer copia
+      las macros y los botones de la plantilla en el documento nuevo; al abrirlo te
+      preguntará si quieres activar las macros: <em>Activar macros</em>.</li>
       <li>Rellena la portada y la primera fila del control de versiones:
       <strong>0.1 · borrador</strong>.</li>
-      <li>Tabla de contenido automática en la página del índice.</li>
+      <li>Sumario automático en su página.</li>
       <li>Apartados con Título 1:
         <ol>
           <li><strong>Introducción</strong>: para qué sirve el manual, para quién es y
@@ -502,8 +588,8 @@
           Qué hacer, con al menos <strong>cinco filas</strong>.</li>
           <li><strong>Glosario</strong>: al menos <strong>seis términos</strong>.</li>
           <li><strong>Anexo: macros de la plantilla</strong>: tabla con el nombre de
-          cada macro, qué hace y cómo se ejecuta (botón y atajo), y una captura del
-          editor VBA con una de ellas.</li>
+          cada macro, qué hace y cómo se ejecuta (su botón), y una captura del
+          editor de macros con una de ellas.</li>
         </ol>
       </li>
       <li>Cada procedimiento:
@@ -512,17 +598,18 @@
           en el <a href="ut02-7.html#apartado-8-como-se-escribe-un-paso">apartado 8
           del 2.7</a>: una acción por paso, el verbo al principio y los botones en
           negrita. La numeración vuelve a 1 en cada procedimiento
-          (<em>clic derecho &gt; Reiniciar en 1</em>).</li>
-          <li>Al menos <strong>tres capturas</strong> recortadas, formateadas con
-          <code>FormatoCaptura</code>, con texto alternativo.</li>
+          (<code>Formato &gt; Listas &gt; Reiniciar numeración</code>).</li>
+          <li>Al menos <strong>tres capturas</strong> recortadas, ancladas
+          <em>Como carácter</em>, formateadas con <code>FormatoCaptura</code>, con
+          alternativa textual y su leyenda «Figura N».</li>
           <li>Al menos <strong>un aviso</strong> insertado con
           <code>InsertarAviso</code>.</li>
-          <li>Al menos <strong>una referencia cruzada</strong> a una de sus figuras
+          <li>Al menos <strong>una remisión</strong> a una de sus figuras
           («como se ve en la Figura 4»).</li>
         </ul>
       </li>
-      <li>Antes del anexo, <code>Índice de figuras</code> en Normal y debajo una
-      <strong>tabla de ilustraciones</strong>.</li>
+      <li>Antes del anexo, un <strong>índice de figuras</strong> de la categoría
+      <em>Figura</em>, con el título <code>Índice de figuras</code>.</li>
       <li>Extensión orientativa: <strong>10 a 16 páginas</strong>.</li>
     </ul>
 
@@ -531,99 +618,108 @@
       <li>Añade al control de versiones la fila <strong>1.0 · versión final</strong>
       con la fecha de entrega.</li>
       <li>Ejecuta <code>ActualizarCampos</code> como último paso de edición.</li>
-      <li>Pasa la ortografía y después <code>Archivo &gt; Información &gt;
-      Comprobar si hay problemas &gt; Inspeccionar documento</code>: no puede quedar
-      ningún comentario ni ninguna marca de revisión.</li>
+      <li>Pasa la ortografía y deja el documento limpio: en
+      <code>Editar &gt; Control de cambios &gt; Gestionar…</code> no puede quedar
+      ningún cambio y <code>Editar &gt; Comentario &gt; Eliminar todos los
+      comentarios</code> no debe tener nada que borrar.</li>
       <li>Exporta a <code>pc3-manual.pdf</code> con <strong>marcadores</strong>
-      (<code>Opciones &gt; Crear marcadores usando: Títulos</code>).</li>
+      (<code>Exportar a PDF…</code>, pestaña <em>General</em>, <em>Exportar
+      esquemas</em>).</li>
       <li>Entrega en la tarea <strong>PC3</strong> de Moodle
       <strong>tres archivos</strong> comprimidos en
-      <code>&lt;usuario&gt;_p24.zip</code>: <code>pc3-plantilla.dotm</code>,
-      <code>pc3-manual.docx</code> y <code>pc3-manual.pdf</code>, con los nombres del recuadro <em>Entrega</em>.</li>
+      <code>&lt;usuario&gt;_p24.zip</code>: <code>pc3-plantilla.ott</code>,
+      <code>pc3-manual.odt</code> y <code>pc3-manual.pdf</code>, con los nombres del recuadro <em>Entrega</em>.</li>
     </ul>
 
     <div class="aviso">
       <strong>Comprobación que puedes hacer tú mismo.</strong> Copia tu
-      <code>.dotm</code> a otro ordenador del aula, guárdala en su carpeta de
-      plantillas y crea un documento desde ella. Si aparecen los tres botones y las
-      macros funcionan, están en la plantilla. Si solo funcionan en tu ordenador, las
-      grabaste en Normal.dotm y no se entregan con el trabajo.
+      <code>.ott</code> a otro ordenador del aula, haz doble clic en ella y mira el
+      documento nuevo que se abre. Si aparecen los tres botones y las macros
+      funcionan, están en la plantilla. Si solo funcionan en tu ordenador, las
+      guardaste en <em>Mis macros</em> y no se entregan con el trabajo.
     </div>
     <div class="aviso">
-      <strong>Si te llevas el trabajo a casa.</strong> Al descargar tu propia
-      plantilla de Moodle o del correo, Word bloqueará las macros con la barra roja
-      de <em>Riesgo de seguridad</em>. Como sabes de dónde sale el archivo,
-      desbloquéalo en <em>Propiedades &gt; Desbloquear</em> (apartado 6 del 2.7). Y
-      las macros de Word no funcionan en LibreOffice: esa parte, hazla en el aula.
+      <strong>Si te llevas el trabajo a casa.</strong> Necesitas LibreOffice, que
+      es libre y gratuito, con las mismas dos opciones activadas. Al abrir tu
+      plantilla, Writer te avisará de que tiene macros: como sabes de dónde sale el
+      archivo, pulsa <em>Activar macros</em>.
     </div>
 
     <h3>Cómo se evalúa (rúbrica, 10 puntos)</h3>
     <p>Cada apartado se comprueba sobre lo que se pide: completo, con fallos
     puntuales (la mitad) o no conseguido.</p>
     <ul>
-      <li><strong>Plantilla (1,5)</strong> — estilos Normal, Título 1 y 2 con
-      numeración, Paso, Aviso y Captura con los valores pedidos; encabezado, pie y
-      contenido fijo; guardada como <code>.dotm</code>.</li>
+      <li><strong>Plantilla (1,5)</strong> — estilo predeterminado, Título 1 y 2
+      con numeración, Paso, Aviso y Captura con los valores pedidos; cabecera, pie y
+      contenido fijo; guardada como plantilla <code>.ott</code>.</li>
       <li><strong>Macros (2,5) · criterio e</strong> — las tres funcionan y están
-      <strong>en la plantilla</strong> (1,5); botones para la plantilla y atajos
-      libres (0,5); comentario en el código y anexo de macros (0,5).</li>
+      <strong>en la plantilla</strong> (1,5); botones guardados en la plantilla
+      (0,5); comentario en el código y anexo de macros (0,5).</li>
       <li><strong>Estructura del manual (1,5)</strong> — todas las partes; control
-      de versiones con 0.1 y 1.0; tabla de contenido y tabla de ilustraciones
-      actualizadas.</li>
+      de versiones con 0.1 y 1.0; sumario e índice de figuras actualizados.</li>
       <li><strong>Procedimientos (3)</strong> — redacción de los pasos (1,5);
-      capturas con su título, texto alternativo y referencias cruzadas (1); avisos
+      capturas con su leyenda, alternativa textual y remisiones (1); avisos
       (0,5).</li>
       <li><strong>Solución de problemas y glosario (1)</strong> — cinco filas de
       problemas reales y seis términos bien definidos.</li>
-      <li><strong>Entrega (0,5)</strong> — documento inspeccionado, PDF con
-      marcadores, los tres archivos con sus nombres.</li>
+      <li><strong>Entrega (0,5)</strong> — documento sin cambios ni comentarios
+      pendientes, PDF con marcadores, los tres archivos con sus nombres.</li>
     </ul>
     <p class="pie-fig"><em>Los apartados de macros cuentan para el criterio
     <strong>e</strong>; el resto, para el criterio <strong>f</strong>.</em></p>
 
     <div class="tarjeta">
       <p><strong>Consejo de método.</strong> Plantilla y macros primero, y
-      <strong>pruébalas</strong> en un documento de prueba antes de empezar el
-      manual: grabar una macro con un estilo que todavía no existe es la forma más
-      rápida de perder una tarde. Después escribe los pasos de los tres
+      <strong>pruébalas</strong> en un documento creado desde la plantilla antes de
+      empezar el manual: grabar una macro con un estilo que todavía no existe es la
+      forma más rápida de perder una tarde. Después escribe los pasos de los tres
       procedimientos <strong>sin capturas</strong>, haciéndolos a la vez en el
       ordenador; las capturas, al final, cuando el texto ya no cambie. Deja la última
-      sesión para repasar, actualizar los campos, inspeccionar y exportar.</p>
+      sesión para repasar, actualizar los campos, limpiar y exportar.</p>
     </div>
 
     <section class="entrega" aria-labelledby="entrega-pc3">
       <h3 id="entrega-pc3">Qué entregas de la PC3</h3>
-      <p class="entrega-sub">La plantilla con las tres macros y el manual, en Word y en PDF.</p>
+      <p class="entrega-sub">La plantilla con las tres macros y el manual, en Writer y en PDF.</p>
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_p24.zip</code>. En su raíz:</p>
-      <div class="aula-tabla"><table class="entrega-nombres"><thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Parte</th></tr></thead><tbody><tr><td><code>pc3-plantilla.dotm</code></td><td><code>&lt;usuario&gt;_a01.dotm</code></td><td>A · Plantilla</td></tr><tr><td><code>pc3-manual.docx</code></td><td><code>&lt;usuario&gt;_a02.docx</code></td><td>B · Manual</td></tr><tr><td><code>pc3-manual.pdf</code></td><td><code>&lt;usuario&gt;_a02.pdf</code></td><td>C · Cierre</td></tr></tbody></table></div>
-      <p class="entrega-ojo"><strong>Copia la plantilla desde la carpeta de plantillas personales.</strong> Las macros viven en ella: sin el <code>.dotm</code> no se pueden corregir.</p>
+      <div class="aula-tabla"><table class="entrega-nombres"><thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Parte</th></tr></thead><tbody><tr><td><code>pc3-plantilla.ott</code></td><td><code>&lt;usuario&gt;_a01.ott</code></td><td>A · Plantilla</td></tr><tr><td><code>pc3-manual.odt</code></td><td><code>&lt;usuario&gt;_a02.odt</code></td><td>B · Manual</td></tr><tr><td><code>pc3-manual.pdf</code></td><td><code>&lt;usuario&gt;_a02.pdf</code></td><td>C · Cierre</td></tr></tbody></table></div>
+      <p class="entrega-ojo"><strong>Copia la plantilla desde la carpeta de plantillas de LibreOffice</strong> (<em>Herramientas › Opciones › LibreOffice › Rutas › Plantillas</em>). Las macros viven en ella: sin el <code>.ott</code> no se pueden corregir.</p>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li>Con <kbd>Alt</kbd>+<kbd>F11</kbd>, las macros <code>InsertarAviso</code>, <code>FormatoCaptura</code> y <code>ActualizarCampos</code> están en el proyecto de <code>pc3-plantilla</code>, no en Normal, y cada una empieza con un comentario con tu nombre y la fecha.</li>
+        <li>En <em>Herramientas › Macros › Editar macros…</em>, las macros <code>InsertarAviso</code>, <code>FormatoCaptura</code> y <code>ActualizarCampos</code> están en <code>pc3-plantilla › Standard</code>, no en <em>Mis macros</em>, y cada una tiene un comentario con tu nombre y la fecha.</li>
         <li>Los tres botones aparecen al crear un documento desde la plantilla en otro ordenador del aula.</li>
         <li>Título 1 y Título 2 se numeran solos (1, 1.1…). Existen los estilos Paso, Aviso y Captura con los valores pedidos.</li>
-        <li>El manual tiene portada, control de versiones con las filas 0.1 y 1.0, tabla de contenido, introducción, tres procedimientos, solución de problemas (5 filas), glosario (6 términos), índice de figuras y anexo de macros.</li>
-        <li>Cada procedimiento tiene de 6 a 12 pasos que empiezan en 1, al menos tres capturas con «Figura N», un aviso y una referencia cruzada.</li>
-        <li>Inspeccionar documento no encuentra comentarios ni revisiones, y el PDF tiene marcadores.</li>
+        <li>El manual tiene portada, control de versiones con las filas 0.1 y 1.0, sumario, introducción, tres procedimientos, solución de problemas (5 filas), glosario (6 términos), índice de figuras y anexo de macros.</li>
+        <li>Cada procedimiento tiene de 6 a 12 pasos que empiezan en 1, al menos tres capturas con «Figura N», un aviso y una remisión.</li>
+        <li>No quedan cambios ni comentarios, y el PDF tiene marcadores.</li>
       </ul>
       <h4>Cómo debe quedar</h4>
       <div class="entrega-ejemplos">
         <figure class="entrega-ancho">
-<pre class="codigo-vba"><span class="kw">Sub</span> InsertarAviso()
-<span class="cm">' Lucía Martín Sánchez · 20/11/2026</span>
-    Selection.Style = ActiveDocument.Styles(<span class="tx">"Aviso"</span>)
-    Selection.Font.Bold = <span class="kw">True</span>
-    Selection.TypeText Text:=<span class="tx">"Importante: "</span>
-    Selection.Font.Bold = <span class="kw">False</span>
-<span class="kw">End Sub</span>
+<pre class="codigo-vba"><span class="kw">sub</span> InsertarAviso
+<span class="cm">REM Lucía Martín Sánchez · 20/11/2026</span>
+<span class="kw">dim</span> document   <span class="kw">as object</span>
+<span class="kw">dim</span> dispatcher <span class="kw">as object</span>
+document   = ThisComponent.CurrentController.Frame
+dispatcher = createUnoService(<span class="tx">"com.sun.star.frame.DispatchHelper"</span>)
 
-<span class="kw">Sub</span> ActualizarCampos()
-<span class="cm">' Lucía Martín Sánchez · 20/11/2026</span>
-    Selection.WholeStory
-    Selection.Fields.Update
-    Selection.HomeKey Unit:=wdStory
-<span class="kw">End Sub</span></pre>
-          <figcaption>dos de las macros tal como quedan grabadas, con la línea de comentario añadida. Tu código puede tener más líneas: lo que cuenta es que hagan lo pedido y estén en la plantilla.</figcaption>
+<span class="kw">dim</span> args1(1) <span class="kw">as new</span> com.sun.star.beans.PropertyValue
+args1(0).Name = <span class="tx">"Template"</span>
+args1(0).Value = <span class="tx">"Aviso"</span>
+args1(1).Name = <span class="tx">"Family"</span>
+args1(1).Value = 2
+dispatcher.executeDispatch(document, <span class="tx">".uno:StyleApply"</span>, <span class="tx">""</span>, 0, args1())
+
+dispatcher.executeDispatch(document, <span class="tx">".uno:Bold"</span>, <span class="tx">""</span>, 0, Array())
+
+<span class="kw">dim</span> args3(0) <span class="kw">as new</span> com.sun.star.beans.PropertyValue
+args3(0).Name = <span class="tx">"Text"</span>
+args3(0).Value = <span class="tx">"Importante: "</span>
+dispatcher.executeDispatch(document, <span class="tx">".uno:InsertText"</span>, <span class="tx">""</span>, 0, args3())
+
+dispatcher.executeDispatch(document, <span class="tx">".uno:Bold"</span>, <span class="tx">""</span>, 0, Array())
+<span class="kw">end sub</span></pre>
+          <figcaption>la macro InsertarAviso tal como la graba Writer, con la línea de comentario añadida. Cada orden que diste al grabar es un <code>executeDispatch</code>. Tu código puede tener más líneas: lo que cuenta es que haga lo pedido y esté en la plantilla.</figcaption>
         </figure>
         <figure>
           <div class="hoja">
@@ -633,7 +729,7 @@
             <div class="imagen" style="margin:.4rem auto 0;width:70%;border:1px solid #999"></div>
             <p class="pie">Figura 3: Lista de redes disponibles</p>
           </div>
-          <figcaption>un procedimiento: pasos con el estilo Paso, aviso con InsertarAviso y captura con FormatoCaptura.</figcaption>
+          <figcaption>un procedimiento: pasos con el estilo Paso, aviso con InsertarAviso y captura con FormatoCaptura y su leyenda.</figcaption>
         </figure>
         <figure>
           <div class="hoja">
@@ -654,7 +750,7 @@
     <ul>
       <li><a href="ut02-practicas-taller.html"><strong>Taller de maquetación</strong></a>
       — cinco prácticas cortas (tabulaciones, tabla con celdas combinadas, portada con
-      formas, gráfico de anillo y combinación con reglas). Cuentan como trabajo
+      formas, gráfico de anillo y combinación con texto condicional). Cuentan como trabajo
       diario.</li>
       <li><a href="ut02-practicas-carta.html"><strong>Caso práctico: la carta de un
       restaurante</strong></a> — cuatro sesiones, evaluable con rúbrica (criterio

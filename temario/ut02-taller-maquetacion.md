@@ -12,6 +12,10 @@ actualizado: 2026-10-15
 
 # Taller de maquetación y caso práctico de la carta
 
+> **Desde el 14/12/2026 se hace con LibreOffice Writer** (`.odt`/`.ott`). Las rutas
+> de menú de Writer están en la página web; este guion conserva la versión
+> original para Word.
+
 Páginas del alumnado:
 
 - `web/temas/ut02-practicas-taller.html`: T1 a T5.
