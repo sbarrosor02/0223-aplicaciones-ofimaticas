@@ -48,6 +48,13 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   con un hilo conductor único (construir el propio currículum vitae), son el
   **trabajo diario** del RA2 junto con el taller T1–T5. Las prácticas P2.x.y de
   cada subtema se retiraron el 29/10/2026 sin llegar a hacerse.
+- **Prácticas del Tema 2 en LibreOffice Writer** (desde el 14/12/2026, al
+  acabarse las licencias de Office): PC1–PC3, el taller T1–T5 y la carta se hacen
+  y se entregan en Writer (`.odt` y `.ott`; macros en LibreOffice Basic). Las rutas
+  de menú son las de LibreOffice 24.2 en español con la interfaz de menús. El
+  material `.docx` sigue siendo la fuente; sus copias `.odt` se generan con
+  `scripts/convertir_material_writer.py`. La teoría (bloques 2.0–2.7) sigue
+  explicando Word.
 - Taller de maquetación (T1–T5, trabajo diario) y caso práctico de la carta
   de un restaurante, con entrega en Moodle. Guía en
   `temario/ut02-taller-maquetacion.md`.

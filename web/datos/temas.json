@@ -165,7 +165,7 @@
           "titulo": "Prácticas de control (puntos de control integradores)",
           "url": "temas/ut02-practicas.html",
           "evaluable": true,
-          "nota": "PC1 publicada (integra 2.0-2.3, material pc1-material-partida.docx) y PC2 publicada (integra 2.0-2.5, materiales pc2-material-partida.docx y pc2-clientes.xlsx); ambas con rúbrica de 10. PC3 publicada (proyecto final: manual de usuario con plantilla .dotm y tres macros, CE e y f, entrega en Moodle)"
+          "nota": "desde el 14/12/2026 se hacen con LibreOffice Writer (.odt/.ott). PC1 publicada (integra 2.0-2.3, material pc1-material-partida.odt) y PC2 publicada (integra 2.0-2.5, materiales pc2-material-partida.odt y pc2-clientes.xlsx); ambas con rúbrica de 10. PC3 publicada (proyecto final: manual de usuario con plantilla .ott y tres macros en LibreOffice Basic, CE e y f, entrega en Moodle)"
         },
         {
           "titulo": "Mapa de la cinta de Word (referencia)",
@@ -187,13 +187,13 @@
           "titulo": "Taller de maquetación (T1-T5)",
           "url": "temas/ut02-practicas-taller.html",
           "evaluable": true,
-          "nota": "trabajo diario; tabulaciones y plantilla (b), tabla combinada, portada con formas y gráfico de anillo (c), combinación con reglas (d); entrega en Moodle; descargas t1-pedidos.docx y t5-invitados.xlsx; materiales de scripts/generar_taller_maquetacion.py"
+          "nota": "trabajo diario, con LibreOffice Writer desde el 14/12/2026; tabulaciones y plantilla (b), tabla combinada, portada con formas y Fontwork y gráfico de anillo (c), combinación con texto condicional (d); entrega en Moodle; descargas t1-pedidos.odt y t5-invitados.xlsx; materiales de scripts/generar_taller_maquetacion.py y scripts/convertir_material_writer.py"
         },
         {
           "titulo": "Caso práctico: la carta de un restaurante",
           "url": "temas/ut02-practicas-carta.html",
           "evaluable": true,
-          "nota": "caso práctico del CE c, 4 sesiones, rúbrica de 10; restaurante inventado La Cereza Brava; descarga carta-contenido.docx; entrega .docx + .pdf en Moodle"
+          "nota": "caso práctico del CE c, 4 sesiones, rúbrica de 10; restaurante inventado La Cereza Brava; con LibreOffice Writer desde el 14/12/2026; descarga carta-contenido.odt; entrega .odt + .pdf en Moodle"
         },
         {
           "titulo": "Examen de repaso con pistas y autocorrector",

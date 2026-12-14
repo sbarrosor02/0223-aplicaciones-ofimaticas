@@ -11,6 +11,10 @@ evaluable: true
 
 # PC1 — Práctica de control 1
 
+> **Desde el 14/12/2026 se hace con LibreOffice Writer** (`.odt`/`.ott`). Las rutas
+> de menú de Writer están en la página web; este guion conserva la versión
+> original para Word.
+
 > Publicada en `web/temas/ut02-practicas.html`. Es una práctica **integradora y
 > evaluable** (punto de control) que se hace tras el subtema 2.3, sin guía paso a
 > paso. Material de partida descargable: `web/descargas/pc1-material-partida.docx`.

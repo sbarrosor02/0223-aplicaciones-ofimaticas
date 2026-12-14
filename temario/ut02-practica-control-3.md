@@ -14,6 +14,10 @@ actualizado: 2026-10-15
 
 # PC3 · Manual de usuario con macros (proyecto final)
 
+> **Desde el 14/12/2026 se hace con LibreOffice Writer** (`.odt`/`.ott`). Las rutas
+> de menú de Writer están en la página web; este guion conserva la versión
+> original para Word.
+
 Tercer punto de control y cierre del Tema 2. Enunciado en
 `web/temas/ut02-practicas.html#apartado-pc3-proyecto-final-manual-de-usuario-con-macros`.
 
