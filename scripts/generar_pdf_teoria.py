@@ -47,6 +47,8 @@ body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 # Las actividades interactivas no sirven en papel: se deja su título y explicación
 # y se sustituye el resto por un aviso para hacerlas en la web.
 JS_PDF = """
+// Tema 2 (0223): en papel van las dos versiones, Word y Writer, cada una con su etiqueta.
+document.documentElement.dataset.programa = 'ambos';
 document.querySelectorAll('details').forEach(d => d.open = true);
 document.querySelectorAll('.interactivo').forEach(caja => {
   if (!caja.querySelector('input, select, textarea, button, [draggable]')) return;

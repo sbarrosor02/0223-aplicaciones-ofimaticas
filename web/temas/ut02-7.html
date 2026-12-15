@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -68,11 +70,12 @@
 
   <section>
     <h2 id="apartado-1-que-es-una-macro">1. Qué es una macro</h2>
-    <p>Una <strong>macro</strong> es una secuencia de acciones que Word
+    <p>Una <strong>macro</strong> es una secuencia de acciones que el procesador
     <strong>graba</strong> mientras las haces y luego
     <strong>repite</strong> cuando se lo pides, con un botón o un atajo de
-    teclado. Por dentro, Word la guarda como un pequeño programa escrito en
-    <strong>VBA</strong> (Visual Basic para Aplicaciones).</p>
+    teclado. Por dentro, <span class="v-word">Word la guarda como un pequeño programa escrito en
+    <strong>VBA</strong> (Visual Basic para Aplicaciones)</span><span class="v-writer">Writer la guarda como un pequeño programa escrito en
+    <strong>LibreOffice Basic</strong></span>.</p>
 
     <h3>Cuándo merece la pena</h3>
     <p>La regla práctica: <strong>si haces lo mismo más de tres veces, grábalo</strong>.
@@ -89,8 +92,9 @@
     <h3>Cuándo no</h3>
     <ul>
       <li>Si ya existe una herramienta que lo hace: para dar formato a títulos está el
-      <strong>estilo</strong>; para un texto que se repite siempre igual, el <strong>Autotexto</strong>
-      (<code>Insertar &gt; Elementos rápidos</code>), que también se guarda en las plantillas (2.4).</li>
+      <strong>estilo</strong>; para un texto que se repite siempre igual, <span class="v-word">el <strong>Autotexto</strong>
+      (<code>Insertar &gt; Elementos rápidos</code>), que también se guarda en las plantillas (2.4)</span><span class="v-writer">el <strong>texto
+      automático</strong> (<code>Herramientas &gt; Texto automático…</code>, <code>Ctrl+F3</code>)</span>.</li>
       <li>Si lo vas a hacer una sola vez: grabar, probar y corregir la macro lleva
       más tiempo que hacerlo a mano.</li>
     </ul>
@@ -106,6 +110,7 @@
 
   <section>
     <h2 id="apartado-2-antes-de-grabar-donde-se-guarda-la-macro">2. Antes de grabar: dónde se guarda la macro</h2>
+    <div class="v-word">
     <p>Al grabar, Word te pregunta dónde guardarla. La decisión importa más que
     la propia macro:</p>
     <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t27">
@@ -133,10 +138,41 @@
       está en <code>Vista &gt; Macros</code>, pero el editor de código solo está en
       Programador.
     </div>
+    </div>
+    <div class="v-writer">
+    <p>Al terminar de grabar, Writer te pregunta dónde guardarla. La decisión importa más que
+    la propia macro:</p>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t27">
+      <thead><tr><th>Dónde</th><th>Disponible en</th><th>Cuándo usarlo</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Mis macros</strong></td><td>Cualquier documento que abras en ese ordenador, con tu usuario</td><td>Macros personales que usas siempre. Viven en tu perfil, no viajan con los documentos</td></tr>
+        <tr><td><strong>El documento actual</strong></td><td>Solo ese documento</td><td>Macros que solo tienen sentido en ese archivo</td></tr>
+        <tr><td><strong>Una plantilla</strong> (<code>.ott</code>) abierta para editarla</td><td>Los documentos creados a partir de esa plantilla</td><td>Macros de un tipo de documento: <strong>la plantilla del manual</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p><em>Macros de la aplicación</em> son las que trae LibreOffice; ahí no se puede guardar
+    nada.</p>
+    <h3>Los formatos que guardan macros</h3>
+    <ul>
+      <li><code>.odt</code> y <code>.ott</code> guardan macros sin cambiar de extensión: no hay
+      un formato aparte «con macros».</li>
+      <li>Si guardas como <code>.docx</code> un documento con macros de Writer, <strong>las
+      pierdes</strong>: Word no entiende LibreOffice Basic.</li>
+    </ul>
+    <div class="aviso">
+      <strong>Activa antes la grabadora.</strong> De serie no aparece. En <code>Herramientas &gt;
+      Opciones &gt; LibreOffice &gt; Avanzado</code> marca <em>Activar grabación de macros
+      (limitada)</em>; desde entonces tienes <code>Herramientas &gt; Macros &gt; Grabar
+      macro</code>. Y en <code>Herramientas &gt; Opciones &gt; LibreOffice &gt; Seguridad &gt;
+      Seguridad de macros…</code> pon el nivel <em>Medio</em>, o tus macros no se ejecutarán
+      (lo viste en el 2.6).
+    </div>
+    </div>
   </section>
 
   <section>
     <h2 id="apartado-3-grabar-una-macro-paso-a-paso">3. Grabar una macro paso a paso</h2>
+    <div class="v-word">
 
     <h3>El nombre</h3>
     <p>Empieza por una letra y no lleva espacios ni guiones. Para separar palabras
@@ -179,10 +215,56 @@
     <p class="pie-fig"><em>Si te equivocas grabando, no pasa nada: detén la grabación
     y vuelve a grabarla con el mismo nombre. Word te pregunta si quieres sustituir
     la anterior.</em></p>
+    </div>
+    <div class="v-writer">
+    <h3>El nombre</h3>
+    <p>Empieza por una letra y no lleva espacios, guiones ni tildes. Para separar palabras se
+    usan mayúsculas: <code>FormatoCaptura</code>, <code>AvisoImportante</code>. Como Writer no
+    pide descripción, escríbela tú después en el código, en una línea que empiece por
+    <code>REM</code> (apartado 5): dentro de un mes no recordarás qué hacía.</p>
+    <h3>La limitación del ratón</h3>
+    <p>Mientras grabas, Writer <strong>solo graba lo que haces con el teclado, los menús y los
+    botones</strong>. Un clic en el texto o seleccionar arrastrando no queda grabado. Para
+    moverte y seleccionar usa el teclado:</p>
+    <ul>
+      <li><kbd>Mayús</kbd>+<kbd>←</kbd>/<kbd>→</kbd> — seleccionar letra a letra.</li>
+      <li><kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>←</kbd>/<kbd>→</kbd> — seleccionar palabra a
+      palabra.</li>
+      <li><kbd>Inicio</kbd> / <kbd>Fin</kbd> — principio o final de la línea.</li>
+      <li><kbd>Mayús</kbd>+<kbd>Fin</kbd> — seleccionar hasta el final de la línea.</li>
+    </ul>
+    <p>Por eso conviene <strong>preparar la situación antes</strong> de grabar: coloca el cursor
+    o selecciona la imagen y, después, empieza a grabar. La grabación es <em>limitada</em>: lo
+    que hagas dentro de algunos cuadros de diálogo no se graba. Si al probarla falta un paso,
+    hazlo con un botón o un atajo en vez de con el cuadro.</p>
+    <h3>Ejemplo guiado: la macro <em>Aviso</em></h3>
+    <p>Convierte el párrafo en un aviso que empieza por «Importante:», listo para escribir. Es la
+    pieza que más se repite en un manual. Antes, crea en tu documento de prueba un estilo de
+    párrafo llamado <strong>Aviso</strong> con fondo amarillo claro (<code>Formato &gt; Párrafo…
+    &gt; Área</code>, y <code>Estilos &gt; Estilo nuevo desde selección</code>).</p>
+    <ol>
+      <li>Coloca el cursor en una <strong>línea vacía</strong> del documento de prueba.</li>
+      <li><code>Herramientas &gt; Macros &gt; Grabar macro</code>. Aparece una ventanita con el
+      botón <em>Finalizar grabación</em>. A partir de aquí todo se graba.</li>
+      <li>Abre el panel de estilos (<code>F11</code>) y haz doble clic en <strong>Aviso</strong>.</li>
+      <li>Pulsa <kbd>Ctrl</kbd>+<kbd>B</kbd>, escribe <code>Importante: </code> y vuelve a pulsar
+      <kbd>Ctrl</kbd>+<kbd>B</kbd> para quitar la negrita.</li>
+      <li>Pulsa <strong>Finalizar grabación</strong>. En el cuadro <em>Macros BASIC</em>, en
+      <em>Guardar la macro en</em>, abre <em>Mis macros</em> &gt; <em>Standard</em> (o tu
+      documento, y pulsa <em>Módulo nuevo</em> la primera vez). Escribe <code>Aviso</code> en
+      <em>Nombre de macro</em> y pulsa <strong>Guardar</strong>.</li>
+    </ol>
+    <p>Prueba: coloca el cursor en otra línea vacía y ejecútala (apartado 4). Si el párrafo sale
+    igual, ya tienes tu primera macro.</p>
+    <p class="pie-fig"><em>Si te equivocas grabando, no pasa nada: finaliza la grabación y vuelve
+    a grabarla con el mismo nombre. Writer te pregunta si quieres sobrescribir la
+    anterior.</em></p>
+    </div>
   </section>
 
   <section>
     <h2 id="apartado-4-ejecutar-y-organizar-tus-macros">4. Ejecutar y organizar tus macros</h2>
+    <div class="v-word">
 
     <h3>Desde la lista</h3>
     <p><kbd>Alt</kbd>+<kbd>F8</kbd> abre la lista de macros (también en
@@ -208,10 +290,38 @@
       combinación que ponga <em>[sin asignar]</em>; las de
       <kbd>Alt</kbd>+<kbd>Ctrl</kbd>+letra suelen estar libres.
     </div>
+    </div>
+    <div class="v-writer">
+    <h3>Desde la lista</h3>
+    <p><code>Herramientas &gt; Macros &gt; Ejecutar macro…</code> abre el <em>Selector de
+    macros</em>: a la izquierda eliges dónde está (<em>Mis macros</em>, el documento…) y el
+    módulo, a la derecha la macro, y pulsas <strong>Ejecutar</strong>. Para eliminarlas o abrir
+    su código está <code>Herramientas &gt; Macros &gt; Organizar macros &gt; BASIC…</code>
+    (<kbd>Alt</kbd>+<kbd>F11</kbd>), con los botones <em>Ejecutar</em>, <em>Editar</em> y
+    <em>Eliminar</em>.</p>
+    <h3>Con un botón</h3>
+    <p><code>Herramientas &gt; Personalizar…</code>, pestaña <em>Barras de herramientas</em>. En
+    <em>Alcance</em> elige dónde se guarda el botón (<em>LibreOffice Writer</em> para todos los
+    documentos, o tu documento o plantilla); en <em>Objetivo</em>, la barra (por ejemplo,
+    <em>Estándar</em>); busca tu macro en la categoría <em>Macros</em> y pásala a la barra con
+    la flecha. Con <em>Modificar</em> le cambias el icono y el nombre visible. Es lo mismo que
+    hiciste en el 2.1 con los comandos de Writer.</p>
+    <h3>Con el teclado</h3>
+    <p>En el mismo cuadro, pestaña <em>Teclado</em>. Elige la combinación en la lista de teclas de
+    arriba; abajo, en <em>Categoría</em>, abre <em>Macros</em> &gt; <em>Mis macros</em> hasta tu macro,
+    selecciónala en <em>Función</em> y pulsa <strong>Asignar</strong>.</p>
+    <div class="aviso">
+      <strong>Mira qué hay al lado de la tecla.</strong> La lista de teclas enseña junto a cada
+      combinación la función que ya tiene. Si pone algo, esa combinación ya la usa Writer y la
+      vas a sustituir. Asignar tu macro a <kbd>Ctrl</kbd>+<kbd>S</kbd> significa quedarte sin
+      «Guardar». Busca una combinación que no tenga nada al lado.
+    </div>
+    </div>
   </section>
 
   <section>
     <h2 id="apartado-5-mirar-y-retocar-el-codigo">5. Mirar (y retocar) el código</h2>
+    <div class="v-word">
     <p><kbd>Alt</kbd>+<kbd>F11</kbd> abre el <strong>editor de Visual Basic</strong>.
     No vas a programar: vas a <strong>leer</strong> lo que Word ha grabado, porque
     entenderlo explica qué es una macro y por qué puede ser peligrosa. A la
@@ -251,6 +361,63 @@ End Sub</code></pre>
     probarla. Si al ejecutar aparece un <strong>error de compilación</strong>, casi
     siempre es una comilla o un paréntesis que se ha borrado: compara con el código
     de arriba.</p>
+    </div>
+    <div class="v-writer">
+    <p><code>Herramientas &gt; Macros &gt; Editar macros…</code> abre el <strong>IDE de
+    Basic</strong>, el editor de código de LibreOffice. No vas a programar: vas a
+    <strong>leer</strong> lo que Writer ha grabado, porque entenderlo explica qué es una macro y
+    por qué puede ser peligrosa. A la izquierda, en el catálogo de objetos, tus macros de
+    <em>Mis macros</em> están en <code>Mis macros &gt; Standard &gt; Module1</code> (o en el
+    módulo que creaste).</p>
+    <p>La macro <em>Aviso</em> queda así (Writer escribe unas cuantas líneas de comentario más;
+    aquí están las importantes):</p>
+<pre class="codigo"><code>sub Aviso
+<span class="com">rem Recuadro de aviso para manuales</span>
+dim document   as object
+dim dispatcher as object
+document   = ThisComponent.CurrentController.Frame
+dispatcher = createUnoService("com.sun.star.frame.DispatchHelper")
+
+dim args1(1) as new com.sun.star.beans.PropertyValue
+args1(0).Name = "Template"
+args1(0).Value = "Aviso"
+args1(1).Name = "Family"
+args1(1).Value = 2
+dispatcher.executeDispatch(document, ".uno:StyleApply", "", 0, args1())
+
+dispatcher.executeDispatch(document, ".uno:Bold", "", 0, Array())
+
+dim args3(0) as new com.sun.star.beans.PropertyValue
+args3(0).Name = "Text"
+args3(0).Value = "Importante: "
+dispatcher.executeDispatch(document, ".uno:InsertText", "", 0, args3())
+
+dispatcher.executeDispatch(document, ".uno:Bold", "", 0, Array())
+end sub</code></pre>
+    <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t27">
+      <thead><tr><th>Línea</th><th>Qué significa</th></tr></thead>
+      <tbody>
+        <tr><td><code>sub Aviso</code> … <code>end sub</code></td><td>Principio y final de la macro. Lo de dentro es lo que se ejecuta</td></tr>
+        <tr><td>Líneas que empiezan por <code>rem</code></td><td>Comentarios: Writer no los ejecuta. Ahí escribes tú la descripción</td></tr>
+        <tr><td><code>document = …</code> y <code>dispatcher = …</code></td><td>Preparan la ventana del documento y el «mensajero» que ejecuta las órdenes</td></tr>
+        <tr><td><code>executeDispatch(…, ".uno:StyleApply", …)</code></td><td>Aplica un estilo. El nombre va en <code>Value = "Aviso"</code>; <code>Family = 2</code> quiere decir estilo de párrafo</td></tr>
+        <tr><td><code>executeDispatch(…, ".uno:Bold", …)</code></td><td>Activa o quita la negrita, como <kbd>Ctrl</kbd>+<kbd>B</kbd></td></tr>
+        <tr><td><code>".uno:InsertText"</code> con <code>Value = "…"</code></td><td>Escribe el texto que hay entre comillas</td></tr>
+      </tbody>
+    </table></div>
+    <p>Cada <code>.uno:…</code> es el nombre interno de una orden del menú: la macro no hace
+    nada que no pudieras hacer tú con los menús.</p>
+    <h3>Retoques seguros</h3>
+    <ul>
+      <li>Cambiar el texto entre comillas: <code>"Atención: "</code>.</li>
+      <li>Cambiar el estilo que aplica por otro tuyo: <code>args1(0).Value = "Paso"</code> (tiene que
+      existir en el documento). Los estilos que trae Writer van con su nombre interno en inglés:
+      <em>Título 2</em> es <code>"Heading 2"</code>.</li>
+    </ul>
+    <p>Guarda con el icono del disquete del propio editor y vuelve a Writer para probarla. Si al
+    ejecutar aparece un <strong>error de sintaxis de BASIC</strong>, casi siempre es una comilla o
+    un paréntesis que se ha borrado: compara con el código de arriba.</p>
+    </div>
   </section>
 
   <section>
@@ -260,6 +427,7 @@ End Sub</code></pre>
     macros fueron una de las formas más habituales de colar <em>malware</em> en una
     empresa: un adjunto que parece una factura y que, al habilitar el contenido,
     descarga e instala otra cosa.</p>
+    <div class="v-word">
     <ul>
       <li><strong>Barra amarilla</strong> «Las macros se han deshabilitado» con el
       botón <em>Habilitar contenido</em>: es el nivel recomendado
@@ -272,23 +440,38 @@ End Sub</code></pre>
       desbloquea en el Explorador: clic derecho &gt; <em>Propiedades</em> &gt; marcar
       <em>Desbloquear</em>.</li>
     </ul>
+    </div>
+    <div class="v-writer">
+    <ul>
+      <li>Con el nivel <strong>Medio</strong>, al abrir un documento con macros sale un cuadro con
+      <em>Activar macros</em> y <em>Desactivar macros</em>. Activa solo si sabes quién ha hecho
+      el documento y para qué lleva macros.</li>
+      <li>Con <strong>Alto</strong> o <strong>Muy alto</strong>, las macros se desactivan sin
+      preguntar y aparece una barra: «Las macros en este documento están desactivadas conforme a
+      la configuración en Seguridad de macros». Para ejecutarlas habría que bajar el nivel o
+      añadir el documento a los <em>orígenes de confianza</em>; no lo hagas con un archivo que
+      viene de fuera.</li>
+    </ul>
+    </div>
     <div class="aviso">
       <strong>Como técnico de soporte, vas a oír «es que no me deja habilitar el
       contenido».</strong> La respuesta correcta no es desbloquear el archivo: es
       preguntar de dónde ha salido. Si nadie sabe explicar por qué un documento
       necesita macros, no las necesita.
     </div>
-    <p class="pie-fig"><em>En LibreOffice Writer también se pueden grabar macros
+    <p class="pie-fig"><em><span class="v-word">En LibreOffice Writer también se pueden grabar macros
     (<code>Herramientas &gt; Macros &gt; Grabar macro</code>, después de activar
-    <em>Habilitar grabación de macros</em> en <code>Herramientas &gt; Opciones &gt;
+    <em>Activar grabación de macros (limitada)</em> en <code>Herramientas &gt; Opciones &gt;
     LibreOffice &gt; Avanzado</code>), pero usa su propio lenguaje, LibreOffice
-    Basic. Las macros de Word en VBA, en general, no funcionan en LibreOffice.</em></p>
+    Basic. Las macros de Word en VBA, en general, no funcionan en LibreOffice.</span><span class="v-writer">Las macros de Word están escritas en VBA y, en general, no
+    funcionan en Writer: si te llega un <code>.docm</code>, sus macros no harán nada. Y al revés:
+    tus macros de LibreOffice Basic no funcionan en Word.</span></em></p>
   </section>
 
   <section>
     <h2 id="apartado-7-que-es-un-manual-especifico">7. Qué es un manual específico</h2>
     <p>Un <strong>manual</strong> explica a alguien concreto cómo hacer algo
-    concreto. «Específico» quiere decir eso: no es un libro sobre Word, es «cómo
+    concreto. «Específico» quiere decir eso: no es un libro sobre un programa, es «cómo
     conectar tu portátil a la wifi del instituto» o «cómo dar de alta un usuario
     en el dominio». En tu trabajo vas a escribir muchos, porque lo que no está
     documentado se pierde cuando la persona que lo sabía cambia de puesto.</p>
@@ -332,7 +515,7 @@ End Sub</code></pre>
       <li><strong>Nombra los elementos tal y como aparecen en pantalla</strong> y en
       negrita: <strong>Aceptar</strong>, no «el botón de confirmar».</li>
       <li><strong>Di dónde está</strong> antes de decir qué hacer:
-      «En la pestaña <strong>Inicio</strong>, pulsa…».</li>
+      <span class="v-word">«En la pestaña <strong>Inicio</strong>, pulsa…»</span><span class="v-writer">«En el menú <strong>Formato</strong>, elige…»</span>.</li>
       <li><strong>Di qué tiene que pasar</strong> cuando no sea evidente: así el
       lector sabe si va bien.</li>
       <li><strong>Captura cuando haya que buscar algo</strong>, recortada a la zona
@@ -370,14 +553,14 @@ End Sub</code></pre>
     <div class="aula-tabla" role="region" aria-label="Tabla de datos; desplazamiento horizontal" tabindex="0"><table class="t27">
       <thead><tr><th>Paso</th><th>Qué haces</th><th>Dónde se vio</th></tr></thead>
       <tbody>
-        <tr><td>1</td><td>Parte de una <strong>plantilla de manual</strong> con estilos (<em>Título 1-3</em>, <em>Aviso</em>, <em>Paso</em>) y tus macros: un <code>.dotm</code></td><td>2.2, 2.4 y 2.7</td></tr>
-        <tr><td>2</td><td>Escribe primero la <strong>estructura</strong> en vista Esquema: solo los títulos</td><td>2.4</td></tr>
+        <tr><td>1</td><td>Parte de una <strong>plantilla de manual</strong> con estilos (<em>Título 1-3</em>, <em>Aviso</em>, <em>Paso</em>) y tus macros: un <span class="v-word"><code>.dotm</code></span><span class="v-writer"><code>.ott</code></span></td><td>2.2, 2.4 y 2.7</td></tr>
+        <tr><td>2</td><td>Escribe primero la <strong>estructura</strong>: solo los títulos, <span class="v-word">en vista Esquema</span><span class="v-writer">mirándolos en el Navegador</span></td><td>2.4</td></tr>
         <tr><td>3</td><td>Redacta cada procedimiento con pasos numerados automáticos</td><td>2.2 y apartado 8</td></tr>
         <tr><td>4</td><td>Haz las <strong>capturas</strong>, recórtalas y aplícales tu macro <em>FormatoCaptura</em></td><td>2.3 y 2.7</td></tr>
-        <tr><td>5</td><td>Inserta <strong>títulos</strong> de figura y <strong>referencias cruzadas</strong> («ver figura 3»)</td><td>2.4</td></tr>
+        <tr><td>5</td><td>Inserta <strong><span class="v-word">títulos</span><span class="v-writer">leyendas</span></strong> de figura y <strong>referencias cruzadas</strong> («ver figura 3»)</td><td>2.4</td></tr>
         <tr><td>6</td><td>Pásalo a otra persona para que lo revise con <strong>control de cambios</strong>; sigue tú los pasos de otro manual</td><td>2.6</td></tr>
         <tr><td>7</td><td>Resuelve la revisión, actualiza la <strong>tabla de contenido</strong> y anota la versión</td><td>2.4 y 2.6</td></tr>
-        <tr><td>8</td><td><strong>Inspecciona</strong> el documento y expórtalo a <strong>PDF con marcadores</strong></td><td>2.5 y 2.6</td></tr>
+        <tr><td>8</td><td><strong><span class="v-word">Inspecciona</span><span class="v-writer">Limpia</span></strong> el documento y expórtalo a <strong>PDF con marcadores</strong></td><td>2.5 y 2.6</td></tr>
       </tbody>
     </table></div>
     <div class="tarjeta">
@@ -414,8 +597,8 @@ End Sub</code></pre>
         ordenador. ¿Dónde la guardas?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p1" value="a"> En el documento actual</label></li>
-          <li><label><input type="radio" name="p1" value="b"> En Normal.dotm</label></li>
-          <li><label><input type="radio" name="p1" value="c"> En un archivo .docx aparte</label></li>
+          <li><label><input type="radio" name="p1" value="b"> <span class="opcion-texto">En <span class="v-word">Normal.dotm</span><span class="v-writer">Mis macros</span></span></label></li>
+          <li><label><input type="radio" name="p1" value="c"> <span class="opcion-texto">En un archivo <span class="v-word">.docx</span><span class="v-writer">.odt</span> aparte</span></label></li>
           <li><label><input type="radio" name="p1" value="d"> En la barra de herramientas de acceso rápido</label></li>
         </ul>
         <span class="marca"></span>
@@ -423,11 +606,11 @@ End Sub</code></pre>
 
       <div class="pregunta" data-correcta="c">
         <p class="enunciado"><span class="num">2.</span> Guardas como
-        <code>.docx</code> un documento que tiene macros dentro. ¿Qué pasa?</p>
+        <code>.docx</code> un documento <span class="v-word"></span><span class="v-writer">de Writer </span>que tiene macros dentro. ¿Qué pasa?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p2" value="a"> Nada, el .docx admite macros</label></li>
-          <li><label><input type="radio" name="p2" value="b"> Las macros pasan automáticamente a Normal.dotm</label></li>
-          <li><label><input type="radio" name="p2" value="c"> Word avisa y, si sigues, las macros se pierden</label></li>
+          <li><label><input type="radio" name="p2" value="b"> <span class="opcion-texto">Las macros pasan automáticamente a <span class="v-word">Normal.dotm</span><span class="v-writer">Mis macros</span></span></label></li>
+          <li><label><input type="radio" name="p2" value="c"> <span class="opcion-texto"><span class="v-word">Word avisa y, si sigues, las macros se pierden</span><span class="v-writer">Las macros se pierden: el .docx no guarda las de LibreOffice Basic</span></span></label></li>
           <li><label><input type="radio" name="p2" value="d"> El documento queda protegido con contraseña</label></li>
         </ul>
         <span class="marca"></span>
@@ -458,12 +641,12 @@ End Sub</code></pre>
       </div>
 
       <div class="pregunta" data-correcta="b">
-        <p class="enunciado"><span class="num">5.</span> ¿Qué atajo abre el
-        <strong>editor de Visual Basic</strong> para ver el código de tus macros?</p>
+        <p class="enunciado"><span class="num">5.</span> <span class="v-word">¿Qué atajo abre el
+        <strong>editor de Visual Basic</strong></span><span class="v-writer">¿Qué abre el <strong>IDE de Basic</strong></span> para ver el código de tus macros?</p>
         <ul class="opciones">
-          <li><label><input type="radio" name="p5" value="a"> Alt+F8</label></li>
-          <li><label><input type="radio" name="p5" value="b"> Alt+F11</label></li>
-          <li><label><input type="radio" name="p5" value="c"> Ctrl+F11</label></li>
+          <li><label><input type="radio" name="p5" value="a"> <span class="opcion-texto"><span class="v-word">Alt+F8</span><span class="v-writer">Herramientas &gt; Macros &gt; Grabar macro</span></span></label></li>
+          <li><label><input type="radio" name="p5" value="b"> <span class="opcion-texto"><span class="v-word">Alt+F11</span><span class="v-writer">Herramientas &gt; Macros &gt; Editar macros…</span></span></label></li>
+          <li><label><input type="radio" name="p5" value="c"> <span class="opcion-texto"><span class="v-word">Ctrl+F11</span><span class="v-writer">F11</span></span></label></li>
           <li><label><input type="radio" name="p5" value="d"> F7</label></li>
         </ul>
         <span class="marca"></span>
@@ -471,25 +654,26 @@ End Sub</code></pre>
 
       <div class="pregunta" data-correcta="c">
         <p class="enunciado"><span class="num">6.</span> Asignas tu macro a una
-        combinación y desde entonces <kbd>Ctrl</kbd>+<kbd>G</kbd> ya no guarda. ¿Qué
+        combinación y desde entonces <span class="v-word"><kbd>Ctrl</kbd>+<kbd>G</kbd></span><span class="v-writer"><kbd>Ctrl</kbd>+<kbd>S</kbd></span> ya no guarda. ¿Qué
         ha pasado?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p6" value="a"> La macro tiene un error de compilación</label></li>
-          <li><label><input type="radio" name="p6" value="b"> Las macros desactivan los atajos de Word</label></li>
-          <li><label><input type="radio" name="p6" value="c"> Elegiste Ctrl+G sin mirar que ya estaba asignado a Guardar</label></li>
-          <li><label><input type="radio" name="p6" value="d"> Hay que guardar la macro como .docm</label></li>
+          <li><label><input type="radio" name="p6" value="b"> <span class="opcion-texto">Las macros desactivan los atajos de <span class="v-word">Word</span><span class="v-writer">Writer</span></span></label></li>
+          <li><label><input type="radio" name="p6" value="c"> <span class="opcion-texto">Elegiste <span class="v-word">Ctrl+G</span><span class="v-writer">Ctrl+S</span> sin mirar que ya estaba asignado a Guardar</span></label></li>
+          <li><label><input type="radio" name="p6" value="d"> <span class="opcion-texto">Hay que guardar la macro <span class="v-word">como .docm</span><span class="v-writer">en el documento</span></span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
 
       <div class="pregunta" data-correcta="a">
         <p class="enunciado"><span class="num">7.</span> Un usuario te enseña un
-        adjunto con la barra roja «Riesgo de seguridad» y te pide que lo
-        desbloquees. ¿Qué haces primero?</p>
+        adjunto <span class="v-word">con la barra roja «Riesgo de seguridad» y te pide que lo
+        desbloquees</span><span class="v-writer">con la barra «Las macros en este documento están desactivadas» y te pide que le
+        bajes la seguridad de macros</span>. ¿Qué haces primero?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p7" value="a"> Preguntar de dónde viene y para qué necesita macros</label></li>
-          <li><label><input type="radio" name="p7" value="b"> Marcar Desbloquear en sus propiedades</label></li>
-          <li><label><input type="radio" name="p7" value="c"> Poner el nivel «Habilitar todas las macros»</label></li>
+          <li><label><input type="radio" name="p7" value="b"> <span class="opcion-texto"><span class="v-word">Marcar Desbloquear en sus propiedades</span><span class="v-writer">Añadirlo a los orígenes de confianza</span></span></label></li>
+          <li><label><input type="radio" name="p7" value="c"> <span class="opcion-texto">Poner el nivel <span class="v-word">«Habilitar todas las macros»</span><span class="v-writer">«Bajo»</span></span></label></li>
           <li><label><input type="radio" name="p7" value="d"> Guardarlo como .docx para quitar el aviso</label></li>
         </ul>
         <span class="marca"></span>
@@ -513,7 +697,7 @@ End Sub</code></pre>
         manual está mejor escrito?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p9" value="a"> Se procederá a guardar el archivo y cerrar el programa.</label></li>
-          <li><label><input type="radio" name="p9" value="b"> En la pestaña <strong>Archivo</strong>, pulsa <strong>Guardar como</strong>.</label></li>
+          <li><label><input type="radio" name="p9" value="b"> <span class="opcion-texto">En <span class="v-word">la pestaña</span><span class="v-writer">el menú</span> <strong>Archivo</strong>, pulsa <strong>Guardar como</strong>.</span></label></li>
           <li><label><input type="radio" name="p9" value="c"> Guarda y cierra y luego vuelve a abrirlo para ver si está.</label></li>
           <li><label><input type="radio" name="p9" value="d"> Dale al botón de arriba que sirve para guardar.</label></li>
         </ul>
@@ -533,16 +717,16 @@ End Sub</code></pre>
     <p>Marca lo que ya sabrías hacer tú solo. Si algo se queda sin marcar, díselo al
     profesor antes del proyecto final.</p>
     <ul class="checklist">
-      <li><label><input type="checkbox"> Decidir si algo merece una macro o si basta con un estilo o un Autotexto</label></li>
-      <li><label><input type="checkbox"> Grabar una macro en Normal.dotm, en un documento o en una plantilla, sabiendo qué implica cada opción</label></li>
-      <li><label><input type="checkbox"> Distinguir .docx, .docm, .dotx y .dotm</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Decidir si algo merece una macro o si basta con un estilo o <span class="v-word">un Autotexto</span><span class="v-writer">un texto automático</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Grabar una macro en <span class="v-word">Normal.dotm</span><span class="v-writer">Mis macros</span>, en un documento o en una plantilla, sabiendo qué implica cada opción</span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Distinguir .docx, .docm, .dotx y .dotm</span><span class="v-writer">Saber que .odt y .ott guardan macros y que al pasar a .docx se pierden</span></span></label></li>
       <li><label><input type="checkbox"> Moverme y seleccionar con el teclado mientras grabo</label></li>
-      <li><label><input type="checkbox"> Ejecutar una macro desde Alt+F8, desde un botón y con un atajo que no pise los de Word</label></li>
-      <li><label><input type="checkbox"> Abrir el editor VBA, localizar mi macro y cambiar un texto o un color</label></li>
-      <li><label><input type="checkbox"> Explicar las barras amarilla y roja de las macros y qué hacer con cada una</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Ejecutar una macro desde <span class="v-word">Alt+F8</span><span class="v-writer">la lista</span>, desde un botón y con un atajo que no pise los de <span class="v-word">Word</span><span class="v-writer">Writer</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Abrir el editor VBA, localizar mi macro y cambiar un texto o un color</span><span class="v-writer">Abrir el IDE de Basic, localizar mi macro y cambiar un texto o un estilo</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Explicar las barras amarilla y roja de las macros y qué hacer con cada una</span><span class="v-writer">Explicar qué pasa al abrir un documento con macros en cada nivel de seguridad</span></span></label></li>
       <li><label><input type="checkbox"> Enumerar las partes de un manual y para qué sirve el control de versiones</label></li>
       <li><label><input type="checkbox"> Escribir pasos con una acción, verbo al principio y el nombre exacto de cada botón</label></li>
-      <li><label><input type="checkbox"> Llevar un manual del borrador al PDF: plantilla, capturas, referencias, revisión e inspección</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Llevar un manual del borrador al PDF: plantilla, capturas, referencias, revisión y <span class="v-word">inspección</span><span class="v-writer">limpieza</span></span></label></li>
     </ul>
   </section>
 

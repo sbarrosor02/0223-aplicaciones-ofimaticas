@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -31,13 +33,14 @@
   <section>
     <h2 id="apartado-bloque-2-3-tablas-imagenes-y-elementos-graficos">Bloque 2.3 — Tablas, imágenes y elementos gráficos</h2>
     <p>Corresponde al <a href="ut02-3.html">subtema 2.3</a>. Sigues sobre
-    <code>cv_v3.docx</code>, el que dejaste formateado en el bloque anterior.
+    <code>cv_v3.<span class="v-word">docx</span><span class="v-writer">odt</span></code>, el que dejaste formateado en el bloque anterior.
     Ahora el CV deja de ser solo texto: le añades una tabla, tu foto, una captura
     y un diagrama.</p>
 
     <h3>Ejercicio 2.3.1 · La tabla de competencias</h3>
     <p>La lista de competencias con viñetas está bien, pero en un CV queda mucho
     más profesional una tabla donde se vea de un vistazo tu nivel en cada cosa.</p>
+    <div class="v-word">
     <ol>
       <li>Selecciona las cuatro líneas del apartado «Competencias» y bórralas
       (las vas a volver a escribir dentro de la tabla). Deja el cursor donde
@@ -68,11 +71,43 @@
       encabezado se repetiría arriba en todas. En un CV no pasará, pero en un
       manual sí.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Selecciona las cuatro líneas del apartado «Competencias» y bórralas (las vas a volver
+      a escribir dentro de la tabla). Deja el cursor donde estaban.</li>
+      <li>Ve a <code>Tabla &gt; Insertar tabla…</code> (<code>Ctrl+F12</code>): <strong>2
+      columnas y 5 filas</strong>, con la casilla <em>Título</em> marcada (la primera fila será
+      la de encabezado). Pulsa <em>Insertar</em>.</li>
+      <li>En la primera fila escribe los encabezados: <code>Competencia</code> y
+      <code>Nivel</code>. Recuerda que <code>Tab</code> te lleva de una celda a la
+      siguiente.</li>
+      <li>Rellena las cuatro filas restantes con tus competencias y su nivel (Básico / Medio /
+      Avanzado). Si te falta una fila, pulsa <code>Tab</code> en la última celda: se crea
+      sola.</li>
+      <li>Con el cursor en la tabla, <code>Tabla &gt; Estilos de formato automático…</code> y
+      elige un estilo que tenga la primera fila con color.</li>
+      <li>Selecciona toda la tabla (<code>Tabla &gt; Seleccionar &gt; Tabla</code>) y, en la barra
+      <em>Tabla</em>, pulsa el botón de alineación vertical <em>Centrar</em>, para que el
+      contenido quede centrado verticalmente.</li>
+      <li>Ordena la tabla: selecciona las filas de datos (todas <strong>menos</strong> la de
+      encabezado), <code>Tabla &gt; Ordenar…</code>, <em>Clave 1</em> columna 1, ascendente. Si
+      seleccionas también el encabezado, se ordenará con los demás.</li>
+      <li>Guarda con <code>Ctrl+S</code>.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Ojo con la fila de encabezado.</strong> Marcar <em>Título</em> no es solo
+      estético: si algún día la tabla ocupara más de una página, con <code>Tabla &gt; Repetir
+      filas de cabecera en cada página</code> el encabezado se repetiría arriba en todas. En un
+      CV no pasará, pero en un manual sí.</p>
+    </div>
+    </div>
 
     <h3>Ejercicio 2.3.2 · Tu fotografía</h3>
     <p>Vas a insertar una foto tuya desde un archivo. Da igual si la has hecho con
     el móvil, con una cámara o si la has escaneado: todos son
     <strong>periféricos</strong> que acaban generando un archivo de imagen.</p>
+    <div class="v-word">
     <ol>
       <li>Coloca el cursor al principio del documento, junto a tu nombre.</li>
       <li>Ve a <code>Insertar &gt; Ilustraciones &gt; Imágenes &gt; Este
@@ -101,11 +136,38 @@
       <em>Ajustar texto</em> y cámbialo a <em>Cuadrado</em> o
       <em>Delante del texto</em>. Es el problema número uno con imágenes en Word.
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Coloca el cursor al principio del documento, junto a tu nombre.</li>
+      <li>Ve a <code>Insertar &gt; Imagen…</code> y elige tu foto. Si no tienes ninguna a mano,
+      usa cualquier imagen para practicar y la cambias luego.</li>
+      <li>La foto entrará enorme. Con ella seleccionada, <code>Formato &gt; Imagen &gt;
+      Propiedades…</code>, pestaña <em>Tipo</em>: marca <em>Mantener proporción</em> y pon
+      <em>Anchura</em> 3 cm. La altura se ajusta sola, sin deformar.</li>
+      <li>Si sale mucho fondo, <code>Formato &gt; Imagen &gt; Recortar</code>, arrastra los
+      tiradores hacia dentro y haz clic fuera para aplicar.</li>
+      <li>Ponle un marco: <code>Formato &gt; Imagen &gt; Propiedades… &gt; Bordes</code>, una línea
+      fina gris alrededor y un poco de <em>Separación</em>.</li>
+      <li>Ahora lo importante: con la foto seleccionada, <code>Formato &gt; Ancla &gt; Al
+      párrafo</code> y <code>Formato &gt; Ajuste &gt; Paralelo</code>. Verás que ya puedes
+      arrastrarla libremente: colócala arriba a la derecha, junto a tus datos personales.</li>
+      <li><code>Formato &gt; Texto alternativo…</code> y escribe una descripción breve, por
+      ejemplo «Fotografía de carnet de [tu nombre]».</li>
+      <li>Guarda.</li>
+    </ol>
+    <div class="aviso">
+      <strong>Si la foto «no se deja mover»</strong> y solo salta de línea en línea, es que
+      sigue anclada <em>Como carácter</em>. Cámbiale el ancla a <em>Al párrafo</em> y el ajuste a
+      <em>Paralelo</em> o <em>Continuo</em>. Es el problema número uno con imágenes.
+    </div>
+    </div>
 
     <h3>Ejercicio 2.3.3 · Una captura de pantalla</h3>
     <p>Un CV de informática gana mucho si enseñas algo que hayas hecho. Vas a
-    añadir un apartado «Proyectos» con una captura de pantalla, usando la
-    herramienta de Word en vez del rodeo de Impr Pant + Paint.</p>
+    añadir un apartado «Proyectos» con una captura de pantalla, usando <span class="v-word">la
+    herramienta de Word</span><span class="v-writer">el recorte de Windows</span> en vez del rodeo de Impr Pant + Paint.</p>
+    <div class="v-word">
     <ol>
       <li>Antes de nada, <strong>abre en otra ventana</strong> lo que quieras
       capturar: una web que hayas hecho, una carpeta bien organizada, el
@@ -125,15 +187,35 @@
       sin explicación no dice nada.</li>
       <li>Guarda.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Antes de nada, <strong>abre en otra ventana</strong> lo que quieras capturar: una web
+      que hayas hecho, una carpeta bien organizada, el administrador de tareas, una máquina
+      virtual… lo que tengas.</li>
+      <li>Vuelve a Writer, ve al final del CV y crea un apartado nuevo llamado
+      <code>Proyectos</code>. Aplícale el estilo <strong>Título 1</strong>, como el resto de
+      apartados. Pulsa <code>Intro</code> para tener una línea vacía debajo.</li>
+      <li>Ve a la otra ventana y pulsa <code>Win+Mayús+S</code>: la pantalla se oscurece y
+      arrastras para seleccionar la zona exacta (arriba puedes elegir también <em>ventana</em>).
+      La captura queda en el portapapeles.</li>
+      <li>Vuelve a Writer, con el cursor en la línea vacía, y pega con <code>Ctrl+V</code>.</li>
+      <li>Ajusta el tamaño de la captura y ponle también <strong>texto alternativo</strong>.</li>
+      <li>Debajo, escribe una línea explicando qué es lo que se ve. Una captura sin explicación
+      no dice nada.</li>
+      <li>Guarda.</li>
+    </ol>
+    </div>
     <div class="tarjeta">
       <p><strong>Esto es oro para el subtema 2.7.</strong> Cuando tengas que
-      elaborar un manual (criterio <em>f</em>), la herramienta de captura será la
+      elaborar un manual (criterio <em>f</em>), <span class="v-word">la herramienta de captura</span><span class="v-writer">el recorte de pantalla</span> será la
       que más uses: cada paso del manual llevará su imagen.</p>
     </div>
 
-    <h3>Ejercicio 2.3.4 · Un diagrama con SmartArt</h3>
+    <h3>Ejercicio 2.3.4 · Un diagrama <span class="v-word">con SmartArt</span><span class="v-writer">con formas</span></h3>
     <p>Vas a representar tus áreas de competencia como un diagrama, para que se
     entiendan de un golpe de vista.</p>
+    <div class="v-word">
     <ol>
       <li>Colócate al final del apartado «Competencias», justo debajo de la
       tabla.</li>
@@ -157,8 +239,34 @@
       CV.</li>
       <li>Guarda.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Colócate al final del apartado «Competencias», justo debajo de la tabla, y deja unas
+      cuantas líneas vacías para el diagrama.</li>
+      <li><code>Insertar &gt; Forma &gt; Formas básicas &gt; Rectángulo</code> y dibuja un
+      rectángulo arrastrando. Haz doble clic dentro y escribe <code>Mis competencias</code>.</li>
+      <li>Dale color: con el rectángulo seleccionado, <code>Formato &gt; Cuadro de texto y forma
+      &gt; Área…</code> para el relleno y <em>Línea…</em> para el borde.</li>
+      <li>Copia el rectángulo (<code>Ctrl+C</code>, <code>Ctrl+V</code>) tres veces y coloca las
+      tres copias en fila, debajo del primero: es el segundo nivel del organigrama. Cambia su
+      texto por tus tres áreas: por ejemplo <code>Hardware</code>, <code>Sistemas
+      operativos</code> y <code>Ofimática</code>.</li>
+      <li>Une el cuadro de arriba con cada uno de los de abajo con una flecha (<code>Insertar
+      &gt; Forma &gt; Línea</code>, o el botón de líneas y flechas de la barra
+      <em>Dibujo</em>).</li>
+      <li>Selecciona todas las piezas (clic en la primera y <code>Mayús</code> + clic en las
+      demás) y <code>Formato &gt; Agrupar &gt; Agrupar</code>. Ahora el diagrama se mueve como una
+      sola pieza.</li>
+      <li>Con el grupo seleccionado, <code>Formato &gt; Ancla &gt; Al párrafo</code> y
+      <code>Formato &gt; Ajuste &gt; Ninguno</code>, para que el texto no se meta entre los
+      cuadros.</li>
+      <li>Guarda.</li>
+    </ol>
+    </div>
 
     <h3>Ejercicio 2.3.5 · Un gráfico de datos (opcional)</h3>
+    <div class="v-word">
     <ol>
       <li>Ve a <code>Insertar &gt; Ilustraciones &gt; Gráfico</code> y elige
       <strong>Columnas &gt; Columna agrupada</strong>.</li>
@@ -169,40 +277,61 @@
       queda dibujado.</li>
       <li>Ajusta su tamaño y ponle texto alternativo.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Ve a <code>Insertar &gt; Gráfico…</code>. Writer inserta un gráfico de columnas con
+      datos de ejemplo y lo deja en modo edición.</li>
+      <li>Clic derecho sobre el gráfico &gt; <em>Tabla de datos…</em>. Sustituye los datos por tus
+      competencias (una por fila) y un número del 1 al 10 con tu nivel.</li>
+      <li>Quita las columnas de serie que te sobren con el botón <em>Eliminar series</em> de ese
+      cuadro. Cierra la tabla y haz clic fuera del gráfico: se queda dibujado.</li>
+      <li>Ajusta su tamaño y ponle texto alternativo.</li>
+    </ol>
+    </div>
 
     <div class="tarjeta">
       <p><strong>Reto de ampliación (opcional).</strong> Si te ha sobrado tiempo:</p>
       <ol>
-        <li>Selecciona tu foto y usa <code>Formato de imagen &gt; Quitar
+        <li class="v-word">Selecciona tu foto y usa <code>Formato de imagen &gt; Quitar
         fondo</code> para dejarla recortada sobre fondo transparente. Ajusta con
         <em>Marcar las áreas para mantener / para quitar</em>.</li>
-        <li>Con <code>Insertar &gt; Formas</code>, dibuja dos o tres formas
+        <li class="v-word">Con <code>Insertar &gt; Formas</code>, dibuja dos o tres formas
         sencillas, dales color y <strong>agrúpalas</strong> (selecciónalas con
         <code>Ctrl</code> + clic, botón derecho <code>&gt; Agrupar</code>) para
         crear un pequeño logo personal.</li>
-        <li>Coloca ese logo en la cabecera con <em>Ajustar texto &gt; Detrás del
+        <li class="v-word">Coloca ese logo en la cabecera con <em>Ajustar texto &gt; Detrás del
         texto</em>, de forma que tu nombre quede encima.</li>
+        <li class="v-writer">Prueba con tu foto <code>Ajuste &gt; Contorno</code>: el texto sigue la
+        silueta de la imagen en vez de un rectángulo. Si la imagen tiene fondo, ajusta la silueta
+        con <code>Formato &gt; Ajuste &gt; Editar contorno…</code>.</li>
+        <li class="v-writer">Con <code>Insertar &gt; Forma</code>, dibuja dos o tres formas
+        sencillas, dales color y <strong>agrúpalas</strong> (selecciónalas con <code>Mayús</code> +
+        clic, <code>Formato &gt; Agrupar &gt; Agrupar</code>) para crear un pequeño logo
+        personal.</li>
+        <li class="v-writer">Coloca ese logo arriba con <code>Formato &gt; Ajuste &gt; En
+        fondo</code>, de forma que tu nombre quede encima.</li>
       </ol>
     </div>
 
     <section class="entrega" aria-labelledby="entrega-2-3">
       <h3 id="entrega-2-3">Qué entregas del bloque 2.3</h3>
-      <p class="entrega-sub">El mismo <code>cv_v3.docx</code>, ahora con tabla, foto, captura y diagrama.</p>
+      <p class="entrega-sub">El mismo <code>cv_v3.<span class="v-word">docx</span><span class="v-writer">odt</span></code>, ahora con tabla, foto, captura y diagrama.</p>
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_E23.zip</code>. En su raíz:</p>
       <div class="aula-tabla"><table class="entrega-nombres">
         <thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Ejercicio</th></tr></thead>
-        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E23.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_v3.docx</code></td><td><code>&lt;usuario&gt;_a04.docx</code></td><td>2.3.1 – 2.3.4 (y 2.3.5 si lo haces)</td></tr></tbody>
+        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E23.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_v3.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a04.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.3.1 – 2.3.4 (y 2.3.5 si lo haces)</td></tr></tbody>
       </table></div>
       <p class="entrega-sub">Cambia el nombre solo a las copias que metes en el ZIP: en tu carpeta de trabajo los archivos conservan su nombre.</p>
       <h4>Capturas que no pueden faltar en la memoria</h4>
-      <ul class="entrega-lista"><li>2.3.2: Ajustar texto en Cuadrado con la foto seleccionada</li><li>2.3.3: el menú Captura con tus ventanas abiertas</li><li>2.3.4: el panel de texto del SmartArt</li></ul>
+      <ul class="entrega-lista"><li>2.3.2: <span class="v-word">Ajustar texto en Cuadrado</span><span class="v-writer">el menú Formato &gt; Ajuste con Paralelo marcado</span> con la foto seleccionada</li><li>2.3.3: <span class="v-word">el menú Captura con tus ventanas abiertas</span><span class="v-writer">la captura ya pegada en el apartado Proyectos</span></li><li>2.3.4: <span class="v-word">el panel de texto del SmartArt</span><span class="v-writer">el diagrama seleccionado como un solo grupo</span></li></ul>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
         <li>Competencias está en una tabla de 2 columnas y 5 filas, con fila de encabezado y un estilo de tabla, ordenada de la A a la Z. Ya no quedan las viñetas.</li>
-        <li>Tu foto mide unos 3 cm, no está deformada, lleva marco y ajuste <em>Cuadrado</em>, y está arriba a la derecha.</li>
+        <li>Tu foto mide unos 3 cm, no está deformada, lleva marco y ajuste <em><span class="v-word">Cuadrado</span><span class="v-writer">Paralelo</span></em>, y está arriba a la derecha.</li>
         <li>Hay un apartado «Proyectos» con estilo <em>Título 1</em>, una captura y una línea que explica qué se ve.</li>
         <li>La foto y la captura tienen texto alternativo.</li>
-        <li>Debajo de la tabla hay un SmartArt de jerarquía con «Mis competencias» y tus tres áreas, sin cuadros vacíos.</li>
+        <li>Debajo de la tabla hay <span class="v-word">un SmartArt de jerarquía</span><span class="v-writer">un organigrama de formas agrupadas</span> con «Mis competencias» y tus tres áreas, sin cuadros vacíos.</li>
         <li>Opcional: un gráfico de columnas con tu nivel del 1 al 10.</li>
       </ul>
       <h4>Cómo debe quedar</h4>
@@ -212,7 +341,7 @@
             <div><p><b>LUCÍA MARTÍN SÁNCHEZ</b></p><p><i style="color:#666">Datos de contacto: lucia.martin@correo.es</i></p><p>Cabezuela del Valle</p></div>
             <div style="height:4.5rem;border:3px solid white;outline:1px solid #ccc;background:linear-gradient(#cfd8e6,#9fb0c8)"></div>
           </div>
-          <figcaption>foto con marco blanco y ajuste Cuadrado junto a tus datos.</figcaption>
+          <figcaption>foto con marco y ajuste <span class="v-word">Cuadrado</span><span class="v-writer">Paralelo</span> junto a tus datos.</figcaption>
         </figure>
         <figure>
           <div class="hoja">
@@ -228,7 +357,7 @@
             <rect x="108" y="68" width="84" height="30" rx="4" fill="#4472c4"/><text x="150" y="82" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Calibri,sans-serif">Sistemas</text><text x="150" y="93" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Calibri,sans-serif">operativos</text>
             <rect x="208" y="68" width="84" height="30" rx="4" fill="#4472c4"/><text x="250" y="87" font-size="11" fill="#ffffff" text-anchor="middle" font-family="Calibri,sans-serif">Ofimática</text>
           </svg>
-          <figcaption>SmartArt de jerarquía: un nivel superior y tres subordinados.</figcaption>
+          <figcaption><span class="v-word">SmartArt de jerarquía</span><span class="v-writer">organigrama de formas</span>: un nivel superior y tres subordinados.</figcaption>
         </figure>
       </div>
       <p class="entrega-ojo"><strong>Fallo más común:</strong> la foto sigue «En línea con el texto» y no se deja mover, o la estiraste desde un tirador lateral y quedó deformada.</p>

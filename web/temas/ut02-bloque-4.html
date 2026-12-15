@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -40,9 +42,10 @@
       <p><strong>Documento de partida (descarga).</strong> Para la segunda mitad
       necesitas un documento de varias páginas. Este es un
       <em>dossier de proyectos</em> de unas seis páginas, con sus apartados y
-      subapartados, pero <strong>escrito entero en estilo Normal</strong>:</p>
-      <p><a href="../descargas/dossier-proyectos-sin-estructurar.docx" download>⬇
-      Descargar <code>dossier-proyectos-sin-estructurar.docx</code></a> — guárdalo
+      subapartados, pero <strong>escrito entero <span class="v-word">en estilo Normal</span><span class="v-writer">sin estilos de título</span></strong>:</p>
+      <p><span class="v-word"><a href="../descargas/dossier-proyectos-sin-estructurar.docx" download>⬇
+      Descargar <code>dossier-proyectos-sin-estructurar.docx</code></a></span><span class="v-writer"><a href="../descargas/dossier-proyectos-sin-estructurar.odt" download>⬇
+      Descargar <code>dossier-proyectos-sin-estructurar.odt</code></a></span> — guárdalo
       en tu carpeta <code>Tema2_CV</code>. No tiene ni un solo título aplicado: esa
       es exactamente tu tarea. Lleva además marcas
       <code>[FIGURA: …]</code> y <code>[TABLA: …]</code> que te indican dónde
@@ -52,6 +55,7 @@
     <h3>Ejercicio 2.4.1 · Tu CV convertido en plantilla</h3>
     <p>Un CV se reescribe muchas veces a lo largo de la vida, y siempre con el
     mismo formato. Es justo el caso de uso de una plantilla.</p>
+    <div class="v-word">
     <ol>
       <li>Abre <code>cv_v3.docx</code>, el que dejaste terminado en el bloque
       anterior.</li>
@@ -76,10 +80,37 @@
       otra carpeta (el escritorio, o tu carpeta del tema). Repite el paso 3 sin
       cambiar la ruta que propone Word.
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Abre <code>cv_v3.odt</code>, el que dejaste terminado en el bloque anterior.</li>
+      <li>Ve a <code>Archivo &gt; Plantillas &gt; Guardar como plantilla…</code>. Escribe de
+      nombre <code>cv_plantilla</code>, elige la categoría <strong>Mis plantillas</strong> y
+      pulsa <em>Guardar</em>. Writer la guarda en su carpeta de plantillas.</li>
+      <li>Cierra el CV y abre la plantilla para editarla: <code>Archivo &gt; Plantillas &gt;
+      Editar plantilla…</code> y elige <em>cv_plantilla</em>. Mira la barra de título: pone
+      <em>cv_plantilla</em>, así que estás dentro de la plantilla.</li>
+      <li>Sustituye <strong>tus datos personales por rótulos</strong>: donde pone tu nombre,
+      escribe <code>Nombre y apellidos</code>; donde pone tu teléfono, <code>Teléfono de
+      contacto</code>, y así con el correo, la dirección y las fechas.</li>
+      <li><strong>No toques nada más</strong>: los estilos, la tabla de competencias, la cabecera
+      y el pie se quedan tal cual. Eso es lo que la plantilla aporta.</li>
+      <li>Guarda con <code>Ctrl+S</code> y cierra.</li>
+      <li>Comprueba que ha funcionado: <code>Archivo &gt; Nuevo &gt; Plantillas</code>
+      (<code>Ctrl+Mayús+N</code>) y filtra por <strong>Mis plantillas</strong>. Ahí debe aparecer
+      tu plantilla.</li>
+    </ol>
+    <div class="aviso">
+      <strong>Si no aparece en Mis plantillas</strong> es casi seguro que la guardaste con
+      <em>Guardar como</em> en otra carpeta. Repite el paso 2 con <em>Guardar como
+      plantilla</em>, o impórtala desde el gestor con <em>Importar</em>.
+    </div>
+    </div>
 
     <h3>Ejercicio 2.4.2 · Úsala y comprueba que no se estropea</h3>
     <p>Lo que más cuesta creerse de las plantillas es que no se gastan. Vamos a
     verlo.</p>
+    <div class="v-word">
     <ol>
       <li><code>Archivo &gt; Nuevo &gt; PERSONAL</code>, clic en tu plantilla, botón
       <strong>Crear</strong>.</li>
@@ -100,10 +131,32 @@
       documento nuevo. Hay que abrirla explícitamente con
       <code>Archivo &gt; Abrir</code> y navegar hasta ella.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li><code>Archivo &gt; Nuevo &gt; Plantillas</code>, <em>Mis plantillas</em>, doble clic en
+      tu plantilla.</li>
+      <li><strong>Mira la barra de título</strong> antes de tocar nada: pone <em>Sin título
+      1</em>, no <em>cv_plantilla</em>. No estás editando la plantilla, estás editando una copia
+      nueva.</li>
+      <li>Rellena los rótulos con tus datos reales.</li>
+      <li>Guarda como <code>cv_v4.odt</code> en tu carpeta <code>Tema2_CV</code>.</li>
+      <li>La comprobación: vuelve a <code>Archivo &gt; Nuevo &gt; Plantillas</code> y crea otro
+      documento desde la misma plantilla. Debe salir otra vez <strong>con los rótulos</strong>,
+      no con tus datos. La plantilla sigue intacta.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Para editar la plantilla de verdad</strong> (por ejemplo, para cambiarle un
+      estilo) no vale con hacer doble clic sobre ella: eso crea un documento nuevo. Hay que
+      abrirla con <code>Archivo &gt; Plantillas &gt; Editar plantilla…</code> (o, en el gestor,
+      clic derecho &gt; <em>Editar</em>).</p>
+    </div>
+    </div>
 
-    <h3>Ejercicio 2.4.3 · El CV en vista Esquema</h3>
+    <h3>Ejercicio 2.4.3 · El CV <span class="v-word">en vista Esquema</span><span class="v-writer">en el Navegador</span></h3>
     <p>Antes de irnos al documento largo, una comprobación rápida sobre el CV que
     te dirá si en el bloque 2.2 hiciste bien los deberes.</p>
+    <div class="v-word">
     <ol>
       <li>Sobre <code>cv_v4.docx</code>, ve a <code>Vista &gt; Esquema</code>.</li>
       <li>En <em>Mostrar nivel</em> elige <strong>Nivel 1</strong>. Deberías ver
@@ -122,10 +175,30 @@
       <em>Título 1</em> antes de seguir, porque todo lo que viene a partir de aquí
       depende de eso.
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Sobre <code>cv_v4.odt</code>, abre el Navegador con <code>F5</code> y despliega
+      <em>Títulos</em>.</li>
+      <li>En <em>Mostrar hasta nivel de esquema</em> elige <strong>1</strong>. Deberías ver solo los
+      nombres de tus apartados: Formación, Experiencia, Competencias…</li>
+      <li>Reordena: selecciona un apartado en la lista y pulsa <strong>Subir título</strong> (o
+      arrástralo por encima del anterior).</li>
+      <li>Mira el documento y comprueba que <strong>se ha movido el apartado entero</strong>, con
+      su texto, no solo el título.</li>
+    </ol>
+    <div class="aviso">
+      <strong>¿No sale ningún apartado en la lista?</strong> Entonces tus títulos no tienen
+      aplicado un estilo de título: están en estilo de texto con negrita a mano. Vuelve al
+      <a href="ut02-2.html">subtema 2.2</a> y aplícales <em>Título 1</em> antes de seguir, porque
+      todo lo que viene a partir de aquí depende de eso.
+    </div>
+    </div>
 
     <h3>Ejercicio 2.4.4 · Dar estructura al dossier</h3>
     <p>Ahora sí, el documento largo. Abre el dossier que has descargado y guárdalo
-    como <code>dossier_v1.docx</code>.</p>
+    como <code>dossier_v1.<span class="v-word">docx</span><span class="v-writer">odt</span></code>.</p>
+    <div class="v-word">
     <ol>
       <li>Míralo primero: son seis páginas <strong>todas iguales</strong>, sin
       jerarquía. Así es como llega la mayoría de los documentos que te van a pasar
@@ -155,10 +228,42 @@
       ahí y te dejan páginas en blanco. Al ponerlo en el estilo, la regla viaja con
       el apartado: si lo borras, se va con él.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Míralo primero: son seis páginas <strong>todas iguales</strong>, sin jerarquía. Así es
+      como llega la mayoría de los documentos que te van a pasar en la vida real.</li>
+      <li>Aplica <strong>Título 1</strong> (<code>Ctrl+1</code>) a las secciones principales:
+      <em>Presentación</em>, <em>Proyecto 1…</em>, <em>Proyecto 2…</em>, <em>Proyecto 3…</em>,
+      <em>Proyecto 4…</em>, <em>Conclusiones</em> y <em>Fuentes y recursos
+      consultados</em>.</li>
+      <li>Aplica <strong>Título 2</strong> (<code>Ctrl+2</code>) a los subapartados de dentro de
+      cada proyecto: <em>Objetivo</em>, <em>Componentes utilizados</em>, <em>Proceso de
+      montaje</em>, <em>Incidencias</em>, <em>Resultado</em>, <em>Particionado</em>,
+      <em>Direccionamiento</em>, <em>Topología</em>…</li>
+      <li>Truco: con el cursor en el párrafo basta el atajo, no hace falta seleccionarlo
+      entero. Bajas al siguiente título con las flechas y repites.</li>
+      <li>Comprueba el resultado en el Navegador (<code>F5</code>) con <em>Mostrar hasta nivel de
+      esquema</em> 2. Si la estructura está bien, lo que ves es literalmente el índice del
+      documento.</li>
+      <li>Para que cada proyecto empiece en página nueva, <strong>no metas saltos a mano</strong>.
+      En el panel de estilos (<code>F11</code>), clic derecho sobre <em>Título 1</em> &gt;
+      <em>Editar estilo…</em>, pestaña <em>Flujo del texto</em>: en <em>Saltos</em> marca
+      <strong>Insertar</strong>, <em>Tipo</em> Página, <em>Posición</em> Antes. Con eso las
+      secciones se separan a la vez.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Por qué el paso 6 es mejor que dar <code>Ctrl+Intro</code> seis veces.</strong>
+      Si mañana quitas un apartado, los saltos manuales se quedan ahí y te dejan páginas en
+      blanco. Al ponerlo en el estilo, la regla viaja con el apartado: si lo borras, se va con
+      él.</p>
+    </div>
+    </div>
 
-    <h3>Ejercicio 2.4.5 · La tabla de contenido</h3>
+    <h3>Ejercicio 2.4.5 · <span class="v-word">La tabla de contenido</span><span class="v-writer">El sumario (la tabla de contenido)</span></h3>
     <p>Este es el ejercicio importante del bloque. Todo lo anterior existía para
     llegar aquí.</p>
+    <div class="v-word">
     <ol>
       <li>Ponte al principio del documento con <code>Ctrl+Inicio</code> y crea una
       página en blanco delante con <code>Ctrl+Intro</code>.</li>
@@ -185,10 +290,38 @@
       de contenido <strong>se incluirá a sí misma</strong> como primera entrada. Es
       un fallo clásico y queda muy raro.
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Ponte al principio del documento con <code>Ctrl+Inicio</code> y crea una página en
+      blanco delante con <code>Ctrl+Intro</code>. Vuelve a subir a esa página vacía.</li>
+      <li><code>Insertar &gt; Sumario e índice &gt; Sumario, índice o bibliografía…</code>. En la
+      pestaña <em>Tipo</em>, deja <em>Sumario</em> y escribe <code>Índice</code> en
+      <em>Título</em>. Pulsa <em>Aceptar</em>: debe aparecer el índice completo con los números de
+      página.</li>
+      <li>Prueba que funciona: <code>Ctrl</code> + clic sobre cualquier entrada te lleva a ese
+      apartado.</li>
+      <li>Ahora el ejercicio de verdad. Vete al final del documento, antes de <em>Fuentes</em>, y
+      añade un apartado nuevo con Título 1: <code>Proyecto 5. Mantenimiento preventivo</code>,
+      con un par de líneas de texto debajo.</li>
+      <li>Vuelve al sumario. <strong>No aparece.</strong> Haz clic derecho sobre él &gt;
+      <em>Actualizar índice</em>.</li>
+      <li>Comprueba que ya está el Proyecto 5 y que los números de página de todo lo demás se han
+      recolocado solos.</li>
+    </ol>
+    <div class="aviso">
+      <strong>¿Por qué el título «Índice» va en el propio cuadro del sumario?</strong> Porque así
+      lleva el estilo <em>Título del sumario</em>, que no tiene nivel de esquema. Si lo escribieras
+      a mano con <em>Título 1</em>, Writer lo consideraría un apartado más y el sumario
+      <strong>se incluiría a sí mismo</strong> como primera entrada. Es un fallo clásico y queda muy
+      raro.
+    </div>
+    </div>
 
     <h3>Ejercicio 2.4.6 · Figuras, referencias cruzadas y notas al pie</h3>
     <p>El dossier trae marcas <code>[FIGURA: …]</code> indicando dónde iría cada
     imagen. Vamos a rellenar al menos tres.</p>
+    <div class="v-word">
     <ol>
       <li>Sustituye tres marcas <code>[FIGURA: …]</code> por una imagen real. Te
       valen las capturas que hiciste en el bloque 2.3, o cualquier imagen: lo que se
@@ -223,22 +356,62 @@
       identificado; no le vale con que haya una imagen ahí.</p>
     </div>
 
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Sustituye tres marcas <code>[FIGURA: …]</code> por una imagen real. Te valen las
+      capturas que hiciste en el bloque 2.3, o cualquier imagen: lo que se evalúa aquí es la
+      técnica, no la foto.</li>
+      <li>Selecciona cada imagen y ve a <code>Insertar &gt; Leyenda…</code>. En
+      <em>Categoría</em> elige <strong>Ilustración</strong> y en <em>Posición</em>,
+      <strong>Debajo</strong>. Escribe un pie breve que explique qué se ve.</li>
+      <li>Al final del documento, antes de <em>Fuentes</em>, <code>Insertar &gt; Sumario e índice
+      &gt; Sumario, índice o bibliografía…</code>, <em>Tipo</em> <strong>Índice de figuras</strong>,
+      título <code>Índice de figuras</code>, creado a partir de las leyendas de la categoría
+      <em>Ilustración</em>.</li>
+      <li>Ahora una <strong>referencia cruzada</strong>. En el apartado <em>Conclusiones</em>,
+      escribe una frase del tipo «el montaje descrito puede verse en la » y, sin salir de ahí, ve
+      a <code>Insertar &gt; Remisión…</code>. En <em>Tipo</em> elige <strong>Ilustración</strong>,
+      selecciona la figura y en <em>Remitir utilizando</em>, <strong>Categoría y número</strong>.
+      Pulsa <em>Insertar</em> y cierra.</li>
+      <li>Comprueba que es un campo: con <code>Ver &gt; Marcar campos</code>
+      (<code>Ctrl+F8</code>) aparece sombreado en gris.</li>
+      <li>Por último, una <strong>nota al pie</strong>. Busca en el Proyecto 4 el párrafo que
+      empieza «Según diversos estudios del sector…», coloca el cursor al final de esa frase y
+      <code>Insertar &gt; Nota al pie y final &gt; Nota al pie</code>. Escribe de dónde sale el dato
+      (puede ser inventado, pero con formato de cita: autor, título y año).</li>
+      <li>Vuelve a <strong>actualizar el sumario</strong>, que ahora tiene un apartado más.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Si la lista de la remisión te sale vacía</strong>, es porque todavía no has puesto
+      las leyendas a las imágenes con <em>Insertar &gt; Leyenda…</em>. Writer solo puede
+      referenciar lo que está identificado; no le vale con que haya una imagen ahí.</p>
+    </div>
+    </div>
     <div class="tarjeta">
       <p><strong>Reto de ampliación (opcional).</strong> Si te ha sobrado tiempo:</p>
       <ol>
-        <li><strong>Índice alfabético automático.</strong> Crea un documento nuevo
+        <li><strong>Índice alfabético automático.</strong> <span class="v-word">Crea un documento nuevo
         con una tabla de <strong>2 columnas</strong> y escribe en la primera, tal
         cual aparecen en el dossier, términos como <code>copia de seguridad</code>,
         <code>particionado</code>, <code>topología</code> o
         <code>pulsera antiestática</code>; en la segunda, cómo quieres que salgan en
         el índice. Guárdalo, vuelve al dossier y usa
         <code>Referencias &gt; Insertar índice &gt; Automarcar…</code>. Después
-        inserta el índice al final. Cuidado: el texto debe coincidir
+        inserta el índice al final.</span><span class="v-writer">Inserta al final un índice de tipo
+        <em>Índice alfabético</em> y, en sus <em>Opciones</em>, marca <em>Archivo de
+        concordancia</em> &gt; <em>Archivo</em> &gt; <em>Nuevo…</em>. Escribe en <em>Término de
+        búsqueda</em>, tal cual aparecen en el dossier, términos como <code>copia de
+        seguridad</code>, <code>particionado</code>, <code>topología</code> o <code>pulsera
+        antiestática</code>; en <em>Entrada alternativa</em>, cómo quieres que salgan en el
+        índice.</span> Cuidado: el texto debe coincidir
         <strong>carácter a carácter</strong>, tildes incluidas.</li>
-        <li><strong>Documento maestro.</strong> Guarda cada proyecto como un
+        <li><strong>Documento maestro.</strong> <span class="v-word">Guarda cada proyecto como un
         documento independiente, crea un documento nuevo, ponte en
         <code>Vista &gt; Esquema &gt; Mostrar documento</code> e insértalos como
-        subdocumentos. Modifica uno de ellos por separado y comprueba que el cambio
+        subdocumentos.</span><span class="v-writer">Con el dossier abierto, <code>Archivo &gt; Enviar &gt;
+        Crear patrón de documento</code>: Writer parte cada <em>Título 1</em> en un subdocumento.
+        Ábrelo desde el Navegador con <em>Editar</em>.</span> Modifica uno de ellos por separado y comprueba que el cambio
         aparece en el maestro.</li>
       </ol>
     </div>
@@ -249,21 +422,22 @@
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_E24.zip</code>. En su raíz:</p>
       <div class="aula-tabla"><table class="entrega-nombres">
         <thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Ejercicio</th></tr></thead>
-        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E24.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_plantilla.dotx</code></td><td><code>&lt;usuario&gt;_a01.dotx</code></td><td>2.4.1</td></tr><tr><td><code>cv_v4.docx</code></td><td><code>&lt;usuario&gt;_a03.docx</code></td><td>2.4.2 – 2.4.3</td></tr><tr><td><code>dossier_v1.docx</code></td><td><code>&lt;usuario&gt;_a06.docx</code></td><td>2.4.4 – 2.4.6</td></tr></tbody>
+        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E24.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_plantilla.<span class="v-word">dotx</span><span class="v-writer">ott</span></code></td><td><code>&lt;usuario&gt;_a01.<span class="v-word">dotx</span><span class="v-writer">ott</span></code></td><td>2.4.1</td></tr><tr><td><code>cv_v4.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a03.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.4.2 – 2.4.3</td></tr><tr><td><code>dossier_v1.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a06.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.4.4 – 2.4.6</td></tr></tbody>
       </table></div>
       <p class="entrega-sub">Cambia el nombre solo a las copias que metes en el ZIP: en tu carpeta de trabajo los archivos conservan su nombre.</p>
       <h4>Capturas que no pueden faltar en la memoria</h4>
-      <ul class="entrega-lista"><li>2.4.1: tu plantilla en Archivo › Nuevo › Personal</li><li>2.4.2: la barra de título con «Documento1»</li><li>2.4.3: el CV en vista Esquema, nivel 1</li><li>2.4.4: el dossier en vista Esquema, nivel 2</li><li>2.4.5: la tabla de contenido después de actualizarla</li></ul>
-      <p class="entrega-ojo"><strong>La plantilla no está en tu carpeta.</strong> Word la guarda en la carpeta de plantillas personales. Para entregarla, en el Explorador abre <code>Documentos\Plantillas personalizadas de Office</code> y copia <code>cv_plantilla.dotx</code> a <code>Tema2_CV</code>. Cópiala, no la muevas: si la quitas de ahí, deja de salir en <em>Archivo › Nuevo › Personal</em>.</p>
+      <ul class="entrega-lista"><li>2.4.1: tu plantilla en <span class="v-word">Archivo › Nuevo › Personal</span><span class="v-writer">el gestor de plantillas, en Mis plantillas</span></li><li>2.4.2: la barra de título con «<span class="v-word">Documento1</span><span class="v-writer">Sin título 1</span>»</li><li>2.4.3: el CV <span class="v-word">en vista Esquema</span><span class="v-writer">en el Navegador</span>, nivel 1</li><li>2.4.4: el dossier <span class="v-word">en vista Esquema</span><span class="v-writer">en el Navegador</span>, nivel 2</li><li>2.4.5: <span class="v-word">la tabla de contenido</span><span class="v-writer">el sumario</span> después de actualizarlo</li></ul>
+      <p class="entrega-ojo v-word"><strong>La plantilla no está en tu carpeta.</strong> Word la guarda en la carpeta de plantillas personales. Para entregarla, en el Explorador abre <code>Documentos\Plantillas personalizadas de Office</code> y copia <code>cv_plantilla.dotx</code> a <code>Tema2_CV</code>. Cópiala, no la muevas: si la quitas de ahí, deja de salir en <em>Archivo › Nuevo › Personal</em>.</p>
+      <p class="entrega-ojo v-writer"><strong>La plantilla no está en tu carpeta.</strong> Writer la guarda en su carpeta de plantillas, dentro de tu perfil. Para entregarla, en <code>Archivo › Plantillas › Gestionar plantillas</code> haz clic derecho sobre <em>cv_plantilla</em> &gt; <em>Exportar</em> y elige <code>Tema2_CV</code>. Exportar hace una copia: la plantilla sigue saliendo en <em>Mis plantillas</em>.</p>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li><code>cv_plantilla.dotx</code> es una plantilla de verdad (tipo .dotx al guardar) y lleva rótulos en lugar de tus datos.</li>
-        <li><code>cv_v4.docx</code> está creado desde la plantilla, con tus datos y con un apartado cambiado de sitio en la vista Esquema.</li>
-        <li>En el dossier, las secciones tienen <em>Título 1</em> y los subapartados <em>Título 2</em>. En Esquema a nivel 2 ves el índice del documento.</li>
+        <li><code>cv_plantilla.<span class="v-word">dotx</span><span class="v-writer">ott</span></code> es una plantilla de verdad (<span class="v-word">tipo .dotx al guardar</span><span class="v-writer">guardada con «Guardar como plantilla»</span>) y lleva rótulos en lugar de tus datos.</li>
+        <li><code>cv_v4.<span class="v-word">docx</span><span class="v-writer">odt</span></code> está creado desde la plantilla, con tus datos y con un apartado cambiado de sitio <span class="v-word">en la vista Esquema</span><span class="v-writer">desde el Navegador</span>.</li>
+        <li>En el dossier, las secciones tienen <em>Título 1</em> y los subapartados <em>Título 2</em>. <span class="v-word">En Esquema</span><span class="v-writer">En el Navegador</span> a nivel 2 ves el índice del documento.</li>
         <li>Cada sección empieza en página nueva gracias al estilo, no a saltos manuales.</li>
-        <li>La palabra «Índice» está en <em>Normal</em> y la tabla de contenido incluye el Proyecto 5 con sus números de página.</li>
-        <li>Hay al menos tres imágenes con título «Ilustración N», un índice de figuras, una referencia cruzada en Conclusiones y una nota al pie en el Proyecto 4.</li>
-        <li>Has actualizado la tabla de contenido al final.</li>
+        <li><span class="v-word">La palabra «Índice» está en <em>Normal</em> y la tabla de contenido</span><span class="v-writer">El título «Índice» está en el propio sumario (no se incluye a sí mismo) y el sumario</span> incluye el Proyecto 5 con sus números de página.</li>
+        <li>Hay al menos tres imágenes con <span class="v-word">título</span><span class="v-writer">leyenda</span> «Ilustración N», un índice de figuras, una referencia cruzada en Conclusiones y una nota al pie en el Proyecto 4.</li>
+        <li>Has actualizado <span class="v-word">la tabla de contenido</span><span class="v-writer">el sumario</span> al final.</li>
       </ul>
       <h4>Cómo debe quedar</h4>
       <div class="entrega-ejemplos">
@@ -286,7 +460,7 @@
             <div>Conclusiones<span>8</span></div>
             <div>Fuentes y recursos consultados<span>9</span></div>
           </div>
-          <figcaption>tabla de contenido actualizada con el Proyecto 5. Tus números de página pueden ser otros.</figcaption>
+          <figcaption><span class="v-word">tabla de contenido actualizada</span><span class="v-writer">sumario actualizado</span> con el Proyecto 5. Tus números de página pueden ser otros.</figcaption>
         </figure>
         <figure class="mal">
           <div class="hoja indice">

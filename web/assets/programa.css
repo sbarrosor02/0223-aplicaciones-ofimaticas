@@ -1,0 +1,51 @@
+/* Word o LibreOffice Writer (0223, Tema 2, desde el 15/12/2026).
+   Solo de este repositorio: 0221 no lo usa.
+
+   Marcado en las páginas:
+     <span class="v-word">…</span><span class="v-writer">…</span>   dentro de una frase
+     <p|li|div class="v-word">…</p> <p|li|div class="v-writer">…</p> bloques enteros
+   programa.js pone data-programa="word" o "writer" en <html> y oculta la otra versión.
+   Sin JavaScript (y en el PDF de teoría, que usa data-programa="ambos") se ven las dos,
+   cada una con su etiqueta. */
+
+html[data-programa="writer"] .v-word,
+html[data-programa="word"] .v-writer { display: none !important; }
+.v-word:empty, .v-writer:empty { display: none !important; }   /* lo que solo existe en un programa */
+
+/* Las dos a la vista: etiqueta delante de cada versión */
+html:not([data-programa="word"]):not([data-programa="writer"]) :is(.v-word, .v-writer):not(tr)::before {
+  display: inline-block;
+  margin-right: .35em;
+  padding: 0 .4em;
+  border-radius: 4px;
+  font: 700 .72rem/1.5 system-ui, sans-serif;
+  letter-spacing: .02em;
+  vertical-align: .1em;
+  color: #fff;
+}
+html:not([data-programa="word"]):not([data-programa="writer"]) .v-word::before { content: "Word"; background: #2b579a; }
+html:not([data-programa="word"]):not([data-programa="writer"]) .v-writer::before { content: "Writer"; background: #187a3c; }
+html:not([data-programa="word"]):not([data-programa="writer"]) span.v-word + span.v-writer { margin-left: .4em; }
+
+/* Selector */
+.programa-elige {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem;
+  margin: .9rem 0 1.1rem; padding: .6rem .8rem;
+  background: var(--fondo-suave, #f4f6f8); border: 1px solid var(--linea, #d9dee4); border-radius: 10px;
+}
+.programa-elige p { margin: 0; font-size: .92rem; color: var(--tinta-suave, #556070); flex: 1 1 14rem; }
+.programa-elige p strong { color: var(--tinta, #1b1f24); }
+.programa-elige .programa-botones { display: inline-flex; border: 1px solid var(--linea, #d9dee4); border-radius: 99px; overflow: hidden; background: #fff; }
+.programa-elige button {
+  font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+  border: 0; background: transparent; color: var(--tinta, #1b1f24);
+  padding: .35rem .85rem; min-height: 2.2rem;
+}
+.programa-elige button + button { border-left: 1px solid var(--linea, #d9dee4); }
+.programa-elige button[aria-pressed="true"][data-programa="writer"] { background: #187a3c; color: #fff; }
+.programa-elige button[aria-pressed="true"][data-programa="word"] { background: #2b579a; color: #fff; }
+.programa-elige button:focus-visible { outline: 3px solid var(--acento, #1f5c8f); outline-offset: -3px; }
+
+@media print {
+  .programa-elige { display: none; }
+}

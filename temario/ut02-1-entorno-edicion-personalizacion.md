@@ -1,7 +1,7 @@
 ---
 modulo: "0223"
 ut: "2.1"
-titulo: "Entorno, edición avanzada y personalización de Word"
+titulo: "Entorno, edición avanzada y personalización de Word y Writer"
 ra: ["RA2"]
 ce: ["RA2.a"]
 horas: 8
@@ -9,6 +9,11 @@ evaluacion: 1
 ---
 
 # Tema 2.1 · Entorno, edición avanzada y personalización de Word
+
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
 
 > Primer subtema del Tema 2 (RA2). Arranca donde se quedó el diagnóstico del
 > Tema 0: aquí no se explica qué es un procesador de textos, sino cómo

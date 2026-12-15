@@ -10,6 +10,11 @@ evaluacion: 1
 
 # Tema 2.0 · Repaso: primer documento y edición básica
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
+
 > Repaso, no evalúa ningún CE de RA2 y no cuenta para la nota. No son horas
 > oficiales de la programación del Tema 2 (que asigna 60 sesiones a RA2 desde
 > el subtema 2.1): es tiempo extra de nivelación, igual que el Tema 0 lo es

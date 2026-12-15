@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -36,60 +38,67 @@
 
     <div class="tarjeta">
       <p><strong>Documento de partida (descarga).</strong> Puedes hacer estos
-      ejercicios sobre tu propio <code>cv_borrador.docx</code> o, si lo prefieres
+      ejercicios sobre tu propio <code>cv_borrador.<span class="v-word">docx</span><span class="v-writer">odt</span></code> o, si lo prefieres
       —o lo has perdido—, sobre este modelo <strong>en bruto</strong> (sin ningún
       formato) ya preparado:</p>
-      <p><a href="../descargas/cv-datos-sin-formato.docx" download>⬇ Descargar
+      <p class="v-word"><a href="../descargas/cv-datos-sin-formato.docx" download>⬇ Descargar
       <code>cv-datos-sin-formato.docx</code></a> — ábrelo en Word, guárdalo en tu
       carpeta <code>Tema2_CV</code> y sustituye los datos de ejemplo por los tuyos
       cuando quieras. Viene todo en estilo <em>Normal</em> justo para que seas tú
       quien le dé el formato.</p>
+      <p class="v-writer"><a href="../descargas/cv-datos-sin-formato.odt" download>⬇ Descargar
+      <code>cv-datos-sin-formato.odt</code></a> — ábrelo en Writer, guárdalo en tu carpeta
+      <code>Tema2_CV</code> y sustituye los datos de ejemplo por los tuyos cuando quieras.
+      Viene todo sin estilos de título justo para que seas tú quien le dé el formato.</p>
     </div>
 
     <h3>Ejercicio 2.2.1 · Da estructura con estilos (esto va primero)</h3>
-    <p>Los temas, el panel de navegación y —más adelante— el índice automático
+    <p><span class="v-word">Los temas, el panel de navegación</span><span class="v-writer">Los estilos cargados de una plantilla, el Navegador</span> y —más adelante— el índice automático
     solo funcionan si el documento tiene <strong>estilos</strong>. Por eso se
     empieza por aquí y no por los colores.</p>
     <ol>
-      <li>Abre tu CV (<code>cv_borrador.docx</code>) o el modelo descargado.</li>
+      <li>Abre tu CV (<code>cv_borrador.<span class="v-word">docx</span><span class="v-writer">odt</span></code>) o el modelo descargado.</li>
       <li>Haz clic en cualquier punto de la línea «Currículum vitae» (no hace
-      falta seleccionarla entera: basta con tener el cursor dentro). En
-      <code>Inicio &gt; Estilos</code> pulsa <em>Título</em>.</li>
-      <li>Haz clic en «Datos personales» y aplícale <em>Título 1</em>. Repite con
+      falta seleccionarla entera: basta con tener el cursor dentro). <span class="v-word">En
+      <code>Inicio &gt; Estilos</code> pulsa <em>Título</em>.</span><span class="v-writer">En el menú
+      <code>Estilos</code> elige <em>Título general</em>.</span></li>
+      <li>Haz clic en «Datos personales» y aplícale <em>Título 1</em><span class="v-word"></span><span class="v-writer"> (<code>Ctrl+1</code>)</span>. Repite con
       cada apartado: Objetivo profesional, Formación, Experiencia, Competencias,
       Idiomas y Otros datos. El texto de debajo (tus datos) se queda en
-      <em>Normal</em>.</li>
-      <li>Abre <code>Vista &gt; Panel de navegación</code>. Ahora <strong>sí</strong>
+      <span class="v-word"><em>Normal</em></span><span class="v-writer">su estilo de texto</span>.</li>
+      <li>Abre <span class="v-word"><code>Vista &gt; Panel de navegación</code></span><span class="v-writer">el Navegador (<code>F5</code>) y despliega <em>Títulos</em></span>. Ahora <strong>sí</strong>
       aparece la lista de apartados (en el bloque 2.0 estaba vacía porque no había
-      estilos). Haz clic en «Idiomas»: Word salta ahí. Esa lista se ha generado
+      estilos). Haz <span class="v-word">clic</span><span class="v-writer">doble clic</span> en «Idiomas»: <span class="v-word">Word</span><span class="v-writer">Writer</span> salta ahí. Esa lista se ha generado
       sola gracias a los estilos de título.</li>
-      <li>Guarda con <code>Ctrl+G</code>.</li>
+      <li>Guarda con <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span>.</li>
     </ol>
     <div class="aviso">
       <strong>Recuerda por qué importa.</strong> Aplicar un estilo no solo cambia
-      el aspecto: <em>etiqueta</em> la función del texto. Por eso el panel se ha
-      llenado y por eso, dentro de un momento (2.2.5), un tema podrá reestilizar
+      el aspecto: <em>etiqueta</em> la función del texto. Por eso <span class="v-word">el panel</span><span class="v-writer">el Navegador</span> se ha
+      llenado y por eso, dentro de un momento (2.2.5), <span class="v-word">un tema</span><span class="v-writer">una plantilla de estilos</span> podrá reestilizar
       todo el CV de golpe.
     </div>
 
     <h3>Ejercicio 2.2.2 · Formato de carácter y copiar formato</h3>
     <p>Ahora el aspecto de las letras. De paso practicas la brocha
-    <em>Copiar formato</em>, que ahorra muchísimo tiempo.</p>
+    <em><span class="v-word">Copiar formato</span><span class="v-writer">Clonar formato</span></em>, que ahorra muchísimo tiempo.</p>
     <ol>
-      <li>Pulsa <code>Ctrl+E</code> (seleccionar todo). En
-      <code>Inicio &gt; Fuente</code> elige una tipografía legible (Aptos, Calibri
-      o Arial) y tamaño 11. Haz clic fuera para deseleccionar.</li>
+      <li>Pulsa <span class="v-word"><code>Ctrl+E</code></span><span class="v-writer"><code>Ctrl+A</code></span> (seleccionar todo). En
+      <span class="v-word"><code>Inicio &gt; Fuente</code> elige una tipografía legible (Aptos, Calibri
+      o Arial)</span><span class="v-writer">la barra <em>Formato</em> elige una tipografía legible (Carlito, Liberation Sans
+      o Arial)</span> y tamaño 11. Haz clic fuera para deseleccionar.</li>
       <li>Selecciona la línea de tu nombre. Ponla en <strong>negrita</strong>
-      (<code>Ctrl+N</code>) y tamaño 16.</li>
-      <li>Con el nombre aún seleccionado, ve a <code>Inicio &gt; Fuente &gt;
-      Cambiar mayúsculas y minúsculas &gt; MAYÚSCULAS</code> (o pulsa
+      (<span class="v-word"><code>Ctrl+N</code></span><span class="v-writer"><code>Ctrl+B</code></span>) y tamaño 16.</li>
+      <li>Con el nombre aún seleccionado, ve a <span class="v-word"><code>Inicio &gt; Fuente &gt;
+      Cambiar mayúsculas y minúsculas &gt; MAYÚSCULAS</code></span><span class="v-writer"><code>Formato &gt; Texto &gt; MAYÚSCULAS</code></span> (o pulsa
       <code>Mayús+F3</code> hasta que quede en mayúsculas).</li>
       <li>Selecciona la línea «Datos de contacto…» y ponla en <em>cursiva</em>
-      (<code>Ctrl+K</code>) y, si quieres, con un color de fuente gris.</li>
+      (<span class="v-word"><code>Ctrl+K</code></span><span class="v-writer"><code>Ctrl+I</code></span>) y, si quieres, con un color de fuente gris.</li>
       <li><strong>Copiar formato:</strong> pon en negrita la fecha del principio
       de la primera línea de «Experiencia» (por ejemplo «Julio 2025»). Con esa
-      fecha seleccionada, haz <strong>doble clic</strong> en <em>Copiar
-      formato</em> (la brocha, grupo Portapapeles): el cursor se convierte en
+      fecha seleccionada, haz <strong>doble clic</strong> en <span class="v-word"><em>Copiar
+      formato</em> (la brocha, grupo Portapapeles)</span><span class="v-writer"><em>Clonar
+      formato</em> (la brocha, barra Estándar)</span>: el cursor se convierte en
       brocha. Pásala por la fecha de las demás líneas de Experiencia y Formación
       para ponerlas todas en negrita de una vez. Pulsa <code>Esc</code> (o clic de
       nuevo en la brocha) para soltarla.</li>
@@ -103,11 +112,14 @@
       <li>Haz clic dentro del párrafo de «Objetivo profesional» y pulsa
       <em>Justificar</em> (<code>Ctrl+J</code>): el texto se reparte de margen a
       margen.</li>
-      <li>Pulsa <code>Ctrl+E</code> (todo). En <code>Inicio &gt; Párrafo &gt;
+      <li>Pulsa <span class="v-word"><code>Ctrl+E</code></span><span class="v-writer"><code>Ctrl+A</code></span> (todo). <span class="v-word">En <code>Inicio &gt; Párrafo &gt;
       Espaciado entre líneas y párrafos</code> pon interlineado <strong>1,15</strong>
-      y añade un pequeño espaciado después del párrafo. Deselecciona.</li>
+      y añade un pequeño espaciado después del párrafo.</span><span class="v-writer">En <code>Formato &gt; Espaciado</code> elige
+      <em>Interlineado: 1,15</em>, y en <code>Formato &gt; Párrafo… &gt; Sangrías y
+      espaciado</code> añade un pequeño espacio <em>Bajo el párrafo</em> (por ejemplo,
+      0,20 cm).</span> Deselecciona.</li>
       <li>Selecciona las líneas de tus estudios en «Formación» y pulsa
-      <em>Aumentar sangría</em> (grupo Párrafo) una vez, para que queden algo
+      <em>Aumentar sangría</em> (<span class="v-word">grupo Párrafo</span><span class="v-writer">barra Formato</span>) una vez, para que queden algo
       metidas respecto al título del apartado. Repite en «Experiencia».</li>
       <li>Guarda.</li>
     </ol>
@@ -116,10 +128,11 @@
     <p>Dos formas de ordenar información: listas (para enumerar) y tabulaciones
     (para alinear en columnas sin montar una tabla).</p>
     <ol>
-      <li>Selecciona las cuatro líneas de «Competencias» y pulsa <em>Viñetas</em>
-      (<code>Inicio &gt; Párrafo</code>). Se convierten en una lista con viñetas:
+      <li>Selecciona las cuatro líneas de «Competencias» y pulsa <span class="v-word"><em>Viñetas</em>
+      (<code>Inicio &gt; Párrafo</code>)</span><span class="v-writer"><em>Lista no ordenada</em>
+      (barra Formato, o <code>Formato &gt; Listas</code>)</span>. Se convierten en una lista con viñetas:
       son elementos sin orden, por eso viñetas y no números.</li>
-      <li>Activa la regla en <code>Vista &gt; Mostrar &gt; Regla</code>.</li>
+      <li>Activa la regla en <span class="v-word"><code>Vista &gt; Mostrar &gt; Regla</code></span><span class="v-writer"><code>Ver &gt; Reglas &gt; Reglas</code> (<code>Ctrl+Mayús+R</code>)</span>.</li>
       <li>Vas a alinear los idiomas en dos columnas. En cada línea de «Idiomas»,
       coloca el cursor tras el idioma, borra los dos puntos y el espacio
       («Español: nativo» → «Español», <code>Tab</code>, «nativo») y pulsa
@@ -138,9 +151,10 @@
       alinear dos o tres columnas cortas sin la complejidad de una tabla.</p>
     </div>
 
-    <h3>Ejercicio 2.2.5 · Formato de página: tema, portada, numeración y marca de agua</h3>
+    <h3>Ejercicio 2.2.5 · Formato de página: <span class="v-word">tema</span><span class="v-writer">estilos de plantilla</span>, portada, numeración y marca de agua</h3>
     <p>Ahora damos formato a la hoja y al documento entero. Aquí se ve la
     recompensa de haber puesto estilos en 2.2.1.</p>
+    <div class="v-word">
     <ol>
       <li><strong>Tema:</strong> <code>Diseño &gt; Temas</code> y elige uno.
       Fíjate en que cambian de golpe las fuentes y los colores de <em>todo</em> el
@@ -158,10 +172,34 @@
       quitarás con <em>Quitar marca de agua</em>.</li>
       <li>Guarda.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li><strong>Estilos de una plantilla:</strong> <code>Estilos &gt; Cargar estilos desde
+      plantilla…</code>. En <em>Categorías</em> elige <em>Estilos</em>, elige una de sus
+      plantillas, marca <em>Texto</em> y <em>Sobrescribir</em> y pulsa <em>Aceptar</em>. Fíjate en
+      que cambian de golpe las fuentes de <em>todos</em> los títulos del CV. Esto solo ocurre
+      porque aplicaste estilos; si fuera texto plano, no cambiaría nada. (Si no te gusta,
+      <code>Ctrl+Z</code> y prueba otra.)</li>
+      <li><strong>Portada:</strong> <code>Formato &gt; Portada…</code>, marca <em>Insertar
+      portadas nuevas</em> (1, al inicio del documento) y <em>Restablecer numeración de páginas
+      tras las portadas</em>, y pulsa <em>Aceptar</em>. Se añade una página al principio, sin
+      cabecera ni pie. Escribe en ella <em>Currículum vitae</em>, tu nombre y la fecha
+      (<code>Insertar &gt; Campo &gt; Fecha</code>), centrados y con tamaño grande.</li>
+      <li><strong>Numeración:</strong> ve a la segunda página y <code>Insertar &gt; Número de
+      página…</code>. Elige que vaya en la <em>Parte inferior de la página (pie)</em>, centrado,
+      y marca <em>Incluir total de páginas</em>. Se numeran las páginas como «1 de 2».</li>
+      <li><strong>Marca de agua:</strong> <code>Formato &gt; Marca de agua…</code>, escribe
+      <code>BORRADOR</code> en <em>Texto</em> y acepta. Aparece de fondo en las páginas; cuando
+      el CV esté terminado la quitarás borrando el texto en ese mismo cuadro.</li>
+      <li>Guarda.</li>
+    </ol>
+    </div>
 
     <h3>Ejercicio 2.2.6 · Afinar: estilo propio, numeración automática y PDF</h3>
     <p>El toque profesional: que la numeración de apartados se lleve sola, que la
     portada no cuente como página 1 y dejar el CV listo para enviar.</p>
+    <div class="v-word">
     <ol>
       <li><strong>Numeración automática de apartados:</strong> haz clic en un
       apartado (tiene Título 1). En <code>Inicio &gt; Párrafo &gt; Lista
@@ -184,6 +222,29 @@
       <li>Guarda también la versión de trabajo con <code>Archivo &gt; Guardar
       como &gt; cv_v3.docx</code>. Ya tienes tu currículum con formato completo.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li><strong>Numeración automática de apartados:</strong> <code>Herramientas &gt;
+      Numeración de títulos…</code>. Con el <em>Nivel</em> 1 seleccionado, en <em>Número</em>
+      elige <em>1, 2, 3, …</em> y acepta. <em>Todos</em> los apartados con Título 1 se numeran
+      solos (1, 2, 3…); si algún día añades subapartados con Título 2 y les das número en el
+      nivel 2, se numerarán 1.1, 1.2… sin que escribas nada.</li>
+      <li><strong>Portada sin número:</strong> compruébalo. La portada que insertaste con
+      <code>Formato &gt; Portada…</code> usa el estilo de página <em>Primera página</em>, que no
+      tiene pie, y la numeración empieza en 1 en la página siguiente. (Cuando hay que cambiar la
+      numeración a mitad de un documento largo, la herramienta general es el <em>salto manual
+      con otro estilo de página</em>, como viste en la teoría.)</li>
+      <li><strong>Vista previa:</strong> <code>Archivo &gt; Previsualizar impresión</code>
+      (<code>Ctrl+Mayús+O</code>). Repásala página a página y ciérrala con <em>Cerrar
+      vista previa</em>.</li>
+      <li><strong>Guardar en PDF:</strong> <code>Archivo &gt; Exportar a &gt; Exportar a
+      PDF…</code>, deja las opciones como están, pulsa <em>Exportar</em> y guarda
+      <code>cv.pdf</code> en <code>Tema2_CV</code>: es el formato en el que se envía un CV.</li>
+      <li>Guarda también la versión de trabajo con <code>Archivo &gt; Guardar como &gt;
+      cv_v3.odt</code>. Ya tienes tu currículum con formato completo.</li>
+    </ol>
+    </div>
 
     <div class="tarjeta">
       <p><strong>Reto de ampliación (opcional).</strong> Si has terminado con
@@ -192,16 +253,17 @@
       <ol>
         <li>Da a un apartado el aspecto que más te guste y, en lugar de repetirlo
         a mano en los demás, haz que <em>todos</em> cambien a la vez con
-        <em>Actualizar Título 1 para que coincida con la selección</em>.</li>
+        <em><span class="v-word">Actualizar Título 1 para que coincida con la selección</span><span class="v-writer">Estilos &gt; Actualizar estilo seleccionado</span></em>.</li>
         <li>Crea un <strong>estilo de carácter</strong> propio (por ejemplo
         «Destacado CV») y aplícalo solo a palabras sueltas de tu experiencia, sin
         que afecte al párrafo entero.</li>
-        <li>Guarda tu combinación como un <strong>conjunto de estilos</strong>
-        nuevo (pestaña <code>Diseño</code>) para poder reutilizarla en otros
-        documentos.</li>
+        <li>Guarda tu combinación <span class="v-word">como un <strong>conjunto de estilos</strong>
+        nuevo (pestaña <code>Diseño</code>)</span><span class="v-writer">como una <strong>plantilla</strong> (<code>Archivo &gt;
+        Plantillas &gt; Guardar como plantilla…</code>)</span> para poder reutilizarla en otros
+        documentos<span class="v-word"></span><span class="v-writer"> con <em>Cargar estilos desde plantilla</em></span>.</li>
         <li>Repasa el CV y asegúrate de que ningún título de apartado se queda
-        solo al final de una página (pista: <em>Conservar con el siguiente</em>,
-        en <code>Párrafo &gt; Líneas y saltos de página</code>).</li>
+        solo al final de una página (pista: <em><span class="v-word">Conservar con el siguiente</span><span class="v-writer">Mantener junto al párrafo siguiente</span></em>,
+        en <code><span class="v-word">Párrafo &gt; Líneas y saltos de página</span><span class="v-writer">Formato &gt; Párrafo &gt; Flujo del texto</span></code>).</li>
       </ol>
     </div>
 
@@ -211,35 +273,35 @@
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_E22.zip</code>. En su raíz:</p>
       <div class="aula-tabla"><table class="entrega-nombres">
         <thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Ejercicio</th></tr></thead>
-        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E22.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_v3.docx</code></td><td><code>&lt;usuario&gt;_a06.docx</code></td><td>2.2.1 – 2.2.6</td></tr><tr><td><code>cv.pdf</code></td><td><code>&lt;usuario&gt;_a06.pdf</code></td><td>2.2.6</td></tr></tbody>
+        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E22.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_v3.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a06.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.2.1 – 2.2.6</td></tr><tr><td><code>cv.pdf</code></td><td><code>&lt;usuario&gt;_a06.pdf</code></td><td>2.2.6</td></tr></tbody>
       </table></div>
       <p class="entrega-sub">Cambia el nombre solo a las copias que metes en el ZIP: en tu carpeta de trabajo los archivos conservan su nombre.</p>
       <h4>Capturas que no pueden faltar en la memoria</h4>
-      <ul class="entrega-lista"><li>2.2.1: el panel de navegación con tus apartados</li><li>2.2.4: la regla con la tabulación a 4 cm y las marcas ¶</li><li>2.2.6: la vista previa de impresión</li></ul>
+      <ul class="entrega-lista"><li>2.2.1: <span class="v-word">el panel de navegación</span><span class="v-writer">el Navegador</span> con tus apartados</li><li>2.2.4: la regla con la tabulación a 4 cm y las marcas ¶</li><li>2.2.6: la vista previa de impresión</li></ul>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li>«Currículum vitae» tiene el estilo <em>Título</em> y los siete apartados el estilo <em>Título 1</em>. El panel de navegación los muestra todos.</li>
-        <li>Los apartados se numeran solos (1, 2, 3…) con la lista multinivel. Si haces clic en un número y se selecciona como texto, lo escribiste a mano.</li>
+        <li>«Currículum vitae» tiene el estilo <em><span class="v-word">Título</span><span class="v-writer">Título general</span></em> y los siete apartados el estilo <em>Título 1</em>. <span class="v-word">El panel de navegación</span><span class="v-writer">El Navegador</span> los muestra todos.</li>
+        <li>Los apartados se numeran solos (1, 2, 3…) con <span class="v-word">la lista multinivel</span><span class="v-writer">la numeración de títulos</span>. Si haces clic en un número y se selecciona como texto, lo escribiste a mano.</li>
         <li>Fuente legible a 11 pt; tu nombre en negrita, 16 pt y MAYÚSCULAS; la línea de contacto en cursiva; las fechas en negrita.</li>
         <li>Objetivo profesional justificado, interlineado 1,15 y sangría en Formación y Experiencia.</li>
         <li>Competencias con viñetas.</li>
         <li>Idiomas alineados con <strong>una</strong> tabulación a 4 cm: con ¶ ves una sola flecha → entre idioma y nivel.</li>
-        <li>Tema aplicado, portada con título, autor y fecha, marca de agua BORRADOR y pie «Página X de Y».</li>
+        <li><span class="v-word">Tema aplicado</span><span class="v-writer">Estilos cargados de una plantilla</span>, portada con título, autor y fecha, marca de agua BORRADOR y pie <span class="v-word">«Página X de Y»</span><span class="v-writer">«X de Y»</span>.</li>
         <li>La portada no lleva número de página.</li>
       </ul>
       <h4>Cómo debe quedar</h4>
       <div class="entrega-ejemplos">
         <figure class="bien">
           <div class="panel-word">
-            <b>Navegación</b><br>1 Datos personales<br>2 Objetivo profesional<br>3 Formación<br>4 Experiencia<br>5 Competencias<br>6 Idiomas<br>7 Otros datos
+            <b><span class="v-word">Navegación</span><span class="v-writer">Navegador · Títulos</span></b><br>1 Datos personales<br>2 Objetivo profesional<br>3 Formación<br>4 Experiencia<br>5 Competencias<br>6 Idiomas<br>7 Otros datos
           </div>
-          <figcaption>el panel de navegación lista los apartados numerados.</figcaption>
+          <figcaption><span class="v-word">el panel de navegación</span><span class="v-writer">el Navegador</span> lista los apartados numerados.</figcaption>
         </figure>
         <figure class="mal">
           <div class="panel-word">
-            <b>Navegación</b><br><i style="color:#666">Cree un panel de navegación interactivo para su documento…</i>
+            <b><span class="v-word">Navegación</span><span class="v-writer">Navegador · Títulos</span></b><br><i style="color:#666"><span class="v-word">Cree un panel de navegación interactivo para su documento…</span><span class="v-writer">(sin títulos)</span></i>
           </div>
-          <figcaption>panel vacío: los títulos están en <em>Normal</em> con negrita puesta a mano.</figcaption>
+          <figcaption><span class="v-word">panel vacío</span><span class="v-writer">lista vacía</span>: los títulos están en <span class="v-word"><em>Normal</em></span><span class="v-writer">estilo de texto</span> con negrita puesta a mano.</figcaption>
         </figure>
         <figure>
           <div class="hoja">
@@ -254,7 +316,7 @@
             <p><i style="color:#666">Datos de contacto: lucia.martin@correo.es · 600 123 456</i></p>
             <p class="t1" style="margin-top:.4rem">4 Experiencia</p>
             <p style="padding-left:1rem"><b>Julio 2025</b> Monitor de campamento, Ayto. de Cabezuela</p>
-            <p class="pie" style="margin-top:.5rem;font-style:normal;color:#666">Página 2 de 3</p>
+            <p class="pie" style="margin-top:.5rem;font-style:normal;color:#666"><span class="v-word">Página 2 de 3</span><span class="v-writer">1 de 2</span></p>
           </div>
           <figcaption>cabecera, apartado con sangría y fecha en negrita, y pie con número de página.</figcaption>
         </figure>

@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -41,8 +43,9 @@
     <em>bajar una línea dentro del mismo párrafo</em>, que es la base de todo lo
     que viene después.</p>
     <ol>
-      <li>Abre Word. Si aparece la pantalla de inicio, haz clic en
-      <em>Documento en blanco</em>. Se abre una hoja vacía con el cursor
+      <li><span class="v-word">Abre Word. Si aparece la pantalla de inicio, haz clic en
+      <em>Documento en blanco</em>.</span><span class="v-writer">Abre LibreOffice y, en el Centro de inicio, haz clic en
+      <em>Documento de Writer</em>.</span> Se abre una hoja vacía con el cursor
       parpadeando arriba a la izquierda.</li>
       <li>Escribe <code>Datos personales</code> y pulsa <code>Intro</code>. Con
       <code>Intro</code> creas un <strong>párrafo nuevo</strong>: es el salto
@@ -63,16 +66,17 @@
       <li>Repite el mismo patrón para <code>Experiencia</code> (aunque sea con
       trabajos temporales o esté casi vacía) y para <code>Idiomas</code> (cada
       idioma en su propia línea con <code>Mayús+Intro</code>).</li>
-      <li>Para <em>ver</em> lo que acabas de hacer, activa <em>Mostrar todo</em>
+      <li>Para <em>ver</em> lo que acabas de hacer, <span class="v-word">activa <em>Mostrar todo</em>
       en <code>Inicio &gt; Párrafo</code> (el botón <code>¶</code>, o pulsa
-      <code>Ctrl+(</code>). El símbolo <code>¶</code> marca los
+      <code>Ctrl+(</code>).</span><span class="v-writer">activa <code>Ver &gt; Marcas de formato</code>
+      (el botón <code>¶</code> de la barra Estándar, o <code>Ctrl+F10</code>).</span> El símbolo <code>¶</code> marca los
       <code>Intro</code> (fin de párrafo) y una flecha curva <code>↵</code>
       marca los <code>Mayús+Intro</code> (salto de línea). Cuando lo hayas
       mirado, vuelve a pulsar el botón para ocultarlos.</li>
     </ol>
     <div class="aviso">
       <strong>Todavía sin formato.</strong> Todo el texto va en estilo
-      <em>Normal</em>: nada de negritas, tamaños ni colores. Los estilos, la
+      <span class="v-word"><em>Normal</em></span><span class="v-writer"><em>Estilo de párrafo predeterminado</em></span>: nada de negritas, tamaños ni colores. Los estilos, la
       portada y el formato llegan en el bloque 2.2. Aquí solo se trata de tener
       el contenido escrito y bien separado en párrafos.
     </div>
@@ -97,15 +101,20 @@
       palabra «Formación» y, manteniendo <code>Mayús</code>, clic al final del
       último estudio. Con <code>Mayús</code> + clic seleccionas todo lo que hay
       entre los dos puntos.</li>
-      <li>Pulsa <code>Ctrl+E</code> para seleccionar <strong>todo</strong> el
+      <li>Pulsa <span class="v-word"><code>Ctrl+E</code></span><span class="v-writer"><code>Ctrl+A</code></span> para seleccionar <strong>todo</strong> el
       documento y luego haz clic en cualquier sitio para quitar la
       selección.</li>
-      <li>Abre el <em>Panel de navegación</em> desde
+      <li class="v-word">Abre el <em>Panel de navegación</em> desde
       <code>Vista &gt; Panel de navegación</code> y escribe una palabra tuya
       (por ejemplo, tu localidad) en su buscador: Word te lleva a ella y la
       resalta. La otra parte de este panel —la lista de apartados para saltar de
       uno a otro— solo se llena cuando el documento tiene estilos de título, así
       que la retomarás en el bloque 2.2.</li>
+      <li class="v-writer">Pulsa <code>Ctrl+F</code>: aparece la barra de búsqueda abajo.
+      Escribe una palabra tuya (por ejemplo, tu localidad) y pulsa <code>Intro</code>: Writer te
+      lleva a ella y la selecciona. Abre también el <em>Navegador</em> con <code>F5</code>: su
+      lista de <em>Títulos</em>, para saltar de un apartado a otro, solo se llena cuando el
+      documento tiene estilos de título, así que la retomarás en el bloque 2.2.</li>
     </ol>
 
     <h3>Ejercicio 2.0.3 · Copiar y pegar con criterio</h3>
@@ -119,13 +128,20 @@
       <li>Coloca el cursor al final del documento con <code>Ctrl+Fin</code>,
       pulsa <code>Intro</code> para crear un párrafo nuevo y pega con
       <code>Ctrl+V</code>.</li>
-      <li>Justo después de pegar aparece un pequeño icono de <em>Opciones de
+      <li class="v-word">Justo después de pegar aparece un pequeño icono de <em>Opciones de
       pegado</em>. Ábrelo y fíjate en dos opciones: <em>Mantener formato de
       origen</em> y <em>Mantener solo texto</em>. Pega otra vez usando primero
       una y luego la otra. Ahora se ven casi iguales, porque aún no hay formato;
       cuando el CV tenga estilos (bloque 2.2) la diferencia será evidente y
       volverás aquí a comprobarlo.</li>
-      <li>Abre el <em>Portapapeles</em> con el lanzador de la esquina inferior
+      <li class="v-writer">Writer no pone ningún icono al pegar: decides antes. Pega otra vez
+      con <code>Editar &gt; Pegado especial &gt; Pegado especial…</code>
+      (<code>Ctrl+Mayús+V</code>) y mira la lista de formatos que ofrece; después, con
+      <code>Editar &gt; Pegado especial &gt; Pegar texto sin formato</code>
+      (<code>Ctrl+Alt+Mayús+V</code>). Ahora se ven casi iguales, porque aún no hay formato;
+      cuando el CV tenga estilos (bloque 2.2) la diferencia será evidente y volverás aquí a
+      comprobarlo.</li>
+      <li class="v-word">Abre el <em>Portapapeles</em> con el lanzador de la esquina inferior
       derecha del grupo <code>Inicio &gt; Portapapeles</code>. Verás guardado lo
       último que copiaste. Ciérralo con su aspa.</li>
       <li>Borra todas las copias de prueba con <code>Supr</code>: solo debe
@@ -137,28 +153,30 @@
     hace en un puesto de trabajo: sabiendo dónde, con qué nombre y en qué
     formato.</p>
     <ol>
-      <li>Pulsa <code>Ctrl+G</code> (o el botón <em>Guardar</em> de la barra de
+      <li>Pulsa <span class="v-word"><code>Ctrl+G</code> (o el botón <em>Guardar</em> de la barra de
       acceso rápido). Como es la primera vez, Word abre la pantalla
-      <em>Guardar como</em>.</li>
-      <li>Haz clic en <em>Examinar</em> y navega hasta tu carpeta
+      <em>Guardar como</em>.</span><span class="v-writer"><code>Ctrl+S</code> (o el botón <em>Guardar</em> de la barra Estándar). Como es la
+      primera vez, Writer abre el cuadro <em>Guardar como</em>.</span></li>
+      <li><span class="v-word">Haz clic en <em>Examinar</em> y navega</span><span class="v-writer">Navega</span> hasta tu carpeta
       <code>Tema2_CV</code>.</li>
-      <li>En <em>Nombre de archivo</em> borra lo que proponga Word y escribe
+      <li>En <em>Nombre de archivo</em> borra lo que proponga <span class="v-word">Word</span><span class="v-writer">Writer</span> y escribe
       <code>cv_borrador</code>.</li>
-      <li>Despliega <em>Tipo</em> y comprueba que está <em>Documento de Word
-      (*.docx)</em>. Déjalo así y pulsa <em>Guardar</em>. El nombre del archivo
+      <li>Despliega <em>Tipo</em> y comprueba que está <span class="v-word"><em>Documento de Word
+      (*.docx)</em></span><span class="v-writer"><em>Documento de texto ODF (.odt)</em></span>. Déjalo así y pulsa <em>Guardar</em>. El nombre del archivo
       aparece ahora en la barra de título.</li>
-      <li>Escribe una línea cualquiera más y pulsa otra vez <code>Ctrl+G</code>.
+      <li>Escribe una línea cualquiera más y pulsa otra vez <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span>.
       Fíjate en que esta vez <strong>no</strong> pregunta nada: guarda encima
-      del mismo archivo. Guardar a menudo con <code>Ctrl+G</code> es el mejor
+      del mismo archivo. Guardar a menudo con <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span> es el mejor
       seguro contra un corte de luz.</li>
       <li>Cierra el documento con <code>Archivo &gt; Cerrar</code> y cierra
-      Word.</li>
-      <li>Vuelve a abrir Word y localiza <code>cv_borrador.docx</code> en la
-      lista de <em>Recientes</em> de la pantalla de inicio. Ábrelo: ahí sigue tu
+      <span class="v-word">Word</span><span class="v-writer">LibreOffice</span>.</li>
+      <li><span class="v-word">Vuelve a abrir Word y localiza <code>cv_borrador.docx</code> en la
+      lista de <em>Recientes</em> de la pantalla de inicio.</span><span class="v-writer">Vuelve a abrir LibreOffice y localiza <code>cv_borrador.odt</code> entre las
+      miniaturas del Centro de inicio (o en <code>Archivo &gt; Documentos recientes</code>).</span> Ábrelo: ahí sigue tu
       trabajo.</li>
     </ol>
     <div class="tarjeta">
-      <p><strong>Guardar vs. Guardar como.</strong> <code>Ctrl+G</code>
+      <p><strong>Guardar vs. Guardar como.</strong> <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span>
       (<em>Guardar</em>) escribe encima del archivo actual.
       <code>Archivo &gt; Guardar como</code> crea un archivo <em>nuevo</em> a
       partir del actual, dejando el original intacto: es como harás las copias
@@ -171,16 +189,16 @@
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_E20.zip</code>. En su raíz:</p>
       <div class="aula-tabla"><table class="entrega-nombres">
         <thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Ejercicio</th></tr></thead>
-        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E20.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_borrador.docx</code></td><td><code>&lt;usuario&gt;_a04.docx</code></td><td>2.0.1 – 2.0.4</td></tr></tbody>
+        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E20.pdf</code></td><td>Todos</td></tr><tr><td><code>cv_borrador.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a04.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.0.1 – 2.0.4</td></tr></tbody>
       </table></div>
       <p class="entrega-sub">Cambia el nombre solo a las copias que metes en el ZIP: en tu carpeta de trabajo los archivos conservan su nombre.</p>
       <h4>Capturas que no pueden faltar en la memoria</h4>
-      <ul class="entrega-lista"><li>2.0.1: el documento con ¶ activado</li><li>2.0.3: el menú Opciones de pegado abierto</li><li>2.0.4: tu archivo en la lista de Recientes</li></ul>
+      <ul class="entrega-lista"><li>2.0.1: el documento con ¶ activado</li><li>2.0.3: <span class="v-word">el menú Opciones de pegado abierto</span><span class="v-writer">el cuadro Pegado especial abierto</span></li><li>2.0.4: tu archivo en <span class="v-word">la lista de Recientes</span><span class="v-writer">los documentos recientes</span></li></ul>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li>Se llama exactamente <code>cv_borrador.docx</code> y está en <code>Tema2_CV</code> (no «Documento1» en Documentos).</li>
-        <li>Todo el texto está en estilo <em>Normal</em>, sin negritas, tamaños ni colores.</li>
-        <li>Con <kbd>Ctrl</kbd>+<kbd>(</kbd> ves un ¶ al final de cada apartado y una flecha ↵ entre las líneas de un mismo apartado.</li>
+        <li>Se llama exactamente <code>cv_borrador.<span class="v-word">docx</span><span class="v-writer">odt</span></code> y está en <code>Tema2_CV</code> (no «Documento1» en Documentos).</li>
+        <li>Todo el texto está en estilo <span class="v-word"><em>Normal</em></span><span class="v-writer"><em>Estilo de párrafo predeterminado</em></span>, sin negritas, tamaños ni colores.</li>
+        <li>Con <span class="v-word"><kbd>Ctrl</kbd>+<kbd>(</kbd></span><span class="v-writer"><kbd>Ctrl</kbd>+<kbd>F10</kbd></span> ves un ¶ al final de cada apartado y una flecha ↵ entre las líneas de un mismo apartado.</li>
         <li>Solo hay un bloque «Idiomas»: borraste las copias de prueba del 2.0.3 y la línea de prueba del 2.0.4.</li>
       </ul>
       <h4>Cómo debe quedar</h4>

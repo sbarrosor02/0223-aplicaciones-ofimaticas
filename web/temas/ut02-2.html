@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -54,7 +56,7 @@
   <section>
     <h2 id="apartado-1-formato-de-que-hablamos">1. Formato: de qué hablamos</h2>
     <p>Formato es el <strong>aspecto</strong> del documento, no su contenido. El
-    mismo texto se puede presentar de mil maneras. Word organiza el formato en
+    mismo texto se puede presentar de mil maneras. El procesador organiza el formato en
     niveles, de lo pequeño a lo grande:</p>
     <ul>
       <li><strong>Formato de carácter</strong>: afecta a letras o palabras
@@ -82,20 +84,23 @@
 
   <section>
     <h2 id="apartado-2-formato-de-caracter-la-fuente">2. Formato de carácter (la fuente)</h2>
-    <p>Está en <code>Inicio &gt; grupo Fuente</code>, y también en la pequeña
+    <p class="v-word">Está en <code>Inicio &gt; grupo Fuente</code>, y también en la pequeña
     barra flotante que aparece al seleccionar texto. Si no localizas algún
     botón, en el <a href="mapa-cinta.html">mapa de la cinta</a> tienes los
     grupos <em>Fuente</em> y <em>Párrafo</em> enteros, opción por opción.</p>
+    <p class="v-writer">Está en la barra <em>Formato</em>, en el panel <em>Propiedades</em> de
+    la barra lateral y, completo, en <code>Formato &gt; Carácter…</code> (pestañas
+    <em>Tipo de letra</em>, <em>Efectos tipográficos</em>, <em>Posición</em>…).</p>
     <h3>Tipografía y tamaño</h3>
     <p>La unidad de tamaño es el <strong>punto</strong> (72 pt = 1 pulgada =
     2,54 cm); los tamaños habituales de texto son 10 y 12.</p>
     <h3>Efectos básicos y sus atajos</h3>
     <ul>
-      <li><strong>Negrita</strong> (<code>Ctrl+N</code>),
-      <strong>Cursiva</strong> (<code>Ctrl+K</code>),
-      <strong>Subrayado</strong> (<code>Ctrl+S</code>) y tachado.</li>
-      <li><strong>Subíndice</strong> (<code>Ctrl+=</code>) y
-      <strong>superíndice</strong> (<code>Ctrl++</code>): son los únicos dos que
+      <li><strong>Negrita</strong> (<span class="v-word"><code>Ctrl+N</code></span><span class="v-writer"><code>Ctrl+B</code></span>),
+      <strong>Cursiva</strong> (<span class="v-word"><code>Ctrl+K</code></span><span class="v-writer"><code>Ctrl+I</code></span>),
+      <strong>Subrayado</strong> (<span class="v-word"><code>Ctrl+S</code></span><span class="v-writer"><code>Ctrl+U</code></span>) y tachado.<span class="v-word"></span><span class="v-writer"> Ojo si vienes de Word: en Writer <code>Ctrl+N</code> abre un documento nuevo y <code>Ctrl+S</code> guarda.</span></li>
+      <li><strong>Subíndice</strong> (<span class="v-word"><code>Ctrl+=</code></span><span class="v-writer"><code>Ctrl+Mayús+B</code></span>) y
+      <strong>superíndice</strong> (<span class="v-word"><code>Ctrl++</code></span><span class="v-writer"><code>Ctrl+Mayús+P</code></span>): son los únicos dos que
       no se pueden aplicar a la vez, porque el texto no puede ir arriba y abajo
       al mismo tiempo.</li>
       <li><strong>Color de fuente</strong> y <strong>color de resaltado</strong>
@@ -104,12 +109,15 @@
     <h3>Otras herramientas útiles</h3>
     <ul>
       <li><strong>Cambiar mayúsculas y minúsculas</strong>: tipo oración,
-      minúsculas, MAYÚSCULAS, poner en mayúscula cada palabra… También con
+      minúsculas, MAYÚSCULAS, poner en mayúscula cada palabra…<span class="v-word"></span><span class="v-writer"> (<code>Formato &gt; Texto</code>).</span> También con
       <code>Mayús+F3</code>, que va alternando entre las tres formas.</li>
-      <li><strong>WordArt</strong> (<code>Insertar &gt; Texto</code>): rótulos
+      <li class="v-word"><strong>WordArt</strong> (<code>Insertar &gt; Texto</code>): rótulos
       vistosos predefinidos. Ojo: está a medio camino entre texto e imagen, así
       que el corrector ortográfico no lo revisa.</li>
-      <li><strong>Copiar formato</strong> (la brocha, en el grupo Portapapeles):
+      <li class="v-writer"><strong>Fontwork</strong> (<code>Insertar &gt; Fontwork…</code>):
+      rótulos vistosos predefinidos. Es una forma de dibujo con texto, no texto del
+      documento: se mueve y se redimensiona como una imagen.</li>
+      <li><strong><span class="v-word">Copiar formato</span><span class="v-writer">Clonar formato</span></strong> (la brocha, <span class="v-word">en el grupo Portapapeles</span><span class="v-writer">en la barra Estándar</span>):
       copia el formato de un texto y lo «pinta» sobre otro. Un clic lo aplica una
       vez; <strong>doble clic</strong> en la brocha lo aplica a varios sitios
       seguidos hasta que vuelves a pulsarla.</li>
@@ -118,7 +126,7 @@
 
   <section>
     <h2 id="apartado-3-formato-de-parrafo">3. Formato de párrafo</h2>
-    <p>Está en <code>Inicio &gt; grupo Párrafo</code>. Un párrafo es todo lo que
+    <p>Está en <span class="v-word"><code>Inicio &gt; grupo Párrafo</code></span><span class="v-writer">la barra <em>Formato</em> y, completo, en <code>Formato &gt; Párrafo…</code></span>. Un párrafo es todo lo que
     escribes hasta pulsar <code>Intro</code>, y tiene sus propias características.</p>
     <ul>
       <li><strong>Alineación</strong>: izquierda, centrada, derecha o
@@ -135,7 +143,7 @@
       <li><strong>Con viñetas</strong> cuando no hay orden.</li>
       <li><strong>Numeradas</strong> cuando sí hay una secuencia.</li>
       <li><strong>Multinivel</strong> para listas jerárquicas (apartados y
-      subapartados).</li>
+      subapartados).<span class="v-word"></span><span class="v-writer"> En Writer cualquier lista tiene niveles: <code>Tab</code> baja un nivel y <code>Mayús+Tab</code> lo sube. El aspecto de cada nivel se elige en <code>Formato &gt; Numeración y bolos…</code>.</span></li>
     </ul>
     <p>Se inserta una viñeta o número <strong>por cada párrafo</strong> (por cada
     <code>Intro</code>). Si quieres dos líneas dentro de la misma viñeta, separa
@@ -143,20 +151,20 @@
     <h3>Tabulaciones</h3>
     <p>Son posiciones fijas a las que salta el cursor al pulsar <code>TAB</code>.
     Sirven para alinear texto en columnas. Se colocan en la <strong>regla</strong>
-    (si no la ves, actívala en <code>Vista &gt; Mostrar &gt; Regla</code>)
-    eligiendo el tipo en el cuadradito del extremo izquierdo: izquierda, centrada,
-    derecha, decimal o barra. Afectan solo al párrafo donde se definen.</p>
+    (si no la ves, actívala en <span class="v-word"><code>Vista &gt; Mostrar &gt; Regla</code></span><span class="v-writer"><code>Ver &gt; Reglas &gt; Reglas</code>, <code>Ctrl+Mayús+R</code></span>)
+    eligiendo el tipo en el cuadradito del extremo izquierdo: <span class="v-word">izquierda, centrada,
+    derecha, decimal o barra</span><span class="v-writer">izquierda, derecha, decimal o centrada</span>.<span class="v-word"></span><span class="v-writer"> Con la posición exacta y el carácter de relleno (por ejemplo, puntos), en <code>Formato &gt; Párrafo… &gt; Tabuladores</code>.</span> Afectan solo al párrafo donde se definen.</p>
     <div class="tarjeta">
       <p><strong>Controlar cómo se reparte el texto entre páginas.</strong> En el
-      cuadro <code>Párrafo &gt; Líneas y saltos de página</code> hay tres opciones
+      cuadro <span class="v-word"><code>Párrafo &gt; Líneas y saltos de página</code></span><span class="v-writer"><code>Formato &gt; Párrafo… &gt; Flujo del texto</code></span> hay tres opciones
       que marcan la diferencia entre un documento amateur y uno profesional:</p>
       <ul>
-        <li><strong>Conservar líneas juntas</strong>: un párrafo no se parte con
+        <li><strong><span class="v-word">Conservar líneas juntas</span><span class="v-writer">No dividir párrafo</span></strong>: un párrafo no se parte con
         media parte en una página y media en la siguiente.</li>
-        <li><strong>Conservar con el siguiente</strong>: evita que un
+        <li><strong><span class="v-word">Conservar con el siguiente</span><span class="v-writer">Mantener junto al párrafo siguiente</span></strong>: evita que un
         <em>título</em> se quede solo al pie de una página con su texto empezando
         en la siguiente. Imprescindible en manuales (criterio <em>f</em>).</li>
-        <li><strong>Control de líneas viudas y huérfanas</strong>: impide que una
+        <li><strong><span class="v-word">Control de líneas viudas y huérfanas</span><span class="v-writer">Huérfanas y Viudas</span></strong> (<span class="v-word">una casilla</span><span class="v-writer">dos casillas, con el número mínimo de líneas</span>): impide que una
         sola línea de un párrafo quede aislada al principio o al final de una
         página.</li>
       </ul>
@@ -167,7 +175,7 @@
     <h2 id="apartado-4-formato-de-pagina-y-de-documento">4. Formato de página y de documento</h2>
     <p>Aquí ya no damos formato a una palabra o un párrafo, sino a la hoja y al
     documento entero.</p>
-    <ul>
+    <ul class="v-word">
       <li><strong>Temas</strong> (<code>Diseño &gt; Temas</code>): cambian de
       golpe los <strong>colores, las fuentes y los efectos</strong> de todo el
       documento. Puedes combinarlos por separado con los botones Colores, Fuentes
@@ -192,6 +200,35 @@
       distinto del anterior hay que romper el vínculo con el botón <em>Vincular al
       anterior</em>.</li>
     </ul>
+    <ul class="v-writer">
+      <li><strong>Tema</strong> (<code>Formato &gt; Tema…</code>): cambia de golpe la
+      <strong>paleta de colores</strong> de todo el documento. Las fuentes de todo el
+      documento no se cambian con el tema, sino modificando los estilos (lo vemos en el
+      punto 5). <em>Solo funciona de verdad si has aplicado estilos.</em></li>
+      <li><strong>Portada</strong> (<code>Formato &gt; Portada…</code>): convierte la primera
+      página en portada o inserta páginas nuevas de portada, sin cabecera ni número y con la
+      numeración reiniciada después. El diseño (título, autor, fecha) lo pones tú.</li>
+      <li><strong>Fondo de página</strong>: <strong>marca de agua</strong> (<code>Formato &gt;
+      Marca de agua…</code>), y <strong>color</strong> y <strong>bordes de página</strong> en
+      <code>Formato &gt; Estilo de página…</code>, pestañas <em>Área</em> y
+      <em>Bordes</em>.</li>
+      <li><strong>Configurar página</strong> (<code>Formato &gt; Estilo de página… &gt;
+      Página</code>): <strong>márgenes</strong>, <strong>orientación</strong> (vertical u
+      horizontal) y <strong>tamaño</strong> de papel.</li>
+      <li><strong>Cabecera y pie</strong> (<code>Insertar &gt; Cabecera y pie</code>): texto
+      que se repite en cada página; el pie suele llevar el <strong>número de
+      página</strong> (<code>Insertar &gt; Número de página…</code>, con la casilla
+      <em>Incluir total de páginas</em> para que salga <em>Página X de Y</em>).</li>
+      <li><strong>Cambiar el formato a partir de un punto</strong>: Writer no tiene saltos de
+      sección. Cada página usa un <strong>estilo de página</strong>, y cada estilo de página
+      tiene sus propios márgenes, orientación, cabecera y pie. Para que a partir de un punto
+      cambie la orientación, el encabezado o la numeración, inserta un salto con otro estilo:
+      <code>Insertar &gt; Más saltos &gt; Salto manual…</code>, tipo <em>Salto de página</em> y
+      el estilo que quieras (por ejemplo, <em>Horizontal</em>). No hay «Vincular al
+      anterior»: las cabeceras ya son distintas porque son de estilos distintos. Las
+      <strong>columnas</strong> de solo una parte del texto van en una sección
+      (<code>Insertar &gt; Sección…</code>).</li>
+    </ul>
   </section>
 
   <section>
@@ -209,9 +246,9 @@
       (título principal, subtítulo, sub-subtítulo).</li>
     </ul>
     <h3>Tres tipos de estilo</h3>
-    <p>En el panel de estilos, cada estilo lleva un pequeño símbolo que indica a
+    <p class="v-word">En el panel de estilos, cada estilo lleva un pequeño símbolo que indica a
     qué afecta. Saber distinguirlos evita muchos líos al crearlos:</p>
-    <ul>
+    <ul class="v-word">
       <li><strong>De párrafo</strong> (símbolo <code>¶</code>): cambia el párrafo
       entero (Título 1, Normal…).</li>
       <li><strong>De carácter</strong> (símbolo <code>a</code>): solo afecta a las
@@ -221,24 +258,48 @@
       otro según lo que tengas seleccionado. La mayoría de los estilos de Word son
       de este tipo.</li>
     </ul>
+    <p class="v-writer">El panel de estilos (<code>F11</code>, o <code>Estilos &gt; Gestionar
+    estilos</code>) tiene arriba un botón por cada tipo; los que vas a usar son estos tres.
+    Saber distinguirlos evita muchos líos al crearlos:</p>
+    <ul class="v-writer">
+      <li><strong>Estilos de párrafo</strong>: cambian el párrafo entero (Título 1, Cuerpo de
+      texto…).</li>
+      <li><strong>Estilos de carácter</strong>: solo afectan a las letras que selecciones
+      dentro de un párrafo (por ejemplo, <em>Destacado</em>).</li>
+      <li><strong>Estilos de página</strong>: márgenes, orientación, cabecera y pie de las
+      páginas que lo usan. Son los que sustituyen a los saltos de sección.</li>
+    </ul>
+    <p class="v-writer">Writer no tiene estilos vinculados: cada estilo es de un solo tipo.
+    Hay además estilos de marco, de lista y de tabla.</p>
     <h3>Aplicar y quitar</h3>
-    <p>Selecciona el texto y pulsa el estilo en <code>Inicio &gt; Estilos</code>
+    <p class="v-word">Selecciona el texto y pulsa el estilo en <code>Inicio &gt; Estilos</code>
     (o abre el panel completo con <code>Ctrl+Alt+Mayús+S</code>). Para dejar un
     texto sin formato manual, usa <em>Borrar formato</em>.</p>
+    <p class="v-writer">Pon el cursor en el párrafo y elige el estilo en el menú
+    <code>Estilos</code>, en la lista de estilos de la barra <em>Formato</em> o con doble clic
+    en el panel (<code>F11</code>). Los títulos tienen atajo: <code>Ctrl+1</code>,
+    <code>Ctrl+2</code>, <code>Ctrl+3</code>; <code>Ctrl+0</code> vuelve a <em>Cuerpo de
+    texto</em>. Para dejar un texto sin formato manual, usa <code>Formato &gt; Limpiar formato
+    directo</code> (<code>Ctrl+M</code>).</p>
     <h3>Crear, modificar y borrar</h3>
     <p>Si ningún estilo te sirve, crea uno propio. Lo más recomendable es
     <strong>partir de un estilo que ya tenga el nivel jerárquico</strong> que
     quieres (por ejemplo, crear tu estilo a partir de Título 1) para que herede
-    ese nivel y no sea solo «un formato suelto».</p>
+    ese nivel y no sea solo «un formato suelto».<span class="v-word"></span><span class="v-writer"> En Writer: da el formato a un
+    párrafo y usa <code>Estilos &gt; Estilo nuevo desde selección</code> (<code>Mayús+F11</code>), o
+    crea el estilo en el panel y fija de cuál hereda en <em>Organizador &gt; Heredar de</em>.</span></p>
     <p><strong>Modificar un estilo por el ejemplo.</strong> La forma más rápida de
     cambiar un estilo no es editarlo en un cuadro de diálogo, sino dar el formato
-    que quieres a un texto que ya lo use, hacer clic derecho sobre el estilo en la
+    que quieres a un texto que ya lo use <span class="v-word">y hacer clic derecho sobre el estilo en la
     galería y elegir <em>Actualizar [nombre] para que coincida con la
-    selección</em>. Todos los textos del documento que usen ese estilo se
+    selección</em></span><span class="v-writer">y usar <code>Estilos &gt; Actualizar estilo seleccionado</code>
+    (<code>Ctrl+Mayús+F11</code>)</span>. Todos los textos del documento que usen ese estilo se
     actualizan de golpe.</p>
     <div class="tarjeta">
-      <p><strong>El truco que ahorra horas.</strong> Aplica una <em>lista
-      multinivel</em> al estilo <strong>Título 1</strong>. A partir de ese
+      <p><strong>El truco que ahorra horas.</strong> <span class="v-word">Aplica una <em>lista
+      multinivel</em> al estilo <strong>Título 1</strong>.</span><span class="v-writer">Activa la numeración en
+      <code>Herramientas &gt; Numeración de títulos…</code>: eliges el formato de número para el
+      nivel 1 (que corresponde a <strong>Título 1</strong>), el 2, el 3…</span> A partir de ese
       momento, todos los apartados y subapartados (Título 2, Título 3…) se
       <strong>numeran solos</strong> según su nivel. Reordenas capítulos y la
       numeración se recalcula sin que toques nada.</p>
@@ -354,7 +415,7 @@
           <li><label><input type="radio" name="p6" value="a"> Escribir los números a mano</label></li>
           <li><label><input type="radio" name="p6" value="b"> Poner una tabulación decimal</label></li>
           <li><label><input type="radio" name="p6" value="c"> Insertar una portada</label></li>
-          <li><label><input type="radio" name="p6" value="d"> Aplicar una lista multinivel al estilo Título 1</label></li>
+          <li><label><input type="radio" name="p6" value="d"> <span class="opcion-texto"><span class="v-word">Aplicar una lista multinivel al estilo Título 1</span><span class="v-writer">Activar Herramientas &gt; Numeración de títulos</span></span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
@@ -365,7 +426,7 @@
         <ul class="opciones">
           <li><label><input type="radio" name="p7" value="a"> Gana el formato manual sobre el del estilo</label></li>
           <li><label><input type="radio" name="p7" value="b"> Gana siempre el estilo</label></li>
-          <li><label><input type="radio" name="p7" value="c"> Word borra los dos</label></li>
+          <li><label><input type="radio" name="p7" value="c"> El programa borra los dos</label></li>
           <li><label><input type="radio" name="p7" value="d"> Gana el formato de párrafo sobre el de carácter</label></li>
         </ul>
         <span class="marca"></span>
@@ -377,20 +438,21 @@
         <ul class="opciones">
           <li><label><input type="radio" name="p8" value="a"> Una marca de agua</label></li>
           <li><label><input type="radio" name="p8" value="b"> Cambiar la fuente del pie</label></li>
-          <li><label><input type="radio" name="p8" value="c"> Un salto de sección y romper «Vincular al anterior»</label></li>
-          <li><label><input type="radio" name="p8" value="d"> Copiar formato con la brocha</label></li>
+          <li><label><input type="radio" name="p8" value="c"> <span class="opcion-texto"><span class="v-word">Un salto de sección y romper «Vincular al anterior»</span><span class="v-writer">Que la portada use otro estilo de página, sin pie (lo hace Formato &gt; Portada…)</span></span></label></li>
+          <li><label><input type="radio" name="p8" value="d"> <span class="opcion-texto"><span class="v-word">Copiar formato</span><span class="v-writer">Clonar formato</span> con la brocha</span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
 
       <div class="pregunta" data-correcta="b">
-        <p class="enunciado"><span class="num">9.</span> Un estilo que, según lo
+        <p class="enunciado"><span class="num">9.</span> <span class="v-word">Un estilo que, según lo
         que tengas seleccionado, da formato al párrafo entero o solo a unas letras
-        es de tipo…</p>
+        es de tipo…</span><span class="v-writer">Un estilo que solo da formato a unas letras dentro de un párrafo,
+        sin tocar el resto del párrafo, es…</span></p>
         <ul class="opciones">
-          <li><label><input type="radio" name="p9" value="a"> Solo de párrafo</label></li>
-          <li><label><input type="radio" name="p9" value="b"> Vinculado</label></li>
-          <li><label><input type="radio" name="p9" value="c"> Solo de carácter</label></li>
+          <li><label><input type="radio" name="p9" value="a"> <span class="opcion-texto"><span class="v-word">Solo de párrafo</span><span class="v-writer">De párrafo</span></span></label></li>
+          <li><label><input type="radio" name="p9" value="b"> <span class="opcion-texto"><span class="v-word">Vinculado</span><span class="v-writer">De carácter</span></span></label></li>
+          <li><label><input type="radio" name="p9" value="c"> <span class="opcion-texto"><span class="v-word">Solo de carácter</span><span class="v-writer">De marco</span></span></label></li>
           <li><label><input type="radio" name="p9" value="d"> De página</label></li>
         </ul>
         <span class="marca"></span>
@@ -413,11 +475,11 @@
       <li><label><input type="checkbox"> Dar formato de párrafo: alineación, sangría, interlineado y listas</label></li>
       <li><label><input type="checkbox"> Colocar tabulaciones en la regla para alinear texto en columnas</label></li>
       <li><label><input type="checkbox"> Configurar página, portada, encabezado/pie con número de página y marca de agua</label></li>
-      <li><label><input type="checkbox"> Usar un salto de sección para cambiar el formato a partir de un punto</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Usar un salto de sección</span><span class="v-writer">Usar un salto manual con otro estilo de página</span> para cambiar el formato a partir de un punto</span></label></li>
       <li><label><input type="checkbox"> Aplicar y quitar estilos, y entender la jerarquía Título 1/2/3</label></li>
-      <li><label><input type="checkbox"> Crear un estilo propio y numerar apartados con lista multinivel en Título 1</label></li>
-      <li><label><input type="checkbox"> Distinguir estilo de párrafo, de carácter y vinculado, y modificar uno con «Actualizar para que coincida con la selección»</label></li>
-      <li><label><input type="checkbox"> Evitar que un título quede huérfano al pie de página con «Conservar con el siguiente»</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Crear un estilo propio y numerar apartados <span class="v-word">con lista multinivel en Título 1</span><span class="v-writer">con Herramientas &gt; Numeración de títulos</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Distinguir estilo de párrafo, de carácter y vinculado, y modificar uno con «Actualizar para que coincida con la selección»</span><span class="v-writer">Distinguir estilo de párrafo, de carácter y de página, y modificar uno con «Actualizar estilo seleccionado»</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Evitar que un título quede huérfano al pie de página con «<span class="v-word">Conservar con el siguiente</span><span class="v-writer">Mantener junto al párrafo siguiente</span>»</span></label></li>
       <li><label><input type="checkbox"> Explicar por qué los estilos son la base de plantillas, índices y manuales (separar contenido de presentación)</label></li>
     </ul>
   </section>

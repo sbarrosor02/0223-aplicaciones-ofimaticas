@@ -81,7 +81,7 @@
         },
         {
           "ut": "2.1",
-          "titulo": "Entorno, edición avanzada y personalización de Word",
+          "titulo": "Entorno, edición avanzada y personalización de Word y Writer",
           "ce": [
             "RA2.a"
           ],
@@ -159,7 +159,7 @@
         {
           "titulo": "Ejercicios guiados: currículum vitae paso a paso",
           "url": "temas/ut02-ejercicios.html",
-          "nota": "trabajo diario del RA2 (un boletín por bloque, entrega en Moodle); bloques 2.0-2.7 redactados; incluye las descargas cv-datos-sin-formato.docx, dossier-proyectos-sin-estructurar.docx y empresas-destinatarias.xlsx"
+          "nota": "trabajo diario del RA2 (un boletín por bloque, entrega en Moodle); bloques 2.0-2.7 redactados; desde el 15/12/2026 con los pasos de LibreOffice Writer y de Word (el alumnado elige; entrega en .odt/.ott o .docx/.dotx); incluye las descargas cv-datos-sin-formato (.docx y .odt), dossier-proyectos-sin-estructurar (.docx y .odt) y empresas-destinatarias.xlsx"
         },
         {
           "titulo": "Prácticas de control (puntos de control integradores)",
@@ -255,7 +255,7 @@
           },
           {
             "etiqueta": "Tema 2.1",
-            "titulo": "Entorno, edición avanzada y personalización de Word",
+            "titulo": "Entorno, edición avanzada y personalización de Word y Writer",
             "url": "ut02-1.html",
             "texto": "CE a · 8 h"
           },
@@ -401,7 +401,7 @@
             "etiqueta": "Autocomprobación",
             "titulo": "Subtema 2.1",
             "url": "ut02-1.html#apartado-8-comprueba-lo-que-has-entendido",
-            "texto": "Entorno, edición avanzada y personalización de Word"
+            "texto": "Entorno, edición avanzada y personalización de Word y Writer"
           },
           {
             "etiqueta": "Autocomprobación",

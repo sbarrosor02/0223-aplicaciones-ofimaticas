@@ -11,6 +11,11 @@ base_de: ["RA2.b", "RA2.e", "RA2.f"]
 
 # Tema 2.2 — Formato de documento y estilos
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
+
 > Este subtema no certifica por sí solo un criterio de evaluación: es la **base
 > técnica** de las plantillas (b), las macros (e) y los manuales (f). Está en
 > `web/temas/ut02-2.html`. Fuente: apuntes UT2 (Natalia Marcos), bloques de

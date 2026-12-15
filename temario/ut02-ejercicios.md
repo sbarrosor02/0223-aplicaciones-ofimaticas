@@ -10,6 +10,11 @@ evaluacion: 1
 
 # Tema 2 · Ejercicios guiados: tu currículum vitae paso a paso
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** Cada boletín de la web trae
+> los pasos de los dos programas, con sus entregables (`.odt`/`.ott` en Writer,
+> `.docx`/`.dotx` en Word). Los documentos de partida de los bloques 2.2 y 2.4 se
+> descargan también en `.odt` (`scripts/convertir_material_writer.py`).
+
 > Son el **trabajo diario** del RA2 (decisión del 29/10/2026): el boletín de
 > cada bloque se entrega en Moodle y se califica, junto con el taller T1–T5.
 > Sustituyen a las prácticas P2.x.y, que se retiraron sin llegar a hacerse.

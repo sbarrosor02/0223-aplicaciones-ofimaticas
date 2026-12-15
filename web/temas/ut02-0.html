@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -45,21 +47,21 @@
 
   <section>
     <h2 id="apartado-1-mi-primer-documento">1. Mi primer documento</h2>
-    <p>Al abrir Word y elegir <strong>Documento en blanco</strong> aparece una
+    <p>Al abrir <span class="v-word">Word y elegir <strong>Documento en blanco</strong></span><span class="v-writer">LibreOffice y elegir <strong>Documento de Writer</strong></span> aparece una
     barra vertical parpadeante: el <strong>punto de inserción</strong>. Ahí es
     donde se escribe. No lo confundas con el puntero del ratón.</p>
     <ul>
       <li><strong>Guardar</strong>: icono de disquete en la esquina superior
-      izquierda, o <code>Ctrl+G</code>. La primera vez pide nombre, tipo de
+      izquierda, o <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span>. La primera vez pide nombre, tipo de
       archivo y carpeta.</li>
       <li><strong>Cerrar el documento</strong>: <code>Archivo &gt;
-      Cerrar</code>. Si hay cambios sin guardar, Word pregunta antes de
+      Cerrar</code>. Si hay cambios sin guardar, el programa pregunta antes de
       cerrar.</li>
       <li><strong>Abrir un documento existente</strong>: <code>Archivo &gt;
-      Abrir</code> o <code>Ctrl+A</code>. Los usados hace poco aparecen en
-      <em>Recientes</em>.</li>
+      Abrir</code> o <span class="v-word"><code>Ctrl+A</code></span><span class="v-writer"><code>Ctrl+O</code></span>. Los usados hace poco aparecen en
+      <span class="v-word"><em>Recientes</em></span><span class="v-writer"><code>Archivo &gt; Documentos recientes</code></span>.</li>
       <li><strong>Cerrar la aplicación</strong>: aspa de la esquina superior
-      derecha, o <code>Alt+F4</code>.</li>
+      derecha, o <code>Alt+F4</code>.<span class="v-word"></span><span class="v-writer"> En Writer también vale <code>Ctrl+Q</code>, que cierra LibreOffice entero.</span></li>
     </ul>
   </section>
 
@@ -76,7 +78,7 @@
     <h3>Seleccionar</h3>
     <p>Arrastrando con el ratón; doble clic selecciona una palabra, triple
     clic un párrafo; <code>Mayús</code> + flechas amplía la selección;
-    <code>Ctrl+E</code> selecciona todo el documento.</p>
+    <span class="v-word"><code>Ctrl+E</code></span><span class="v-writer"><code>Ctrl+A</code></span> selecciona todo el documento.</p>
     <h3>Eliminar, deshacer y rehacer</h3>
     <p><code>Retroceso</code> borra a la izquierda del punto de inserción,
     <code>Supr</code> borra a la derecha. <code>Ctrl+Z</code> deshace la
@@ -84,13 +86,17 @@
     arregla con <code>Ctrl+Z</code>: úsalo sin miedo.</p>
     <h3>Cortar, copiar y pegar</h3>
     <p><code>Ctrl+X</code> corta, <code>Ctrl+C</code> copia, <code>Ctrl+V</code>
-    pega. Al pegar aparece un icono con <strong>opciones de pegado</strong>:
+    pega. <span class="v-word">Al pegar aparece un icono con <strong>opciones de pegado</strong>:
     mantener el formato de origen, combinar formato (adapta el texto pegado al
     estilo del documento destino) o conservar solo el texto (sin ningún
-    formato). Elegir mal aquí es la razón más habitual de que un documento
+    formato).</span><span class="v-writer"><code>Ctrl+V</code> pega con el formato de origen. Para elegir cómo se pega
+    está <code>Editar &gt; Pegado especial &gt; Pegado especial…</code>
+    (<code>Ctrl+Mayús+V</code>), y para quedarse solo con el texto, sin ningún
+    formato, <code>Editar &gt; Pegado especial &gt; Pegar texto sin formato</code>
+    (<code>Ctrl+Alt+Mayús+V</code>).</span> Elegir mal aquí es la razón más habitual de que un documento
     pegado desde otra fuente quede con tipografías y tamaños mezclados.</p>
     <h3>Buscar</h3>
-    <p><code>Ctrl+B</code> abre un buscador simple. La versión avanzada
+    <p><span class="v-word"><code>Ctrl+B</code> abre un buscador simple.</span><span class="v-writer"><code>Ctrl+F</code> abre la barra de búsqueda, abajo de la ventana.</span> La versión avanzada
     (con formato y comodines) se ve en el subtema 2.1.</p>
   </section>
 
@@ -98,9 +104,11 @@
     <h2 id="apartado-3-guardar-y-abrir-documentos">3. Guardar y abrir documentos</h2>
     <p>Al guardar hay que decidir tres cosas: el <strong>nombre</strong>, el
     <strong>tipo de archivo</strong> (formato) y la <strong>carpeta</strong>
-    donde queda. Si se guarda con <code>Ctrl+G</code> sobre un documento ya
+    donde queda. Si se guarda con <span class="v-word"><code>Ctrl+G</code></span><span class="v-writer"><code>Ctrl+S</code></span> sobre un documento ya
     guardado antes, no vuelve a preguntar nada: sobrescribe en el mismo sitio.
-    Para guardarlo aparte hay que usar <code>Guardar como</code>.</p>
+    Para guardarlo aparte hay que usar <span class="v-word"><code>Guardar como</code></span><span class="v-writer"><code>Archivo &gt; Guardar como</code> (<code>Ctrl+Mayús+S</code>)</span>.<span class="v-word"></span><span class="v-writer"> Writer guarda por defecto en
+    <strong>.odt</strong>; si necesitas un .docx, elígelo en <em>Tipo de archivo</em> y
+    confirma el aviso de formato.</span></p>
   </section>
 
   <section>
