@@ -1,7 +1,7 @@
 """Convierte a .odt el material de partida de las prácticas del Tema 2.
 
 Desde el 14/12/2026 las prácticas del Tema 2 (PC1-PC3, carta y taller) se hacen
-con LibreOffice Writer. Los .docx siguen siendo la fuente (los generan otros
+con LibreOffice Writer, y desde el 15/12/2026 los boletines traen también los pasos de Writer. Los .docx siguen siendo la fuente (los generan otros
 scripts); este script saca de cada uno su copia .odt en web/descargas/.
 
 Uso: python scripts/convertir_material_writer.py
@@ -17,7 +17,9 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DESCARGAS = RAIZ / 'web' / 'descargas'
 MATERIAL = ['pc1-material-partida.docx', 'pc2-material-partida.docx',
-            'carta-contenido.docx', 't1-pedidos.docx']
+            'carta-contenido.docx', 't1-pedidos.docx',
+            # Desde el 15/12/2026, también los documentos de partida de los boletines 2.2 y 2.4
+            'cv-datos-sin-formato.docx', 'dossier-proyectos-sin-estructurar.docx']
 
 
 def main():

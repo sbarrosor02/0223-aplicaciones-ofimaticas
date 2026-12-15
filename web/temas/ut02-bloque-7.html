@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
@@ -33,8 +35,8 @@
     <p>Corresponde al <a href="ut02-7.html">subtema 2.7</a>. El último bloque: le
     das a tu plantilla de CV una macro que añade experiencias en un clic y
     escribes un manual corto para que tú mismo, dentro de un año, sepas
-    actualizarlo. Partes de <code>cv_plantilla.dotx</code> (bloque 2.4) y de
-    <code>cv_final.docx</code> (bloque 2.6).</p>
+    actualizarlo. Partes de <code>cv_plantilla.<span class="v-word">dotx</span><span class="v-writer">ott</span></code> (bloque 2.4) y de
+    <code>cv_final.<span class="v-word">docx</span><span class="v-writer">odt</span></code> (bloque 2.6).</p>
 
     <div class="aviso">
       <strong>Haz primero la macro Aviso de los apuntes.</strong> Está en el
@@ -43,6 +45,7 @@
     </div>
 
     <h3>Ejercicio 2.7.1 · Tu plantilla, ahora con macros</h3>
+    <div class="v-word">
     <p>Una plantilla <code>.dotx</code> no puede llevar macros. Hay que convertirla
     antes de grabar nada.</p>
     <ol>
@@ -74,8 +77,40 @@
       solo con la lista multinivel del 2.2.6 y cambia de aspecto cuando cambies el
       tema. Una macro que pusiera negrita a mano fabricaría CV saboteados.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <p>En Writer, la plantilla <code>.ott</code> ya puede llevar macros: no hay que convertirla.
+    Antes de empezar, comprueba lo del apartado 2 de los apuntes: la grabación de macros activada
+    y la seguridad de macros en <em>Medio</em>.</p>
+    <ol>
+      <li>Abre la plantilla para editarla: <code>Archivo &gt; Plantillas &gt; Editar
+      plantilla…</code> y elige <em>cv_plantilla</em>. <strong>No hagas doble clic</strong> en ella en
+      el gestor: eso crearía un documento nuevo basado en ella.</li>
+      <li>Coloca el cursor en una <strong>línea vacía</strong> al final del apartado
+      Experiencia.</li>
+      <li><code>Herramientas &gt; Macros &gt; Grabar macro</code>. Desde aquí, todo se graba.</li>
+      <li>Aplica <em>Título 2</em> (<code>Ctrl+2</code>) y escribe <code>Puesto · Empresa</code>.</li>
+      <li>Pulsa <kbd>Intro</kbd>. Writer pasa solo a <em>Cuerpo de texto</em>. Escribe <code>Desde –
+      hasta · Localidad</code>.</li>
+      <li>Pulsa <kbd>Intro</kbd>, activa <code>Formato &gt; Listas &gt; Lista no ordenada</code> y
+      escribe <code>Tarea principal</code>.</li>
+      <li>Pulsa <strong>Finalizar grabación</strong>. En <em>Guardar la macro en</em> abre
+      <em>cv_plantilla</em> &gt; <em>Standard</em> (<strong>no</strong> <em>Mis macros</em>) y pulsa
+      <em>Módulo nuevo</em>. Escribe <code>NuevaExperiencia</code> en <em>Nombre de macro</em> y
+      <em>Guardar</em>.</li>
+      <li>Borra el bloque de prueba que ha quedado escrito en la plantilla y guárdala con
+      <kbd>Ctrl</kbd>+<kbd>S</kbd>.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Por qué <em>Título 2</em> y no negrita.</strong> Si el puesto se escribe con un
+      estilo de título, aparece en el Navegador, se numera solo con la numeración de títulos del
+      2.2.6 y cambia de aspecto cuando cambies los estilos. Una macro que pusiera negrita a mano
+      fabricaría CV saboteados.</p>
+    </div>
+    </div>
 
     <h3>Ejercicio 2.7.2 · Un botón para la macro</h3>
+    <div class="v-word">
     <ol>
       <li>Con la plantilla abierta, ve a <code>Archivo &gt; Opciones &gt; Barra de
       herramientas de acceso rápido</code>.</li>
@@ -88,8 +123,24 @@
       también el botón nuevo.</li>
       <li>Cierra la plantilla guardando los cambios.</li>
     </ol>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Con la plantilla abierta, <code>Herramientas &gt; Personalizar…</code>, pestaña
+      <em>Barras de herramientas</em>.</li>
+      <li>En <em>Alcance</em> elige <strong>cv_plantilla</strong> (no <em>LibreOffice Writer</em>) y
+      en <em>Objetivo</em>, la barra <em>Estándar</em>.</li>
+      <li>En la categoría <em>Macros</em> abre <em>cv_plantilla &gt; Standard &gt; Module1</em>,
+      selecciona <code>NuevaExperiencia</code> y pásala a la barra con la flecha.</li>
+      <li>Con el botón seleccionado a la derecha, <em>Modificar</em> &gt; <em>Cambiar nombre…</em>:
+      <code>Nueva experiencia</code>; y <em>Cambiar icono…</em>, el que quieras. Aceptar.</li>
+      <li>Cierra la plantilla guardando los cambios. El botón va <strong>dentro de la
+      plantilla</strong>: no hay que exportar nada para llevarlo a otro equipo.</li>
+    </ol>
+    </div>
 
     <h3>Ejercicio 2.7.3 · Úsala en un CV nuevo</h3>
+    <div class="v-word">
     <ol>
       <li><code>Archivo &gt; Nuevo &gt; Personal</code> y elige
       <code>cv_plantilla</code>. Se abre un documento nuevo basado en ella.</li>
@@ -108,8 +159,31 @@
       en tu CV, están en la plantilla. El CV solo «sabe» de qué plantilla viene. Si
       se lo mandas a alguien, le llega un documento limpio, sin macros.
     </div>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li><code>Archivo &gt; Nuevo &gt; Plantillas</code>, <em>Mis plantillas</em>, doble clic en
+      <code>cv_plantilla</code>. Se abre un documento nuevo basado en ella.</li>
+      <li>Si sale el aviso de que el documento contiene macros, pulsa <em>Activar macros</em>: la
+      plantilla es tuya y sabes lo que lleva.</li>
+      <li>Copia en él tus datos de <code>cv_final.odt</code>.</li>
+      <li>Coloca el cursor en una línea vacía del apartado Experiencia y pulsa tu botón dos veces
+      (en dos líneas distintas). Rellena los dos bloques con experiencias reales o con las
+      prácticas que harás en la empresa.</li>
+      <li>Abre el Navegador (<code>F5</code>): los dos puestos aparecen bajo Experiencia, porque la
+      macro les puso <em>Título 2</em>.</li>
+      <li>Guárdalo como <code>cv_v6.odt</code>.</li>
+    </ol>
+    <div class="aviso">
+      <strong>Tu CV lleva una copia de las macros.</strong> En Writer, un documento creado desde una
+      plantilla se queda con una copia de sus macros y de su botón (puedes verlo en <code>Herramientas
+      &gt; Macros &gt; Editar macros…</code>, bajo <em>cv_v6</em>). Por eso, si se lo mandas a alguien,
+      le saldrá el aviso de macros. Para enviarlo, mejor en PDF.
+    </div>
+    </div>
 
     <h3>Ejercicio 2.7.4 · Lee el código y retócalo</h3>
+    <div class="v-word">
     <ol>
       <li>Con <code>cv_v6.docx</code> abierto, pulsa <kbd>Alt</kbd>+<kbd>F11</kbd>.</li>
       <li>En el explorador de proyectos de la izquierda busca el proyecto de tu
@@ -123,15 +197,32 @@
       <li>Guarda en el editor (icono del disquete), vuelve a Word y prueba la macro
       en una línea vacía. Borra después el bloque de prueba.</li>
     </ol>
-    <p class="pie-fig"><em>Al guardar en el editor se guarda la plantilla, no el
-    CV: por eso el cambio servirá para todos los CV que crees a partir de ahora.</em></p>
+    </div>
+    <div class="v-writer">
+    <ol>
+      <li>Abre la plantilla con <code>Archivo &gt; Plantillas &gt; Editar plantilla…</code>: el
+      retoque se hace en ella, para que sirva a todos los CV que crees a partir de ahora.</li>
+      <li><code>Herramientas &gt; Macros &gt; Editar macros…</code>. En el catálogo de la izquierda
+      abre <em>cv_plantilla &gt; Standard &gt; Module1</em>. Ahí está <code>sub
+      NuevaExperiencia</code>.</li>
+      <li>Localiza las tres órdenes <code>".uno:InsertText"</code> y, encima de cada una, la línea
+      <code>…Value = "…"</code>. Son los tres textos que escribiste al grabar.</li>
+      <li>Cambia <code>"Tarea principal"</code> por <code>"Describe aquí una tarea con un verbo:
+      instalé, configuré, atendí…"</code>. Respeta las comillas.</li>
+      <li>Guarda en el editor (icono del disquete), vuelve a la plantilla, prueba la macro en una
+      línea vacía y borra después el bloque de prueba. Guarda la plantilla.</li>
+    </ol>
+    </div>
+    <p class="pie-fig"><em><span class="v-word">Al guardar en el editor se guarda la plantilla, no el
+    CV: por eso el cambio servirá para todos los CV que crees a partir de ahora.</span><span class="v-writer">Los CV que ya creaste conservan su copia antigua de la macro; el cambio
+    sirve para los que crees a partir de ahora.</span></em></p>
 
     <h3>Ejercicio 2.7.5 · El manual de tu CV</h3>
     <p>Un manual de verdad, aunque sea corto: <strong>cómo añadir una experiencia
     nueva a tu CV</strong>, escrito para alguien que no ha hecho estos ejercicios
     (por ejemplo, tú dentro de un año).</p>
     <ol>
-      <li>Crea un documento nuevo y guárdalo como <code>manual_cv.docx</code>.</li>
+      <li>Crea un documento nuevo y guárdalo como <code>manual_cv.<span class="v-word">docx</span><span class="v-writer">odt</span></code>.</li>
       <li><strong>Portada</strong>: título, «para quién» y tu nombre.</li>
       <li><strong>Control de versiones</strong>: una tabla con versión, fecha, autor
       y cambios. Rellena la fila de la versión 1.0.</li>
@@ -140,15 +231,16 @@
       <li><strong>Procedimiento</strong> «Añadir una experiencia» con entre cuatro y
       seis pasos numerados, escritos como en el apartado 8 de los apuntes: una
       acción por paso, verbo al principio, botones en negrita.</li>
-      <li>Dos <strong>capturas</strong> recortadas, con su título
-      (<code>Referencias &gt; Insertar título</code>) y citadas en el texto con una
-      referencia cruzada.</li>
-      <li>Un recuadro insertado con tu macro <strong>Aviso</strong>: «Importante:
-      habilita el contenido solo si la plantilla es la tuya».</li>
+      <li>Dos <strong>capturas</strong> recortadas, con su <span class="v-word">título
+      (<code>Referencias &gt; Insertar título</code>)</span><span class="v-writer">leyenda
+      (<code>Insertar &gt; Leyenda…</code>)</span> y citadas en el texto con una
+      referencia cruzada<span class="v-word"></span><span class="v-writer"> (<code>Insertar &gt; Remisión…</code>)</span>.</li>
+      <li>Un recuadro insertado con tu macro <strong>Aviso</strong><span class="v-word"></span><span class="v-writer"> (antes, crea en el manual el estilo <em>Aviso</em>, como en los apuntes)</span>: «Importante:
+      <span class="v-word">habilita el contenido</span><span class="v-writer">activa las macros</span> solo si la plantilla es la tuya».</li>
       <li>Pásale el manual a tu compañero de pareja del bloque 2.6: tiene que seguir
       los pasos <strong>sin preguntarte nada</strong>. Cada duda es un paso que
       falta. Corrígelo.</li>
-      <li>Exporta a <code>manual_cv.pdf</code> con marcadores.</li>
+      <li>Exporta a <code>manual_cv.pdf</code> con marcadores<span class="v-word"></span><span class="v-writer"> (<code>Archivo &gt; Exportar a &gt; Exportar a PDF…</code>, pestaña <em>General</em>, casilla <em>Exportar esquemas</em>)</span>.</li>
     </ol>
     <div class="tarjeta">
       <p><strong>Final del recorrido.</strong> Tu carpeta <code>Tema2_CV</code> tiene
@@ -163,26 +255,26 @@
       <p class="entrega-zip">Sube a Moodle <code>&lt;usuario&gt;_E27.zip</code>. En su raíz:</p>
       <div class="aula-tabla"><table class="entrega-nombres">
         <thead><tr><th>En tu carpeta</th><th>Nombre dentro del ZIP</th><th>Ejercicio</th></tr></thead>
-        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E27.pdf</code></td><td>Todos</td></tr><tr><td><code>*.exportedUI</code></td><td><code>&lt;usuario&gt;_a02.exportedUI</code></td><td>2.7.2</td></tr><tr><td><code>cv_v6.docx</code></td><td><code>&lt;usuario&gt;_a03.docx</code></td><td>2.7.3</td></tr><tr><td><code>cv_plantilla.dotm</code></td><td><code>&lt;usuario&gt;_a04.dotm</code></td><td>2.7.1 – 2.7.4</td></tr><tr><td><code>manual_cv.docx</code></td><td><code>&lt;usuario&gt;_a05.docx</code></td><td>2.7.5</td></tr><tr><td><code>manual_cv.pdf</code></td><td><code>&lt;usuario&gt;_a05.pdf</code></td><td>2.7.5</td></tr></tbody>
+        <tbody><tr><td>La memoria del bloque</td><td><code>&lt;usuario&gt;_E27.pdf</code></td><td>Todos</td></tr><tr class="v-word"><td><code>*.exportedUI</code></td><td><code>&lt;usuario&gt;_a02.exportedUI</code></td><td>2.7.2</td></tr><tr><td><code>cv_v6.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a03.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.7.3</td></tr><tr><td><code>cv_plantilla.<span class="v-word">dotm</span><span class="v-writer">ott</span></code></td><td><code>&lt;usuario&gt;_a04.<span class="v-word">dotm</span><span class="v-writer">ott</span></code></td><td>2.7.1 – 2.7.4</td></tr><tr><td><code>manual_cv.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td><code>&lt;usuario&gt;_a05.<span class="v-word">docx</span><span class="v-writer">odt</span></code></td><td>2.7.5</td></tr><tr><td><code>manual_cv.pdf</code></td><td><code>&lt;usuario&gt;_a05.pdf</code></td><td>2.7.5</td></tr></tbody>
       </table></div>
       <p class="entrega-sub">Cambia el nombre solo a las copias que metes en el ZIP: en tu carpeta de trabajo los archivos conservan su nombre.</p>
       <h4>Capturas que no pueden faltar en la memoria</h4>
-      <ul class="entrega-lista"><li>2.7.1: el cuadro Grabar macro con «Guardar macro en: cv_plantilla.dotm»</li><li>2.7.3: el panel de navegación con los dos puestos</li><li>2.7.4: el editor de VBA con tu macro modificada</li></ul>
-      <p class="entrega-ojo"><strong>Copia la plantilla a tu carpeta.</strong> Igual que en el bloque 2.4: <code>cv_plantilla.dotm</code> está en la carpeta de plantillas personales. Sin ella no se puede ver tu macro, porque la macro vive en la plantilla, no en el CV.</p>
+      <ul class="entrega-lista"><li>2.7.1: <span class="v-word">el cuadro Grabar macro con «Guardar macro en: cv_plantilla.dotm»</span><span class="v-writer">el cuadro Macros BASIC con la macro guardada en cv_plantilla › Standard</span></li><li>2.7.3: <span class="v-word">el panel de navegación</span><span class="v-writer">el Navegador</span> con los dos puestos</li><li>2.7.4: <span class="v-word">el editor de VBA</span><span class="v-writer">el IDE de Basic</span> con tu macro modificada</li></ul>
+      <p class="entrega-ojo"><strong>Copia la plantilla a tu carpeta.</strong> Igual que en el bloque 2.4: <code>cv_plantilla.<span class="v-word">dotm</span><span class="v-writer">ott</span></code> está en la carpeta de plantillas<span class="v-word"> personales. Sin ella no se puede ver tu macro, porque la macro vive en la plantilla, no en el CV.</span><span class="v-writer"> de Writer: sácala con <em>Gestionar plantillas</em> &gt; clic derecho &gt; <em>Exportar</em>. Es la que lleva la versión buena de la macro y el botón.</span></p>
       <h4>Comprueba antes de entregar</h4>
       <ul class="entrega-lista">
-        <li>Con <kbd>Alt</kbd>+<kbd>F11</kbd>, la macro <code>NuevaExperiencia</code> está en el proyecto de <code>cv_plantilla</code>, no en Normal.</li>
-        <li>La macro aplica estilos (Título 2, Normal y viñetas), no negrita a mano, y su último texto es «Describe aquí una tarea con un verbo…».</li>
+        <li>Con <span class="v-word"><kbd>Alt</kbd>+<kbd>F11</kbd></span><span class="v-writer"><code>Herramientas › Macros › Editar macros…</code></span>, la macro <code>NuevaExperiencia</code> está en <span class="v-word">el proyecto de <code>cv_plantilla</code>, no en Normal</span><span class="v-writer"><code>cv_plantilla › Standard</code>, no en Mis macros</span>.</li>
+        <li>La macro aplica estilos (Título 2, <span class="v-word">Normal</span><span class="v-writer">Cuerpo de texto</span> y viñetas), no negrita a mano, y su último texto es «Describe aquí una tarea con un verbo…».</li>
         <li>La plantilla no tiene escrito el bloque de prueba de la grabación.</li>
-        <li><code>cv_v6.docx</code> es .docx, tiene dos puestos con Título 2 bajo Experiencia y salen en el panel de navegación.</li>
-        <li>El <code>.exportedUI</code> nuevo incluye el botón «Nueva experiencia».</li>
-        <li>El manual tiene portada, control de versiones, introducción, de 4 a 6 pasos numerados, dos capturas con título y referencia cruzada, y el recuadro de aviso.</li>
+        <li><code>cv_v6.<span class="v-word">docx</span><span class="v-writer">odt</span></code> <span class="v-word">es .docx, tiene</span><span class="v-writer">tiene</span> dos puestos con Título 2 bajo Experiencia y salen en <span class="v-word">el panel de navegación</span><span class="v-writer">el Navegador</span>.</li>
+        <li><span class="v-word">El <code>.exportedUI</code> nuevo incluye el botón «Nueva experiencia».</span><span class="v-writer">La plantilla trae el botón «Nueva experiencia» en la barra Estándar.</span></li>
+        <li>El manual tiene portada, control de versiones, introducción, de 4 a 6 pasos numerados, dos capturas con <span class="v-word">título</span><span class="v-writer">leyenda</span> y referencia cruzada, y el recuadro de aviso.</li>
         <li>El PDF del manual tiene marcadores: se ven en el panel lateral del lector de PDF.</li>
       </ul>
       <h4>Cómo debe quedar</h4>
       <div class="entrega-ejemplos">
         <figure class="entrega-ancho">
-<pre class="codigo-vba"><span class="kw">Sub</span> NuevaExperiencia()
+<div class="v-word"><pre class="codigo-vba"><span class="kw">Sub</span> NuevaExperiencia()
 <span class="cm">'
 ' NuevaExperiencia Macro
 ' Añade un bloque de experiencia con sus estilos.
@@ -196,30 +288,58 @@
         ListTemplate:=ListGalleries(wdBulletGallery).ListTemplates(1), …
     Selection.TypeText Text:=<span class="tx">"Describe aquí una tarea con un verbo: instalé, configuré, atendí…"</span>
 <span class="kw">End Sub</span></pre>
-          <figcaption>la macro después del 2.7.4. Según tu versión de Word, el estilo puede aparecer como <code>wdStyleHeading2</code> y la línea de viñetas puede ser algo distinta.</figcaption>
+          <figcaption>la macro después del 2.7.4. Según tu versión de Word, el estilo puede aparecer como <code>wdStyleHeading2</code> y la línea de viñetas puede ser algo distinta.</figcaption></div>
+          <div class="v-writer"><pre class="codigo-vba"><span class="kw">sub</span> NuevaExperiencia
+<span class="cm">rem Añade un bloque de experiencia con sus estilos.</span>
+dim document   as object
+dim dispatcher as object
+document   = ThisComponent.CurrentController.Frame
+dispatcher = createUnoService(<span class="tx">"com.sun.star.frame.DispatchHelper"</span>)
+
+dim args1(1) as new com.sun.star.beans.PropertyValue
+args1(0).Name = <span class="tx">"Template"</span>
+args1(0).Value = <span class="tx">"Heading 2"</span>
+args1(1).Name = <span class="tx">"Family"</span>
+args1(1).Value = 2
+dispatcher.executeDispatch(document, <span class="tx">".uno:StyleApply"</span>, "", 0, args1())
+
+dim args2(0) as new com.sun.star.beans.PropertyValue
+args2(0).Name = <span class="tx">"Text"</span>
+args2(0).Value = <span class="tx">"Puesto · Empresa"</span>
+dispatcher.executeDispatch(document, <span class="tx">".uno:InsertText"</span>, "", 0, args2())
+dispatcher.executeDispatch(document, <span class="tx">".uno:InsertPara"</span>, "", 0, Array())
+<span class="cm">rem … lo mismo con "Desde – hasta · Localidad" y otro InsertPara …</span>
+dispatcher.executeDispatch(document, <span class="tx">".uno:DefaultBullet"</span>, "", 0, Array())
+
+dim args6(0) as new com.sun.star.beans.PropertyValue
+args6(0).Name = <span class="tx">"Text"</span>
+args6(0).Value = <span class="tx">"Describe aquí una tarea con un verbo: instalé, configuré, atendí…"</span>
+dispatcher.executeDispatch(document, <span class="tx">".uno:InsertText"</span>, "", 0, args6())
+<span class="kw">end sub</span></pre>
+          <figcaption>la macro después del 2.7.4 (sin las líneas de comentario que añade Writer). <code>"Heading 2"</code> es el nombre interno de <em>Título 2</em>. Si aplicaste el estilo con <code>Ctrl+2</code>, esa parte puede aparecer con <code>Style</code> y <code>FamilyName</code> en vez de <code>Template</code> y <code>Family</code>; hace lo mismo.</figcaption></div>
         </figure>
         <figure>
           <div class="panel-word">
-            <b>Navegación</b><br>…<br>4 Experiencia<br><span class="n2">4.1 Técnico en prácticas · Microsistemas del Jerte</span><br><span class="n2">4.2 Monitor de campamento · Ayto. de Cabezuela</span><br>5 Competencias
+            <b><span class="v-word">Navegación</span><span class="v-writer">Navegador · Títulos</span></b><br>…<br>4 Experiencia<br><span class="n2">4.1 Técnico en prácticas · Microsistemas del Jerte</span><br><span class="n2">4.2 Monitor de campamento · Ayto. de Cabezuela</span><br>5 Competencias
           </div>
-          <figcaption>cv_v6.docx: los dos puestos añadidos con la macro salen en el panel.</figcaption>
+          <figcaption>cv_v6.<span class="v-word">docx</span><span class="v-writer">odt</span>: los dos puestos añadidos con la macro salen en <span class="v-word">el panel</span><span class="v-writer">el Navegador</span>.</figcaption>
         </figure>
         <figure>
           <div class="hoja">
             <p class="t1">2 Añadir una experiencia</p>
-            <p>1. Abre <b>Archivo › Nuevo › Personal</b> y elige <b>cv_plantilla</b>.<br>
-            2. Pulsa <b>Habilitar contenido</b> en la barra amarilla.<br>
+            <p>1. Abre <span class="v-word"><b>Archivo › Nuevo › Personal</b></span><span class="v-writer"><b>Archivo › Nuevo › Plantillas</b></span> y elige <b>cv_plantilla</b>.<br>
+            2. Pulsa <span class="v-word"><b>Habilitar contenido</b> en la barra amarilla</span><span class="v-writer"><b>Activar macros</b> en el aviso</span>.<br>
             3. Coloca el cursor en una línea vacía de <b>Experiencia</b>.<br>
             4. Pulsa el botón <b>Nueva experiencia</b> (ver la <span class="campo">Ilustración 1</span>).<br>
             5. Sustituye los textos de ejemplo por tus datos.<br>
-            6. Guarda con <b>Ctrl+G</b>.</p>
-            <p style="margin-top:.5rem;border:1px solid #c00000;background:#fff2f2;padding:.35rem .5rem"><b>Importante:</b> habilita el contenido solo si la plantilla es la tuya.</p>
+            6. Guarda con <b><span class="v-word">Ctrl+G</span><span class="v-writer">Ctrl+S</span></b>.</p>
+            <p style="margin-top:.5rem;border:1px solid #c00000;background:#fff2f2;padding:.35rem .5rem"><b>Importante:</b> <span class="v-word">habilita el contenido</span><span class="v-writer">activa las macros</span> solo si la plantilla es la tuya.</p>
           </div>
           <figcaption>procedimiento del manual: una acción por paso, verbo al principio y botones en negrita.</figcaption>
         </figure>
       </div>
       <h4>Tu carpeta al terminar el tema</h4>
-<pre class="arbol">Tema2_CV/
+<div class="v-word"><pre class="arbol">Tema2_CV/
 ├── cv_borrador.docx              <span class="nota">2.0 – 2.1</span>
 ├── *.exportedUI                  <span class="nota">2.1 (actualizado en 2.7)</span>
 ├── cv_v2.docx                    <span class="nota">2.1</span>
@@ -237,7 +357,26 @@
 ├── cv_v4_modificado.docx         <span class="nota">2.6</span>
 ├── cv_plantilla.dotm             <span class="nota">2.7 (copiada de Plantillas)</span>
 ├── cv_v6.docx                    <span class="nota">2.7</span>
-└── manual_cv.docx + .pdf         <span class="nota">2.7</span></pre>
+└── manual_cv.docx + .pdf         <span class="nota">2.7</span></pre></div>
+<div class="v-writer"><pre class="arbol">Tema2_CV/
+├── cv_borrador.odt               <span class="nota">2.0 – 2.1</span>
+├── atajos.cfg                    <span class="nota">2.1</span>
+├── cv_v2.odt                     <span class="nota">2.1</span>
+├── cv_v3.odt                     <span class="nota">2.2 – 2.3</span>
+├── cv_plantilla.ott              <span class="nota">2.4 (exportada del gestor)</span>
+├── cv_v4.odt                     <span class="nota">2.4</span>
+├── dossier_v1.odt                <span class="nota">2.4</span>
+├── cv.pdf · cv.docx · cv.txt     <span class="nota">2.5</span>
+├── informe_formatos.odt          <span class="nota">2.5</span>
+├── carta_presentacion.odt        <span class="nota">2.5</span>
+├── cartas_combinadas.odt + .pdf  <span class="nota">2.5</span>
+├── cv_v5.odt                     <span class="nota">2.6</span>
+├── cv_v5_revisado_TUNOMBRE.odt   <span class="nota">2.6</span>
+├── cv_final.odt                  <span class="nota">2.6</span>
+├── cv_v4_modificado.odt          <span class="nota">2.6</span>
+├── cv_plantilla.ott              <span class="nota">2.7 (exportada de nuevo, con la macro)</span>
+├── cv_v6.odt                     <span class="nota">2.7</span>
+└── manual_cv.odt + .pdf          <span class="nota">2.7</span></pre></div>
     </section>
   </section>
 

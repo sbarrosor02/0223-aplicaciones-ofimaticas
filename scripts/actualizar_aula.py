@@ -133,8 +133,18 @@ def barra_superior(code, prefix, current, short_name):
         html_barra += '<a href="' + prefix + target + '"' + active + '>' + label + '</a>'
     return html_barra + '</nav></header>'
 
+def con_programa(source, prefix):
+    """0223: las páginas con versiones Word/Writer (class="v-word" / "v-writer") cargan el selector.
+    programa.js va sin defer para elegir la versión antes de pintar. No es compartido con 0221."""
+    if 'class="v-word' not in source or 'assets/programa.js' in source:
+        return source
+    return source.replace('</head>', '<link rel="stylesheet" href="' + prefix + 'assets/programa.css">\n'
+                          '<script src="' + prefix + 'assets/programa.js"></script>\n</head>', 1)
+
+
 def shell(source, code, current, short_name, tema=None):
     prefix = '../' if current.startswith('temas/') else ''
+    source = con_programa(source, prefix)
     source = identify(source)
     entries = headings(source)
     toc = ''.join('<li><a href="#' + escape(target) + '">' + escape(label) + '</a></li>' for target, label in entries if 'criterio' not in label.lower() and 'resultado de aprendizaje' not in label.lower())

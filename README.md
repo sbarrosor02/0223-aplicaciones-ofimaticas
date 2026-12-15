@@ -53,8 +53,16 @@ Al crear o modificar un tema en `temario/` hay que: (1) generar/actualizar
   y se entregan en Writer (`.odt` y `.ott`; macros en LibreOffice Basic). Las rutas
   de menú son las de LibreOffice 24.2 en español con la interfaz de menús. El
   material `.docx` sigue siendo la fuente; sus copias `.odt` se generan con
-  `scripts/convertir_material_writer.py`. La teoría (bloques 2.0–2.7) sigue
-  explicando Word.
+  `scripts/convertir_material_writer.py`.
+- **Teoría y boletines del Tema 2 en Word y en Writer** (desde el 15/12/2026): las
+  páginas `ut02-0` a `ut02-7` y `ut02-bloque-0` a `ut02-bloque-7` traen las dos
+  versiones y el alumnado elige con un selector (por defecto, Writer). Lo que cambia
+  según el programa va marcado con `class="v-word"` / `class="v-writer"` (en línea con
+  `<span>`, o en bloques enteros). `web/assets/programa.css` y `programa.js` son solo de
+  este repositorio (no se replican en 0221); `actualizar_aula.py` los enlaza en las
+  páginas que usan esas clases. Sin JavaScript, y en el PDF de teoría, salen las dos
+  versiones con su etiqueta. Las rutas, atajos y nombres de Writer están comprobados
+  con los textos de LibreOffice 24.2 en español.
 - Taller de maquetación (T1–T5, trabajo diario) y caso práctico de la carta
   de un restaurante, con entrega en Moodle. Guía en
   `temario/ut02-taller-maquetacion.md`.

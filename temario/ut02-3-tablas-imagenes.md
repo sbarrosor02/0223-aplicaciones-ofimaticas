@@ -10,6 +10,11 @@ evaluacion: 1
 
 # Tema 2.3 — Tablas, imágenes y elementos gráficos
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
+
 > Publicado en `web/temas/ut02-3.html`. Fuente: apuntes UT2 (Natalia Marcos),
 > bloques Tablas (2.9), Imágenes y gráficos (2.10-2.11) y Organigramas y diagramas
 > (2.13), adaptados de forma más concisa y guiada. Certifica el criterio **c**.

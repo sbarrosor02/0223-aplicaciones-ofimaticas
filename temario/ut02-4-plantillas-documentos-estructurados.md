@@ -13,6 +13,11 @@ fuente: "UT2_Elaboración de Documentos y Plantillas mediante Procesadores de Te
 
 # UT2.4 — Plantillas y documentos estructurados
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
+
 ## Criterio de evaluación
 
 **RA2.b)** Se han diseñado plantillas.

@@ -8,10 +8,12 @@
 <link rel="stylesheet" href="../assets/aula.css">
 <script defer src="../assets/aula.js"></script>
 <link rel="stylesheet" href="../assets/organizacion.css">
+<link rel="stylesheet" href="../assets/programa.css">
+<script src="../assets/programa.js"></script>
 </head>
 <body data-modulo="0223">
 <a class="saltar" href="#contenido">Saltar al contenido</a><header class="aula-barra"><a class="aula-marca" href="../index.html">0223 / Aplicaciones ofimáticas</a><nav aria-label="Navegación del módulo"><a href="../index.html">Temas</a><a href="../recursos.html">Buscar material</a></nav></header>
-<div class="aula-layout"><aside class="aula-indice"><a class="indice-inicio" href="../index.html">Inicio del módulo</a><a class="indice-tema" href="ut02.html"><span>Tema 2</span>Procesadores de texto: documentos, plantillas y macros</a><a class="indice-material" href="../recursos.html?tema=2">Todo el material del tema 2</a><details open><summary>En esta página</summary><ul><li><a href="#apartado-1-que-es-una-plantilla">1. Qué es una plantilla</a></li><li><a href="#apartado-2-la-plantilla-que-usas-sin-saberlo-normal-dotm">2. La plantilla que usas sin saberlo: Normal.dotm</a></li><li><a href="#apartado-3-usar-y-crear-plantillas">3. Usar y crear plantillas</a></li><li><a href="#apartado-4-documentos-estructurados-los-niveles-de-esquema">4. Documentos estructurados: los niveles de esquema</a></li><li><a href="#apartado-5-la-tabla-de-contenido">5. La tabla de contenido</a></li><li><a href="#apartado-6-indice-alfabetico-y-tabla-de-ilustraciones">6. Índice alfabético y tabla de ilustraciones</a></li><li><a href="#apartado-7-marcadores-referencias-cruzadas-y-notas-al-pie">7. Marcadores, referencias cruzadas y notas al pie</a></li><li><a href="#apartado-8-documentos-maestros-para-documentos-muy-largos">8. Documentos maestros (para documentos muy largos)</a></li><li><a href="#apartado-9-ejercicios-del-subtema">9. Ejercicios del subtema</a></li><li><a href="#apartado-10-comprueba-lo-que-has-entendido">10. Comprueba lo que has entendido</a></li><li><a href="#apartado-11-antes-de-pasar-al-subtema-2-5">11. Antes de pasar al subtema 2.5</a></li></ul></details></aside><main class="envoltura" id="contenido" tabindex="-1"><nav class="aula-migas" aria-label="Estás en"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="ut02.html">Tema 2 · Procesadores de texto: documentos, plantillas y macros</a><span aria-hidden="true">›</span><a href="ut02.html#seccion-teoria">Teoría</a><span aria-hidden="true">›</span><span aria-current="page">2.4 Plantillas y documentos estructurados</span></nav>
+<div class="aula-layout"><aside class="aula-indice"><a class="indice-inicio" href="../index.html">Inicio del módulo</a><a class="indice-tema" href="ut02.html"><span>Tema 2</span>Procesadores de texto: documentos, plantillas y macros</a><a class="indice-material" href="../recursos.html?tema=2">Todo el material del tema 2</a><details open><summary>En esta página</summary><ul><li><a href="#apartado-1-que-es-una-plantilla">1. Qué es una plantilla</a></li><li><a href="#apartado-2-la-plantilla-que-usas-sin-saberlo-normal-dotm">2. La plantilla que usas sin saberlo</a></li><li><a href="#apartado-3-usar-y-crear-plantillas">3. Usar y crear plantillas</a></li><li><a href="#apartado-4-documentos-estructurados-los-niveles-de-esquema">4. Documentos estructurados: los niveles de esquema</a></li><li><a href="#apartado-5-la-tabla-de-contenido">5. La tabla de contenido (sumario)</a></li><li><a href="#apartado-6-indice-alfabetico-y-tabla-de-ilustraciones">6. Índice alfabético y tabla de ilustraciones</a></li><li><a href="#apartado-7-marcadores-referencias-cruzadas-y-notas-al-pie">7. Marcadores, referencias cruzadas y notas al pie</a></li><li><a href="#apartado-8-documentos-maestros-para-documentos-muy-largos">8. Documentos maestros (para documentos muy largos)</a></li><li><a href="#apartado-9-ejercicios-del-subtema">9. Ejercicios del subtema</a></li><li><a href="#apartado-10-comprueba-lo-que-has-entendido">10. Comprueba lo que has entendido</a></li><li><a href="#apartado-11-antes-de-pasar-al-subtema-2-5">11. Antes de pasar al subtema 2.5</a></li></ul></details></aside><main class="envoltura" id="contenido" tabindex="-1"><nav class="aula-migas" aria-label="Estás en"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="ut02.html">Tema 2 · Procesadores de texto: documentos, plantillas y macros</a><span aria-hidden="true">›</span><a href="ut02.html#seccion-teoria">Teoría</a><span aria-hidden="true">›</span><span aria-current="page">2.4 Plantillas y documentos estructurados</span></nav>
 
   <header class="cab">
     <p class="modulo">0223 · Aplicaciones ofimáticas · Tema 2 (4 de 7)</p>
@@ -41,7 +43,7 @@
     <strong>Aquí se cobra lo del subtema 2.2.</strong> Todo lo de esta página
     —la tabla de contenido, el índice, las referencias cruzadas— se genera
     <em>solo</em>, pero únicamente si aplicaste <strong>estilos de título</strong>
-    de verdad. Si maquetaste los títulos a mano con negrita y tamaño 16, Word no
+    de verdad. Si maquetaste los títulos a mano con negrita y tamaño 16, el programa no
     sabe que son títulos y la tabla de contenido te saldrá vacía. No es mala
     suerte: es la razón por la que insistimos tanto con los estilos.
   </div>
@@ -57,16 +59,23 @@
 
     <h3>La diferencia con un documento normal</h3>
     <p>Está en el <strong>tipo de archivo</strong>:</p>
-    <ul>
+    <ul class="v-word">
       <li><code>.docx</code> — documento ordinario de Word.</li>
       <li><code>.dotx</code> — plantilla.</li>
       <li><code>.dotm</code> — plantilla que además contiene <strong>macros</strong>
       (lo verás en el subtema 2.7).</li>
     </ul>
+    <ul class="v-writer">
+      <li><code>.odt</code> — documento de texto ODF, el normal de Writer.</li>
+      <li><code>.ott</code> — plantilla de documento de texto ODF.</li>
+      <li>En Writer no hay una extensión aparte para las plantillas con
+      <strong>macros</strong>: un <code>.ott</code> (o un <code>.odt</code>) puede llevarlas dentro
+      (lo verás en el subtema 2.7).</li>
+    </ul>
     <div class="tarjeta">
       <p><strong>Lo importante:</strong> al crear un documento a partir de una
       plantilla, los datos que escribas y los cambios que hagas se guardan en un
-      <code>.docx</code> normal, <strong>sin alterar la plantilla</strong>. La
+      <span class="v-word"><code>.docx</code></span><span class="v-writer"><code>.odt</code></span> normal, <strong>sin alterar la plantilla</strong>. La
       plantilla es el molde; el documento es la pieza. El molde queda intacto y
       puedes usarlo mil veces.</p>
     </div>
@@ -74,16 +83,19 @@
     <h3>En una plantilla se guarda un entorno de trabajo</h3>
     <p>No solo estilos y formatos. Una plantilla conserva también:</p>
     <ul>
-      <li>Las modificaciones que hayas hecho en las barras de herramientas.</li>
-      <li>Las entradas de <strong>Autotexto</strong> que crees o modifiques.</li>
-      <li>Las <strong>macros</strong>.</li>
+      <li>Las modificaciones que hayas hecho en <span class="v-word">las barras de herramientas</span><span class="v-writer">las barras y los menús, si al personalizarlos eliges guardarlas en el documento</span>.</li>
+      <li class="v-word">Las entradas de <strong>Autotexto</strong> que crees o modifiques.</li>
+      <li>Las <strong>macros</strong><span class="v-word"></span><span class="v-writer"> guardadas en el documento</span>.</li>
     </ul>
-    <p>Es decir, en una plantilla se guarda un <em>entorno de trabajo de Word</em>
+    <p class="v-writer">El <strong>texto automático</strong> de Writer (<code>Herramientas &gt; Texto
+    automático…</code>) no va en la plantilla: se guarda aparte, en el perfil de usuario.</p>
+    <p>Es decir, en una plantilla se guarda un <em>entorno de trabajo</em>
     entero. De ahí su potencia para trabajar de forma más eficiente.</p>
   </section>
 
   <section>
-    <h2 id="apartado-2-la-plantilla-que-usas-sin-saberlo-normal-dotm">2. La plantilla que usas sin saberlo: Normal.dotm</h2>
+    <h2 id="apartado-2-la-plantilla-que-usas-sin-saberlo-normal-dotm">2. La plantilla que usas sin saberlo</h2>
+    <div class="v-word">
     <p>En realidad <strong>siempre</strong> usas una plantilla, aunque no seas
     consciente. Cuando creas un documento en blanco, aparece con unos márgenes ya
     puestos, y con una fuente y unos estilos predeterminados. Todo eso está
@@ -111,10 +123,39 @@
       afectará a <em>todos</em> los documentos nuevos que crees a partir de ese
       momento. En el aula, mejor practica creando plantillas propias.
     </div>
+    </div>
+    <div class="v-writer">
+    <p>En realidad <strong>siempre</strong> partes de un modelo, aunque no seas consciente.
+    Cuando creas un documento en blanco, aparece con unos márgenes ya puestos, y con una
+    fuente y unos estilos predeterminados. En Writer esos valores vienen de serie dentro del
+    programa, no de un archivo que puedas abrir.</p>
+    <p>Para cambiarlos tienes que crear tu propia plantilla y hacerla
+    <strong>predeterminada</strong>:</p>
+    <ol>
+      <li>Crea un documento con los márgenes, la fuente y los estilos que quieras.</li>
+      <li><code>Archivo &gt; Plantillas &gt; Guardar como plantilla…</code>, ponle nombre y
+      marca <strong>Establecer como plantilla predeterminada</strong>.</li>
+      <li>Desde ese momento, cada documento nuevo (<code>Ctrl+N</code>) sale con ese aspecto.
+      Para volver a lo de serie: <code>Archivo &gt; Plantillas &gt; Gestionar
+      plantillas</code>, menú de la rueda dentada &gt; <em>Restablecer
+      predeterminados</em>.</li>
+    </ol>
+    <h3>Dónde están las plantillas</h3>
+    <p>En <code>Herramientas &gt; Opciones &gt; LibreOffice &gt; Rutas</code>, fila
+    <strong>Plantillas</strong>. Las tuyas se guardan en el perfil de usuario, normalmente
+    <code>C:\Users\TuUsuario\AppData\Roaming\LibreOffice\4\user\template</code>.</p>
+    <div class="aviso">
+      <strong>Cuidado con la plantilla predeterminada.</strong> Todo lo que lleve
+      afectará a <em>todos</em> los documentos nuevos que crees a partir de ese momento.
+      En el aula, mejor practica creando plantillas propias sin marcarlas como
+      predeterminadas.
+    </div>
+    </div>
   </section>
 
   <section>
     <h2 id="apartado-3-usar-y-crear-plantillas">3. Usar y crear plantillas</h2>
+    <div class="v-word">
 
     <h3>Usar una que ya existe</h3>
     <p>Desde <code>Archivo &gt; Nuevo</code>. Hasta ahora pulsabas siempre
@@ -157,6 +198,46 @@
       PERSONAL</strong> de <code>Archivo &gt; Nuevo</code>, que es justo lo que la
       hace cómoda de usar.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <h3>Usar una que ya existe</h3>
+    <p>Desde <code>Archivo &gt; Nuevo &gt; Plantillas</code> (<code>Ctrl+Mayús+N</code>). Se abre
+    el gestor de plantillas, con un filtro por categoría arriba:</p>
+    <ul>
+      <li><strong>Las que trae LibreOffice</strong>: unas pocas, en categorías como
+      <em>Estilos</em> o <em>Correspondencia comercial</em>.</li>
+      <li><strong>Las tuyas</strong>: en <em>Mis plantillas</em>, si al guardarlas no elegiste
+      otra categoría.</li>
+    </ul>
+    <p>El proceso es siempre el mismo: <strong>localizarla y hacer doble clic</strong> (o
+    seleccionarla y pulsar <em>Abrir</em>).</p>
+    <p class="pie-fig"><em>Writer no busca plantillas en internet desde el propio programa.
+    Hay más en la web de extensiones de LibreOffice; se descargan como cualquier archivo y se
+    importan desde el gestor.</em></p>
+    <h3>Rellenar la plantilla</h3>
+    <p>Verás un documento nuevo, <em>Sin título</em>, con la estructura de la plantilla. Lo
+    habitual es que el <strong>texto que debes cambiar se distinga</strong> del que no: son
+    <strong>marcadores de posición</strong> con fondo gris; al hacer clic sobre uno se
+    selecciona entero y lo sustituyes escribiendo. Cuando termines, guardas el documento con
+    su nombre y <strong>la plantilla no se ve afectada</strong>.</p>
+    <h3>Crear tu propia plantilla a partir de un documento</h3>
+    <ol>
+      <li><strong>Diseña el documento.</strong> Dale el aspecto que quieres que tenga la
+      plantilla: estilos, cabecera, pie, tablas, logotipo. Puedes partir de un documento que
+      ya tengas o de uno en blanco.</li>
+      <li><strong>Guárdalo como plantilla.</strong> <code>Archivo &gt; Plantillas &gt; Guardar
+      como plantilla…</code>: escribes el nombre, eliges la categoría (por ejemplo, <em>Mis
+      plantillas</em>) y pulsas <em>Guardar</em>. Writer la deja en su carpeta de
+      plantillas.</li>
+    </ol>
+    <div class="tarjeta">
+      <p><strong>Guárdala así, no con «Guardar como».</strong> Con <code>Archivo &gt; Guardar
+      como</code> y el tipo <em>Plantilla de documento de texto ODF (.ott)</em> también
+      obtienes un <code>.ott</code> que funciona, pero si lo dejas en otra carpeta <strong>no
+      aparecerá en el gestor de plantillas</strong>, que es justo lo que lo hace cómodo de
+      usar. Si ya lo tienes, impórtalo desde el gestor con <em>Importar</em>.</p>
+    </div>
+    </div>
   </section>
 
   <section>
@@ -171,8 +252,8 @@
     <ul>
       <li><strong>Nivel de esquema.</strong> Es una característica de formato que se
       asigna a un párrafo, igual que se le asigna una alineación. Hay
-      <strong>nueve niveles</strong> (Nivel 1 a Nivel 9).</li>
-      <li><strong>Estilo de título.</strong> Word tiene nueve (Título 1 … Título 9).
+      <span class="v-word"><strong>nueve niveles</strong> (Nivel 1 a Nivel 9)</span><span class="v-writer"><strong>diez niveles</strong> (Nivel 1 a Nivel 10)</span>.</li>
+      <li><strong>Estilo de título.</strong> <span class="v-word">Word tiene nueve (Título 1 … Título 9).</span><span class="v-writer">Writer tiene diez (Título 1 … Título 10).</span>
       Cada uno tiene su formato <em>y además</em> un nivel de esquema asociado:
       <strong>Título 1 → nivel 1, Título 2 → nivel 2</strong>, y así sucesivamente.
       Por eso, al aplicar un estilo de título estás asignando el nivel de esquema
@@ -180,6 +261,7 @@
     </ul>
 
     <h3>No lo confundas con…</h3>
+    <div class="v-word">
     <ul>
       <li><strong>El mapa del documento</strong> (el <em>Panel de navegación</em> de
       la pestaña Vista). Es un esquema rudimentario que Word crea con criterios
@@ -237,10 +319,59 @@
       <li><strong>Mostrar documento</strong>: saca los botones de documentos
       maestros (apartado 8).</li>
     </ul>
+    </div>
+    <div class="v-writer">
+    <ul>
+      <li><strong>La tabla de contenido</strong> (en Writer, el <strong>sumario</strong>), que es
+      una lista de los puntos <em>con su número de página</em> y que sí se imprime. El esquema
+      es solo una forma de ver y organizar el documento: existe en la versión digital, no en
+      el papel.</li>
+    </ul>
+    <h3>Ver y organizar el esquema: el Navegador</h3>
+    <p>Writer no tiene una vista Esquema. Su herramienta es el <strong>Navegador</strong>
+    (<code>F5</code>, o en la barra lateral): en el apartado <em>Títulos</em> aparece el árbol
+    de todos los párrafos que tienen nivel de esquema. Hay dos estrategias:</p>
+    <ol>
+      <li><strong>Antes de redactar.</strong> Escribes los títulos con su estilo
+      (<code>Ctrl+1</code>, <code>Ctrl+2</code>…) y los usas como guía para ir rellenando; el
+      Navegador te enseña el esquema mientras tanto.</li>
+      <li><strong>Después de tenerlo redactado.</strong> Asignas a cada punto el nivel que le
+      corresponda. Es lo más habitual.</li>
+    </ol>
+    <h3>Tres formas de asignar los niveles</h3>
+    <ul>
+      <li><strong>Con los estilos de título</strong> (Título 1…10). Lo más rápido.
+      Inconveniente: traen su propio formato y puede que no pegue con tu documento (aunque
+      siempre puedes modificar el estilo).</li>
+      <li><strong>Con estilos propios.</strong> Al crear o modificar el estilo, pestaña
+      <strong>Esquema y lista</strong> &gt; <strong>Nivel de esquema</strong>. Así tienes tu
+      formato y el nivel correcto a la vez. <strong>Es la opción recomendable.</strong></li>
+      <li><strong>Con los botones del Navegador</strong>, directamente sobre los títulos.</li>
+    </ul>
+    <p>También puedes aplicar un nivel a un párrafo suelto sin crear estilo
+    (<code>Formato &gt; Párrafo… &gt; Esquema y lista &gt; Nivel de esquema</code>), pero es mucho
+    más difícil de mantener.</p>
+    <h3>Los botones del Navegador</h3>
+    <ul>
+      <li><strong>Aumentar / disminuir nivel de esquema</strong>: cambian el nivel del título
+      seleccionado.</li>
+      <li><strong>Subir título / Bajar título</strong>: trasladan el título <em>y todo lo que
+      contiene</em> por encima o por debajo del anterior. También puedes arrastrarlo con el
+      ratón dentro del árbol. Es la mejor forma de reordenar un documento largo.</li>
+      <li><strong>Mostrar hasta nivel de esquema</strong>: eliges hasta qué nivel quieres ver
+      en el árbol.</li>
+      <li><strong>Doble clic</strong> en un título: el cursor salta a ese punto del
+      documento.</li>
+    </ul>
+    <p>Para <strong>plegar</strong> el texto de un apartado dentro del propio documento,
+    activa <code>Herramientas &gt; Opciones &gt; LibreOffice Writer &gt; Ver &gt; Mostrar botones
+    de plegado de esquema</code>: aparece una flechita junto a cada título.</p>
+    </div>
   </section>
 
   <section>
-    <h2 id="apartado-5-la-tabla-de-contenido">5. La tabla de contenido</h2>
+    <h2 id="apartado-5-la-tabla-de-contenido">5. La tabla de contenido (sumario)</h2>
+    <div class="v-word">
     <div class="aviso">
       <strong>Ojo con los nombres.</strong> Word llama <strong>tabla de
       contenido</strong> a lo que en España llamamos simplemente <em>índice</em> (el
@@ -302,10 +433,59 @@
       actualiza siempre la tabla de contenido. Es el fallo más típico: se entrega un
       trabajo con un índice que apunta a páginas que ya no existen.</p>
     </div>
+    </div>
+    <div class="v-writer">
+    <div class="aviso">
+      <strong>Ojo con los nombres.</strong> Writer llama <strong>sumario</strong> a lo que en
+      España llamamos simplemente <em>índice</em> (el del principio, con los apartados y sus
+      páginas), y <strong>índice alfabético</strong> al del final. Todos se crean desde el mismo
+      sitio: <code>Insertar &gt; Sumario e índice &gt; Sumario, índice o bibliografía…</code>
+    </div>
+    <h3>Dos pasos</h3>
+    <ol>
+      <li><strong>Preparar</strong>: marcar qué títulos deben aparecer.</li>
+      <li><strong>Generar</strong> el sumario.</li>
+    </ol>
+    <p>Para preparar hay dos caminos, y los dos acaban en lo mismo: que los títulos tengan
+    nivel de esquema.</p>
+    <ul>
+      <li>Usar los <strong>estilos de título</strong> (Título 1, 2, 3…), que ya lo traen.</li>
+      <li>Usar <strong>estilos propios</strong> con su <em>Nivel de esquema</em> puesto (punto 4),
+      o decirle al sumario que los tenga en cuenta: en el cuadro del sumario, pestaña
+      <em>Tipo</em>, marca <strong>Estilos adicionales</strong> y en <em>Asignar estilos…</em>
+      colocas cada estilo en el nivel que quieras.</li>
+    </ul>
+    <h3>Generarlo</h3>
+    <p>Colócate donde quieras el sumario (normalmente al principio) y ve a <code>Insertar &gt;
+    Sumario e índice &gt; Sumario, índice o bibliografía…</code>. En la pestaña
+    <strong>Tipo</strong> deja <em>Sumario</em>, escribe el título y elige hasta qué nivel
+    entra. Las demás pestañas cambian el aspecto: <em>Entradas</em> (qué lleva cada línea:
+    número de página, hiperenlace…), <em>Estilos</em>, <em>Columnas</em> y <em>Fondo</em>. Al
+    pulsar <em>Aceptar</em> se genera al instante, y cada línea es un enlace:
+    <code>Ctrl</code> + clic te lleva a ese apartado.</p>
+    <p>El sumario está <strong>protegido contra cambios manuales</strong>: no puedes escribir
+    dentro. Es a propósito: se cambia regenerándolo, no a mano.</p>
+    <h3>Actualizarlo: esto es lo que lo hace útil</h3>
+    <p>Si añades o quitas apartados, o el documento crece y cambian las páginas, el sumario
+    se actualiza con dos clics:</p>
+    <ul>
+      <li><strong>Clic derecho sobre el sumario &gt; Actualizar índice</strong>.</li>
+      <li>O <code>Herramientas &gt; Actualizar &gt; Actualizar todo</code>, que actualiza a la
+      vez todos los índices y campos del documento.</li>
+    </ul>
+    <p>Writer no pregunta nada: siempre lo regenera entero, con los títulos y las páginas
+    nuevos.</p>
+    <div class="tarjeta">
+      <p><strong>Truco de entrega.</strong> Antes de exportar a PDF o imprimir, actualiza
+      siempre el sumario. Es el fallo más típico: se entrega un trabajo con un índice que
+      apunta a páginas que ya no existen.</p>
+    </div>
+    </div>
   </section>
 
   <section>
     <h2 id="apartado-6-indice-alfabetico-y-tabla-de-ilustraciones">6. Índice alfabético y tabla de ilustraciones</h2>
+    <div class="v-word">
 
     <h3>El índice alfabético</h3>
     <p>Es la lista de términos importantes con la página donde aparecen, ordenada
@@ -356,6 +536,55 @@
     <p>El botón <strong>Nuevo rótulo</strong> crea etiquetas propias, y
     <strong>Autotítulo</strong> hace que se numeren solas las imágenes que vayas
     insertando.</p>
+    </div>
+    <div class="v-writer">
+    <h3>El índice alfabético</h3>
+    <p>Es la lista de términos importantes con la página donde aparecen, ordenada
+    alfabéticamente. Suele ir al final. Primero se <strong>marcan las entradas</strong> y
+    después se genera.</p>
+    <p><strong>De forma manual:</strong></p>
+    <ol>
+      <li>Selecciona la palabra o frase.</li>
+      <li><code>Insertar &gt; Sumario e índice &gt; Entrada de índice…</code></li>
+      <li>En el cuadro, deja <em>Índice alfabético</em>; el texto seleccionado aparece ya en
+      <em>Entrada</em>. Para que salga como <strong>subentrada</strong>, escribe en <em>1.ª
+      clave</em> el término bajo el que debe ir. La casilla <em>Aplicar al resto de
+      ocurrencias</em> marca de una vez todas las veces que aparece.</li>
+      <li>Pulsa <strong>Insertar</strong>. <strong>No cierres el cuadro</strong>: selecciona en el
+      documento la siguiente palabra y vuelve a pulsar Insertar. Así con todas. Al terminar,
+      <em>Cerrar</em>.</li>
+    </ol>
+    <p><strong>De forma automática:</strong> con un <strong>archivo de concordancia</strong>, la
+    lista de términos que quieres en el índice. Al generar el índice (pestaña <em>Tipo</em>,
+    tipo <em>Índice alfabético</em>), en <em>Opciones</em> marca <strong>Archivo de
+    concordancia</strong> y, en su botón <em>Archivo</em>, crea uno nuevo o edítalo. Se rellena
+    como una tabla: en <em>Término de búsqueda</em>, el texto <strong>exacto</strong> tal y como
+    aparece en el documento; en <em>Entrada alternativa</em>, cómo quieres que salga en el
+    índice; y en <em>1.ª clave</em>, el término del que cuelga si es subentrada.</p>
+    <div class="aviso">
+      <strong>El texto tiene que coincidir.</strong> Si en el documento pone <em>Capítulo 2.
+      Tipos de vehículos</em> y en el archivo escribes <em>capitulo 2. Tipos de
+      vehículos</em>, la <em>i</em> sin tilde ya la hace otra frase distinta, y si marcas
+      <em>Distinguir mayúsculas y minúsculas</em>, también la <em>c</em>.
+    </div>
+    <p>Con las marcas puestas, <code>Insertar &gt; Sumario e índice &gt; Sumario, índice o
+    bibliografía…</code> y, en <em>Tipo</em>, <strong>Índice alfabético</strong>. En
+    <em>Opciones</em> eliges, por ejemplo, <em>Combinar entradas idénticas</em>.</p>
+    <h3>La tabla de ilustraciones</h3>
+    <p>Funciona igual: primero marcar, después generar.</p>
+    <ol>
+      <li>Selecciona la imagen, tabla o gráfico y ve a <code>Insertar &gt; Leyenda…</code>.
+      Eliges la <em>Categoría</em> (<em>Ilustración</em>, <em>Tabla</em>, <em>Dibujo</em>…) y
+      Writer le pone el número (<em>Ilustración 1</em>, <em>Tabla 1</em>…). Puedes colocarla
+      encima o debajo del elemento.</li>
+      <li>Con todas las leyendas puestas: <code>Insertar &gt; Sumario e índice &gt; Sumario,
+      índice o bibliografía…</code> y, en <em>Tipo</em>, <strong>Índice de figuras</strong> (o
+      <em>Índice de tablas</em>). Eliges qué categoría quieres listar.</li>
+    </ol>
+    <p>En <em>Categoría</em> puedes escribir un nombre nuevo para crear tu propia etiqueta, y
+    en <code>Herramientas &gt; Opciones &gt; LibreOffice Writer &gt; Leyenda automática</code>
+    haces que se numeren solas las imágenes o tablas que vayas insertando.</p>
+    </div>
   </section>
 
   <section>
@@ -372,6 +601,7 @@
     solas</strong>.</p>
 
     <h3>Marcadores</h3>
+    <div class="v-word">
     <p>Un marcador identifica una posición o una selección de texto a la que se da un
     nombre, para referirse a ella después. Es el post-it de toda la vida, en
     digital. Además, son <strong>la base para crear referencias cruzadas</strong>.</p>
@@ -426,6 +656,59 @@
     si la numeración es continua o se reinicia en cada sección o en cada página.</p>
     <p>Al pasar el ratón por encima del superíndice aparece un bocadillo con el
     texto; con doble clic saltas a la nota.</p>
+    </div>
+    <div class="v-writer">
+    <p>Un marcador identifica una posición o una selección de texto a la que se da un nombre,
+    para referirse a ella después. Es el post-it de toda la vida, en digital. Además, son
+    <strong>la base para crear referencias cruzadas</strong> (Writer las llama
+    <strong>remisiones</strong>).</p>
+    <ol>
+      <li>Colócate donde quieras la marca o selecciona el texto.</li>
+      <li><code>Insertar &gt; Marcador…</code></li>
+      <li>Escribe el nombre y pulsa <strong>Insertar</strong>.</li>
+    </ol>
+    <p>Pon nombres cortos, sin espacios ni signos raros (que empiecen por una letra): así
+    sirven también como destino de un hiperenlace dentro del documento.</p>
+    <p>Los marcadores no se imprimen. Para verlos, abre el <strong>Navegador</strong>
+    (<code>F5</code>) y despliega <em>Marcadores</em>: doble clic en uno y el cursor salta
+    allí.</p>
+    <h3>Referencias cruzadas (remisiones)</h3>
+    <p>Colócate donde quieras la referencia y ve a <code>Insertar &gt; Remisión…</code>. Se abre
+    el cuadro <em>Campos</em> en la pestaña <em>Remisiones</em>. Eliges:</p>
+    <ul>
+      <li><strong>Tipo</strong>: a qué te refieres (Marcadores, Títulos, Párrafos numerados,
+      Ilustración, Tabla, Notas al pie…), y en <strong>Selección</strong>, cuál en
+      concreto.</li>
+      <li><strong>Remitir utilizando</strong>: qué texto aparecerá (la página, el capítulo, la
+      referencia —el propio texto—, «encima/debajo», la categoría y número, el texto de la
+      leyenda…).</li>
+    </ul>
+    <p>Pulsa <em>Insertar</em>; el cuadro sigue abierto para poner más.</p>
+    <div class="aviso">
+      <strong>El elemento tiene que existir antes.</strong> Para hacer una referencia a una
+      tabla no basta con que haya una tabla: hace falta haberle puesto una
+      <strong>leyenda</strong> con <em>Insertar &gt; Leyenda…</em>. Y para referenciar un
+      apartado, ese apartado tiene que tener aplicado un <strong>estilo de título</strong> (o
+      nivel de esquema). Si la lista te sale vacía, es por esto.
+    </div>
+    <p>Las remisiones son campos: si cambian las páginas, se ponen al día con <code>Herramientas
+    &gt; Actualizar &gt; Actualizar todo</code> (o <code>F9</code>).</p>
+    <h3>Notas al pie y notas al final</h3>
+    <p>Sirven para añadir una aclaración sin cortar el texto: por ejemplo, quién es el autor
+    de una cita. Se tratan igual y la diferencia está en dónde se colocan:</p>
+    <ul>
+      <li><strong>Nota al pie</strong>: al final de la página.</li>
+      <li><strong>Nota final</strong>: al final del documento (o al final de una sección, si lo
+      configuras en esa sección).</li>
+    </ul>
+    <p>Se insertan desde <code>Insertar &gt; Nota al pie y final</code> (<em>Nota al pie</em> o
+    <em>Nota final</em>). Con <em>Nota al pie o final…</em> del mismo menú puedes poner una
+    marca propia (<em>Carácter</em>) en vez de un número. El resto se configura en
+    <code>Herramientas &gt; Configuración de notas al pie y finales…</code>: formato del número,
+    desde qué número empieza (<em>Iniciar en</em>) y si la numeración es por documento, por
+    capítulo o por página (<em>Contar</em>).</p>
+    <p>Al hacer clic en el número del texto, el cursor salta a la nota.</p>
+    </div>
   </section>
 
   <section>
@@ -443,6 +726,7 @@
     documento enorme los ralentiza.</p>
 
     <h3>Cómo se trabaja</h3>
+    <div class="v-word">
     <p>Se usa la <strong>vista Esquema</strong>: <code>Vista &gt; Esquema</code> y
     luego el botón <strong>Mostrar documento</strong>, que saca estos botones:</p>
     <ul>
@@ -464,6 +748,35 @@
     <p class="pie-fig"><em>Si dos personas abren el mismo subdocumento, Word lo
     bloquea automáticamente y el segundo solo tendrá acceso de lectura. Aparece un
     candado a la izquierda del subdocumento.</em></p>
+    </div>
+    <div class="v-writer">
+    <p>En Writer el documento maestro es un archivo propio, <code>.odm</code> (<em>Documento
+    maestro ODF</em>). Hay dos formas de empezar:</p>
+    <ul>
+      <li>Desde un documento largo que ya tienes: <code>Archivo &gt; Enviar &gt; Crear patrón de
+      documento</code>. Writer crea el <code>.odm</code> y parte el texto en un subdocumento
+      <code>.odt</code> por cada título del nivel que elijas.</li>
+      <li>Desde un maestro vacío, insertando en él documentos que ya existen.</li>
+    </ul>
+    <p>Todo se maneja desde el <strong>Navegador</strong> (<code>F5</code>), que en un maestro
+    muestra la lista de subdocumentos y estos botones:</p>
+    <ul>
+      <li><strong>Insertar</strong>: mete un <em>Archivo</em> ya existente como subdocumento,
+      crea un <em>Documento nuevo</em> o añade <em>Texto</em> propio del maestro (la portada, el
+      sumario…).</li>
+      <li><strong>Editar</strong>: abre el subdocumento seleccionado para trabajar en él. Dentro
+      del maestro su contenido no se puede tocar: se cambia en su archivo.</li>
+      <li><strong>Actualizar</strong>: vuelve a leer los subdocumentos para que el maestro
+      refleje los últimos cambios.</li>
+      <li><strong>Eliminar</strong>: quita el subdocumento del maestro. El archivo no se borra
+      del disco.</li>
+      <li>Arrastrando en la lista cambias el orden de los capítulos.</li>
+    </ul>
+    <p>El sumario, la numeración de páginas y las cabeceras se ponen en el maestro, y recorren
+    todos los subdocumentos.</p>
+    <p class="pie-fig"><em>Si otra persona tiene abierto un subdocumento, Writer avisa de que
+    está bloqueado y te ofrece abrirlo solo para lectura.</em></p>
+    </div>
   </section>
 
   <section>
@@ -475,7 +788,7 @@
     <div class="tarjeta">
       <p><strong>Reto de ampliación (opcional).</strong> Monta un <strong>documento
       maestro</strong>: crea tres documentos cortos (<em>Capítulo 1</em>,
-      <em>2</em> y <em>3</em>), crea un maestro nuevo en vista Esquema e insértalos
+      <em>2</em> y <em>3</em>), crea un maestro nuevo <span class="v-word">en vista Esquema</span><span class="v-writer">y, desde el Navegador,</span> insértalos
       como subdocumentos. Comprueba que al modificar uno de los capítulos el cambio
       aparece en el maestro, y genera una tabla de contenido que recorra los
       tres.</p>
@@ -490,24 +803,23 @@
 
       <div class="pregunta" data-correcta="b">
         <p class="enunciado"><span class="num">1.</span> ¿En qué formato se guarda
-        una plantilla de Word que no contiene macros?</p>
+        una plantilla de <span class="v-word">Word</span><span class="v-writer">Writer</span> que no contiene macros?</p>
         <ul class="opciones">
-          <li><label><input type="radio" name="p1" value="a"> .docx</label></li>
-          <li><label><input type="radio" name="p1" value="b"> .dotx</label></li>
-          <li><label><input type="radio" name="p1" value="c"> .dotm</label></li>
+          <li><label><input type="radio" name="p1" value="a"> <span class="opcion-texto"><span class="v-word">.docx</span><span class="v-writer">.odt</span></span></label></li>
+          <li><label><input type="radio" name="p1" value="b"> <span class="opcion-texto"><span class="v-word">.dotx</span><span class="v-writer">.ott</span></span></label></li>
+          <li><label><input type="radio" name="p1" value="c"> <span class="opcion-texto"><span class="v-word">.dotm</span><span class="v-writer">.odm</span></span></label></li>
           <li><label><input type="radio" name="p1" value="d"> .pdf</label></li>
         </ul>
         <span class="marca"></span>
       </div>
 
       <div class="pregunta" data-correcta="c">
-        <p class="enunciado"><span class="num">2.</span> ¿Qué es
-        <code>Normal.dotm</code>?</p>
+        <p class="enunciado"><span class="num">2.</span> ¿Qué es <span class="v-word"><code>Normal.dotm</code></span><span class="v-writer">la plantilla predeterminada</span>?</p>
         <ul class="opciones">
-          <li><label><input type="radio" name="p2" value="a"> Un documento de ejemplo que trae Word</label></li>
+          <li><label><input type="radio" name="p2" value="a"> <span class="opcion-texto">Un documento de ejemplo que trae <span class="v-word">Word</span><span class="v-writer">LibreOffice</span></span></label></li>
           <li><label><input type="radio" name="p2" value="b"> La carpeta donde se guardan las plantillas</label></li>
-          <li><label><input type="radio" name="p2" value="c"> La plantilla que Word aplica por defecto a todo documento en blanco</label></li>
-          <li><label><input type="radio" name="p2" value="d"> Una macro que se ejecuta al arrancar Word</label></li>
+          <li><label><input type="radio" name="p2" value="c"> <span class="opcion-texto">La plantilla que <span class="v-word">Word</span><span class="v-writer">Writer</span> aplica por defecto a todo documento en blanco</span></label></li>
+          <li><label><input type="radio" name="p2" value="d"> <span class="opcion-texto">Una macro que se ejecuta al arrancar <span class="v-word">Word</span><span class="v-writer">Writer</span></span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
@@ -516,10 +828,10 @@
         <p class="enunciado"><span class="num">3.</span> Creas un documento a partir
         de una plantilla, lo rellenas y lo guardas. ¿Qué le pasa a la plantilla?</p>
         <ul class="opciones">
-          <li><label><input type="radio" name="p3" value="a"> Nada: se guarda un .docx aparte y la plantilla queda intacta</label></li>
+          <li><label><input type="radio" name="p3" value="a"> <span class="opcion-texto">Nada: se guarda un <span class="v-word">.docx</span><span class="v-writer">.odt</span> aparte y la plantilla queda intacta</span></label></li>
           <li><label><input type="radio" name="p3" value="b"> Se sobrescribe con los datos nuevos</label></li>
           <li><label><input type="radio" name="p3" value="c"> Se borra automáticamente</label></li>
-          <li><label><input type="radio" name="p3" value="d"> Se convierte en un .docx</label></li>
+          <li><label><input type="radio" name="p3" value="d"> <span class="opcion-texto">Se convierte en un <span class="v-word">.docx</span><span class="v-writer">.odt</span></span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
@@ -537,21 +849,20 @@
       </div>
 
       <div class="pregunta" data-correcta="b">
-        <p class="enunciado"><span class="num">5.</span> En Word, lo que en España
+        <p class="enunciado"><span class="num">5.</span> En <span class="v-word">Word</span><span class="v-writer">Writer</span>, lo que en España
         llamamos «el índice del principio, con los apartados y sus páginas» se
         llama…</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p5" value="a"> Índice</label></li>
-          <li><label><input type="radio" name="p5" value="b"> Tabla de contenido</label></li>
+          <li><label><input type="radio" name="p5" value="b"> <span class="opcion-texto"><span class="v-word">Tabla de contenido</span><span class="v-writer">Sumario</span></span></label></li>
           <li><label><input type="radio" name="p5" value="c"> Esquema</label></li>
-          <li><label><input type="radio" name="p5" value="d"> Mapa del documento</label></li>
+          <li><label><input type="radio" name="p5" value="d"> <span class="opcion-texto"><span class="v-word">Mapa del documento</span><span class="v-writer">Navegador</span></span></label></li>
         </ul>
         <span class="marca"></span>
       </div>
 
       <div class="pregunta" data-correcta="d">
-        <p class="enunciado"><span class="num">6.</span> Insertas una tabla de
-        contenido automática y sale vacía. La causa más probable es…</p>
+        <p class="enunciado"><span class="num">6.</span> Insertas <span class="v-word">una tabla de contenido automática</span><span class="v-writer">un sumario</span> y sale vacío. La causa más probable es…</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p6" value="a"> Que el documento es demasiado corto</label></li>
           <li><label><input type="radio" name="p6" value="b"> Que falta insertar los números de página</label></li>
@@ -566,7 +877,7 @@
         cambiado las páginas. ¿Qué haces con la tabla de contenido?</p>
         <ul class="opciones">
           <li><label><input type="radio" name="p7" value="a"> Borrarla y volver a escribirla a mano</label></li>
-          <li><label><input type="radio" name="p7" value="b"> Actualizar tabla, eligiendo actualizar toda la tabla</label></li>
+          <li><label><input type="radio" name="p7" value="b"> <span class="opcion-texto"><span class="v-word">Actualizar tabla, eligiendo actualizar toda la tabla</span><span class="v-writer">Clic derecho sobre ella &gt; Actualizar índice</span></span></label></li>
           <li><label><input type="radio" name="p7" value="c"> Nada, se actualiza sola al guardar</label></li>
           <li><label><input type="radio" name="p7" value="d"> Cambiar los números de página a mano</label></li>
         </ul>
@@ -610,14 +921,14 @@
     <p>Marca lo que ya sabrías hacer tú solo. Si algo se queda sin marcar, díselo al
     profesor antes de empezar con combinar correspondencia.</p>
     <ul class="checklist">
-      <li><label><input type="checkbox"> Explicar qué es una plantilla y en qué se diferencia de un documento (.dotx frente a .docx)</label></li>
-      <li><label><input type="checkbox"> Saber qué es Normal.dotm y por qué el botón Predeterminar la modifica</label></li>
-      <li><label><input type="checkbox"> Crear un documento a partir de una plantilla y guardar mi propia plantilla en PERSONAL</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Explicar qué es una plantilla y en qué se diferencia de un documento (<span class="v-word">.dotx frente a .docx</span><span class="v-writer">.ott frente a .odt</span>)</span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Saber qué es Normal.dotm y por qué el botón Predeterminar la modifica</span><span class="v-writer">Hacer que una plantilla propia sea la predeterminada, y volver a la de serie</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Crear un documento a partir de una plantilla y guardar mi propia plantilla en <span class="v-word">PERSONAL</span><span class="v-writer">Mis plantillas</span></span></label></li>
       <li><label><input type="checkbox"> Asignar niveles de esquema con estilos de título y con estilos propios</label></li>
-      <li><label><input type="checkbox"> Usar la vista Esquema para contraer, expandir y reordenar apartados enteros</label></li>
-      <li><label><input type="checkbox"> Insertar una tabla de contenido automática y actualizarla tras cambiar el documento</label></li>
-      <li><label><input type="checkbox"> Distinguir tabla de contenido, índice alfabético y mapa del documento</label></li>
-      <li><label><input type="checkbox"> Poner título a imágenes y tablas y generar una tabla de ilustraciones</label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto"><span class="v-word">Usar la vista Esquema para contraer, expandir y reordenar apartados enteros</span><span class="v-writer">Usar el Navegador para ver el esquema y reordenar apartados enteros</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Insertar <span class="v-word">una tabla de contenido automática</span><span class="v-writer">un sumario</span> y actualizarlo tras cambiar el documento</span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Distinguir <span class="v-word">tabla de contenido, índice alfabético y mapa del documento</span><span class="v-writer">sumario, índice alfabético y Navegador</span></span></label></li>
+      <li><label><input type="checkbox"> <span class="opcion-texto">Poner <span class="v-word">título</span><span class="v-writer">leyenda</span> a imágenes y tablas y generar <span class="v-word">una tabla de ilustraciones</span><span class="v-writer">un índice de figuras</span></span></label></li>
       <li><label><input type="checkbox"> Crear marcadores y referencias cruzadas que se actualicen solas</label></li>
       <li><label><input type="checkbox"> Insertar notas al pie y saber en qué se diferencian de las notas al final</label></li>
     </ul>

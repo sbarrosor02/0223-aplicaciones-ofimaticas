@@ -12,6 +12,11 @@ actualizado: 2026-10-15
 
 # UT2.7 — Macros y elaboración de manuales
 
+> **Desde el 15/12/2026, en Word y en LibreOffice Writer.** La página web de este
+> subtema trae las dos versiones (rutas de menú, atajos y formatos) y el alumnado elige la
+> suya con el selector de arriba; en el aula se usa Writer (LibreOffice 24.2, menús
+> clásicos). Este guion conserva la versión original para Word; la de Writer está en la web.
+
 ## Posición en el currículo
 
 Cierra el Tema 2 y cubre los dos criterios que quedaban del RA2 (Decreto
